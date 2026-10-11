@@ -1,0 +1,21 @@
+{
+  "@@locale": "en",
+  "appName": "Fitness Land",
+  "navHome": "Home",
+  "navWorkouts": "Workouts",
+  "navMembership": "Membership",
+  "navProgress": "Progress",
+  "navProfile": "Profile",
+  "placeholderTitle": "Coming soon",
+  "placeholderBody": "This section is not built yet. It will be added in a later phase.",
+  "logoPlaceholderNotice": "Logo placeholder",
+  "settingsTitle": "Settings",
+  "settingsLanguage": "Language",
+  "settingsTheme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "languageEnglish": "English",
+  "languageArabic": "العربية",
+  "settingsNote": "These preferences apply to this session only. Saving them between launches is added in the member app phase."
+}

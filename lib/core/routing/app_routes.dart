@@ -1,0 +1,9 @@
+/// Route path constants.
+abstract final class AppRoutes {
+  static const String splash = '/splash';
+  static const String home = '/home';
+  static const String workouts = '/workouts';
+  static const String membership = '/membership';
+  static const String progress = '/progress';
+  static const String profile = '/profile';
+}

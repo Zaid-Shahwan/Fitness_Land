@@ -1,0 +1,21 @@
+{
+  "@@locale": "ar",
+  "appName": "فتنس لاند",
+  "navHome": "الرئيسية",
+  "navWorkouts": "التمارين",
+  "navMembership": "العضوية",
+  "navProgress": "التقدم",
+  "navProfile": "الملف الشخصي",
+  "placeholderTitle": "قريبًا",
+  "placeholderBody": "هذا القسم لم يُبنَ بعد، وسيُضاف في مرحلة لاحقة.",
+  "logoPlaceholderNotice": "مكان مؤقت للشعار",
+  "settingsTitle": "الإعدادات",
+  "settingsLanguage": "اللغة",
+  "settingsTheme": "المظهر",
+  "themeSystem": "النظام",
+  "themeLight": "فاتح",
+  "themeDark": "داكن",
+  "languageEnglish": "English",
+  "languageArabic": "العربية",
+  "settingsNote": "هذه التفضيلات تنطبق على هذه الجلسة فقط. سيُضاف حفظها بين مرات التشغيل في مرحلة تطبيق الأعضاء."
+}

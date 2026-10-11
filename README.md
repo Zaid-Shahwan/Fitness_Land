@@ -1,16 +1,53 @@
-# fitness_land
+# Fitness Land
 
-A new Flutter project.
+Gym management platform: a Flutter member app (Android/iOS) and a web admin
+dashboard, backed by Firebase. Built in phases.
 
-## Getting Started
+## Status
 
-This project is a starting point for a Flutter application.
+| Phase | Scope | State |
+|-------|-------|-------|
+| 1 | Foundation: theme, localization (EN/AR), routing, shell | In progress |
+| 2 | Firebase and authentication | Not started |
+| 3 | Member app features | Not started |
+| 4 | Web admin dashboard | Not started |
+| 5 | Security rules tests and reliability | Not started |
+| 6 | Final validation | Not started |
 
-A few resources to get you started if this is your first Flutter project:
+Out of scope for the initial release: bookings, online payments, AI assistant.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Requirements
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter 3.38.x (Dart 3.10.x)
+- Android Studio with the Flutter and Dart plugins
+
+## Run
+
+```bash
+flutter pub get
+flutter run            # pick an Android emulator or device
+flutter run -d chrome  # web
+flutter test
+flutter analyze
+```
+
+## Structure
+
+```text
+lib/
+  main.dart, app.dart
+  core/       theme (design tokens), routing, settings
+  shared/     reusable widgets
+  features/   splash, shell (bottom navigation), profile, ...
+  l10n/       app_en.arb, app_ar.arb (generated localizations land here)
+```
+
+## Branding
+
+Place the transparent logo at `assets/branding/logo.png`. Until then a marked
+placeholder is shown. Brand colors live in `lib/core/theme/app_colors.dart`.
+
+## Localization
+
+English and Arabic (RTL). Add strings to both `.arb` files, then run
+`flutter gen-l10n` (also runs automatically on `flutter run`).
