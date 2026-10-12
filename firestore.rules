@@ -1,0 +1,79 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- helpers ----------
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function roleOf(uid) {
+      return get(/databases/$(database)/documents/users/$(uid)).data.role;
+    }
+
+    function hasProfile(uid) {
+      return exists(/databases/$(database)/documents/users/$(uid));
+    }
+
+    // Roles live in users/{uid}.role. Only an admin (or the Firebase
+    // console, which bypasses rules) can change them.
+    function isAdmin() {
+      return signedIn() && hasProfile(request.auth.uid)
+        && roleOf(request.auth.uid) == 'admin';
+    }
+
+    function isStaff() {
+      return signedIn() && hasProfile(request.auth.uid)
+        && roleOf(request.auth.uid) in ['admin', 'staff'];
+    }
+
+    function validName(value) {
+      return value is string && value.size() >= 1 && value.size() <= 80;
+    }
+
+    // ---------- users/{userId} ----------
+    match /users/{userId} {
+      allow read: if isOwner(userId) || isStaff();
+
+      // A new account can only create its own profile as a plain member.
+      allow create: if isOwner(userId)
+        && request.resource.data.keys().hasOnly(
+             ['email', 'displayName', 'role', 'createdAt', 'updatedAt'])
+        && request.resource.data.keys().hasAll(
+             ['email', 'displayName', 'role', 'createdAt', 'updatedAt'])
+        && request.resource.data.role == 'member'
+        && request.resource.data.email == request.auth.token.email
+        && validName(request.resource.data.displayName)
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.updatedAt == request.time;
+
+      // Members may edit only their name; the role can never change here.
+      allow update: if (
+          isOwner(userId)
+          && request.resource.data.diff(resource.data).affectedKeys()
+               .hasOnly(['displayName', 'updatedAt'])
+          && validName(request.resource.data.displayName)
+          && request.resource.data.updatedAt == request.time
+        )
+        || (
+          isAdmin()
+          && request.resource.data.role in ['member', 'staff', 'admin']
+        );
+
+      // Account deletion removes the user's own profile.
+      allow delete: if isOwner(userId) || isAdmin();
+    }
+
+    // Everything else (including users/{uid}/... subcollections, plans,
+    // programs, announcements) is denied until its rules are added in the
+    // phase that introduces it.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "479359324400",
+    "project_id": "fitness-land-9c968",
+    "storage_bucket": "fitness-land-9c968.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479359324400:android:0111f77a9cd1c31a53f235",
+        "android_client_info": {
+          "package_name": "com.FitnessLand.fitness_land"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc1t66PeCkfY_01q0aCuvcQ-jwfGky5Nc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479359324400:android:27e5ae68404b4a8e53f235",
+        "android_client_info": {
+          "package_name": "com.fitnessland.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc1t66PeCkfY_01q0aCuvcQ-jwfGky5Nc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

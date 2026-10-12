@@ -17,5 +17,55 @@
   "themeDark": "Dark",
   "languageEnglish": "English",
   "languageArabic": "العربية",
-  "settingsNote": "These preferences apply to this session only. Saving them between launches is added in the member app phase."
+  "settingsNote": "These preferences apply to this session only. Saving them between launches is added in the member app phase.",
+
+  "signInTitle": "Welcome back",
+  "signInSubtitle": "Sign in to continue with your workouts and membership.",
+  "signUpTitle": "Create your account",
+  "signUpSubtitle": "Join Fitness Land in under a minute.",
+  "resetTitle": "Reset your password",
+  "resetSubtitle": "Enter your email and we will send you a link to reset it.",
+  "emailLabel": "Email",
+  "membershipNumberLabel": "Membership number",
+  "phoneNumberLabel": "Phone number",
+  "initialPasswordHint": "Your initial password is your membership number.",
+  "sendVerificationCodeButton": "Send verification code",
+  "passwordLabel": "Password",
+  "confirmPasswordLabel": "Confirm password",
+  "nameLabel": "Full name",
+  "signInButton": "Sign in",
+  "signUpButton": "Create account",
+  "resetSendButton": "Send reset link",
+  "forgotPasswordLink": "Forgot password?",
+  "noAccountPrompt": "New to Fitness Land?",
+  "haveAccountPrompt": "Already have an account?",
+  "backToSignIn": "Back to sign in",
+  "resetSent": "If an account exists for that email, a reset link is on its way.",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "validationRequired": "This field is required.",
+  "validationEmail": "Enter a valid email address.",
+  "validationPasswordShort": "Use at least 8 characters.",
+  "validationPasswordMismatch": "The passwords do not match.",
+  "signOut": "Sign out",
+  "accountTitle": "Account",
+  "signedInAs": "Signed in as {email}",
+  "@signedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "emailNotVerifiedBanner": "Your email is not verified yet. Check your inbox for the verification link.",
+  "resendVerification": "Resend email",
+  "verificationSent": "Verification email sent.",
+  "authErrorInvalidCredentials": "Incorrect email or password.",
+  "authErrorEmailInUse": "An account with this email already exists.",
+  "authErrorWeakPassword": "That password is too weak. Use at least 8 characters.",
+  "authErrorInvalidEmail": "That email address is not valid.",
+  "authErrorUserDisabled": "This account has been disabled. Please contact the gym.",
+  "authErrorTooManyRequests": "Too many attempts. Please try again in a few minutes.",
+  "authErrorNetwork": "Could not connect. Check your internet and try again.",
+  "authErrorUnknown": "Something went wrong. Please try again."
 }
