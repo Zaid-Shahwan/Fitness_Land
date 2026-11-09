@@ -71,10 +71,11 @@ class AppLocalizationsAr extends AppLocalizations {
   String get signInSubtitle => 'سجّل الدخول لمتابعة تمارينك وعضويتك.';
 
   @override
-  String get signUpTitle => 'أنشئ حسابك';
+  String get signUpTitle => 'إعداد الحساب لأول مرة';
 
   @override
-  String get signUpSubtitle => 'انضم إلى فتنس لاند خلال دقيقة.';
+  String get signUpSubtitle =>
+      'عند الدخول لأول مرة أدخل رقم العضوية كمعرّف وكلمة مرور مؤقتة، ثم اختر كلمة مرور شخصية جديدة.';
 
   @override
   String get resetTitle => 'إعادة تعيين كلمة المرور';
@@ -93,12 +94,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get phoneNumberLabel => 'رقم الهاتف';
 
   @override
-  String get initialPasswordHint => 'كلمة المرور الأولية هي رقم عضويتك.';
-
-  @override
-  String get sendVerificationCodeButton => 'إرسال رمز التحقق';
-
-  @override
   String get passwordLabel => 'كلمة المرور';
 
   @override
@@ -111,7 +106,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get signInButton => 'تسجيل الدخول';
 
   @override
-  String get signUpButton => 'إنشاء حساب';
+  String get signUpButton => 'إعداد الحساب لأول مرة';
 
   @override
   String get resetSendButton => 'إرسال رابط إعادة التعيين';
@@ -172,8 +167,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get verificationSent => 'تم إرسال رسالة التأكيد.';
 
   @override
-  String get authErrorInvalidCredentials =>
-      'البريد الإلكتروني أو كلمة المرور غير صحيحة.';
+  String get authErrorInvalidCredentials => 'بيانات الدخول أو الرمز غير صحيحة.';
 
   @override
   String get authErrorEmailInUse => 'يوجد حساب بهذا البريد بالفعل.';
@@ -198,4 +192,72 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get authErrorUnknown => 'حدث خطأ غير متوقع. حاول مرة أخرى.';
+
+  @override
+  String get activationCodeLabel => 'رمز التفعيل';
+
+  @override
+  String get activationFailed =>
+      'تحقق من رقم العضوية وكلمة المرور. إذا أكملت الإعداد فاستخدم كلمة مرورك الشخصية.';
+
+  @override
+  String get verifyEmailTitle => 'تحقق من بريدك الإلكتروني';
+
+  @override
+  String get verifyEmailBody =>
+      'افتح رابط التحقق في بريدك الإلكتروني ثم عد إلى هنا. إذا انتهت صلاحية الرابط أو كان غير صالح، اطلب رسالة جديدة.';
+
+  @override
+  String get verifyEmailSend => 'إرسال رسالة التحقق';
+
+  @override
+  String get verifyEmailCheck => 'لقد تحققت من بريدي الإلكتروني';
+
+  @override
+  String get verifyEmailSent =>
+      'تم إرسال رسالة التحقق. يمكنك طلب رسالة أخرى بعد 60 ثانية.';
+
+  @override
+  String get verifyEmailPending =>
+      'لم يتم التحقق من بريدك بعد. افتح أحدث رابط تحقق وحاول مرة أخرى.';
+
+  @override
+  String get verificationCooldown => 'يرجى الانتظار قبل طلب رسالة أخرى.';
+
+  @override
+  String get accessTitle => 'الوصول إلى الحساب';
+
+  @override
+  String get accessDenied =>
+      'لا توجد عضوية فعالة لحسابك. تواصل مع النادي للتفعيل أو التجديد.';
+
+  @override
+  String get accessRetry => 'التحقق من الوصول مجدداً';
+
+  @override
+  String get accessError =>
+      'تعذر التحقق من صلاحية الوصول. تحقق من اتصالك وحاول مرة أخرى.';
+
+  @override
+  String get adminSignIn => 'دخول الإدارة';
+
+  @override
+  String get memberResetTitle => 'تعيين كلمة مرور جديدة';
+
+  @override
+  String get memberResetBody =>
+      'اطلب من الاستقبال رمز إعادة تعيين بعد التحقق من هويتك، ثم أدخله مع رقم عضويتك وكلمة المرور الجديدة.';
+
+  @override
+  String get resetCodeLabel => 'رمز إعادة التعيين';
+
+  @override
+  String get temporaryPasswordLabel => 'كلمة المرور المؤقتة (رقم العضوية)';
+
+  @override
+  String get continueSetup => 'متابعة';
+
+  @override
+  String get chooseDifferentPassword =>
+      'اختر من 8 إلى 128 حرفاً تختلف عن رقم عضويتك.';
 }

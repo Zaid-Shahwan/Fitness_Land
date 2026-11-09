@@ -1,6 +1,7 @@
 /// App-level authentication failures, independent of Firebase error codes.
 enum AuthErrorCode {
   invalidCredentials,
+  passwordSetupRequired,
   emailInUse,
   weakPassword,
   invalidEmail,

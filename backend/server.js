@@ -1,6 +1,9 @@
 const express = require('express');
 const cors = require('cors');
 const createMembersRouter = require('./routes/members');
+const createImportRouter = require('./routes/imports');
+const createAdminToolsRouter = require('./routes/admin-tools');
+const { createPlansRouter } = require('./routes/plans');
 const { initializeApp, applicationDefault } = require('firebase-admin/app');
 const { getFirestore } = require('firebase-admin/firestore');
 const { getAuth } = require('firebase-admin/auth');
@@ -12,7 +15,8 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.use(cors());
-app.use(express.json());
+app.disable('x-powered-by');
+app.use(express.json({ limit: '16kb' }));
 
 // Initialize Firebase Admin using the credentials path in .env.
 initializeApp({
@@ -28,10 +32,15 @@ const requireAdmin = createAdminMiddleware({
   db,
 });
 
+app.use('/admin/members/import', createImportRouter({ db, auth, requireAdmin }));
+app.use('/admin', createAdminToolsRouter({ db, requireAdmin }));
+app.use('/admin/plans', createPlansRouter({ db, requireAdmin }));
+
 app.use(
   '/admin/members',
   createMembersRouter({
     db,
+    auth,
     requireAdmin,
   })
 );
@@ -67,6 +76,13 @@ app.get('/firebase-health', async (req, res) => {
       firebase: 'connection failed',
     });
   }
+});
+
+// Keep parser and unexpected errors free of request contents and stack traces.
+app.use((error, req, res, next) => {
+  if (res.headersSent) return next(error);
+  const status = error.type === 'entity.too.large' ? 413 : 400;
+  return res.status(status).json({ error: 'invalid_request' });
 });
 
 app.listen(PORT, '0.0.0.0', () => {

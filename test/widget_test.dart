@@ -1,6 +1,7 @@
 import 'package:fitness_land/app.dart';
 import 'package:fitness_land/features/authentication/application/auth_providers.dart';
 import 'package:fitness_land/features/authentication/domain/auth_user.dart';
+import 'package:fitness_land/features/profile/application/profile_providers.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -9,15 +10,26 @@ import 'helpers/fake_auth_repository.dart';
 
 const _signedInUser = AuthUser(
   uid: 'u1',
-  email: 'member@example.com',
   displayName: 'Test Member',
   emailVerified: true,
 );
 
-Future<void> _pumpApp(WidgetTester tester, FakeAuthRepository repo) async {
+Future<void> _pumpApp(
+  WidgetTester tester,
+  FakeAuthRepository repo, {
+  bool allowed = true,
+}) async {
   await tester.pumpWidget(
     ProviderScope(
-      overrides: [authRepositoryProvider.overrideWithValue(repo)],
+      overrides: [
+        authRepositoryProvider.overrideWithValue(repo),
+        memberProfileProvider(
+          'u1',
+        ).overrideWith((ref) => const AsyncData(null)),
+        accountAccessProvider.overrideWith(
+          (ref) async => {'allowed': allowed, 'role': 'member'},
+        ),
+      ],
       child: const FitnessLandApp(),
     ),
   );
@@ -27,10 +39,39 @@ Future<void> _pumpApp(WidgetTester tester, FakeAuthRepository repo) async {
 }
 
 void main() {
+  testWidgets(
+    'temporary password opens required password setup without app access',
+    (tester) async {
+      await _pumpApp(tester, FakeAuthRepository());
+      await tester.enterText(
+        find.byKey(const Key('membershipNumberField')),
+        '7',
+      );
+      await tester.enterText(find.byKey(const Key('passwordField')), '7');
+      await tester.tap(find.widgetWithText(FilledButton, 'Sign in'));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('newPasswordField')), findsOneWidget);
+      expect(find.byKey(const Key('confirmPasswordField')), findsOneWidget);
+      expect(find.byType(NavigationBar), findsNothing);
+    },
+  );
+  testWidgets(
+    'verified users without membership access cannot enter the shell',
+    (tester) async {
+      await _pumpApp(
+        tester,
+        FakeAuthRepository(initialUser: _signedInUser),
+        allowed: false,
+      );
+      expect(find.text('Account access'), findsOneWidget);
+      expect(find.byType(NavigationBar), findsNothing);
+    },
+  );
+
   testWidgets('signed-out users land on the sign-in page', (tester) async {
     await _pumpApp(tester, FakeAuthRepository());
 
-    expect(find.byKey(const Key('emailField')), findsOneWidget);
+    expect(find.byKey(const Key('membershipNumberField')), findsOneWidget);
     expect(find.widgetWithText(FilledButton, 'Sign in'), findsOneWidget);
     expect(find.byType(NavigationBar), findsNothing);
   });
@@ -57,14 +98,17 @@ void main() {
     await _pumpApp(tester, FakeAuthRepository());
 
     await tester.enterText(
-      find.byKey(const Key('emailField')),
-      'member@example.com',
+      find.byKey(const Key('membershipNumberField')),
+      'FL001',
     );
-    await tester.enterText(find.byKey(const Key('passwordField')), 'wrong-pass');
+    await tester.enterText(
+      find.byKey(const Key('passwordField')),
+      'wrong-pass',
+    );
     await tester.tap(find.widgetWithText(FilledButton, 'Sign in'));
     await tester.pumpAndSettle();
 
-    expect(find.text('Incorrect email or password.'), findsOneWidget);
+    expect(find.text('Incorrect sign-in details or code.'), findsOneWidget);
     expect(find.byType(NavigationBar), findsNothing);
   });
 
@@ -74,8 +118,8 @@ void main() {
     await _pumpApp(tester, FakeAuthRepository());
 
     await tester.enterText(
-      find.byKey(const Key('emailField')),
-      'member@example.com',
+      find.byKey(const Key('membershipNumberField')),
+      'FL001',
     );
     await tester.enterText(find.byKey(const Key('passwordField')), 'goodpass1');
     await tester.tap(find.widgetWithText(FilledButton, 'Sign in'));
@@ -87,7 +131,7 @@ void main() {
     await tester.tap(find.text('Sign out'));
     await tester.pumpAndSettle();
 
-    expect(find.byKey(const Key('emailField')), findsOneWidget);
+    expect(find.byKey(const Key('membershipNumberField')), findsOneWidget);
   });
 
   testWidgets('switching to Arabic flips the layout to RTL', (tester) async {

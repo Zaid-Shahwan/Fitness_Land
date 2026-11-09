@@ -1,6 +1,7 @@
 const express = require('express');
+const crypto = require('crypto');
 
-function createMembersRouter({ db, requireAdmin }) {
+function createMembersRouter({ db, auth, requireAdmin }) {
   const router = express.Router();
 
   // List members
@@ -19,6 +20,7 @@ function createMembersRouter({ db, requireAdmin }) {
           id: doc.id,
           membershipNumber: data.membershipNumber,
           fullName: data.fullName,
+          email: data.email,
           phoneNumber: data.phoneNumber,
           planId: data.planId,
           durationDays: data.durationDays,
@@ -41,22 +43,22 @@ function createMembersRouter({ db, requireAdmin }) {
   // Create a member
   router.post('/', requireAdmin, async (req, res) => {
     try {
-      const membershipNumber = String(
-        req.body?.membershipNumber ?? ''
-      ).trim().toUpperCase();
+      const membershipNumber = String(req.body?.membershipNumber ?? '').trim().toUpperCase();
 
       const fullName = String(req.body?.fullName ?? '').trim();
+      const email = String(req.body?.email ?? '').trim().toLowerCase();
       const phoneNumber = String(req.body?.phoneNumber ?? '').trim();
       const planId = String(req.body?.planId ?? '').trim();
       const durationDays = req.body?.durationDays;
 
       if (
-        !/^[A-Z0-9-]{3,30}$/.test(membershipNumber) ||
+        !/^[A-Z0-9-]{1,30}$/.test(membershipNumber) ||
         fullName.length < 2 ||
         fullName.length > 100 ||
-        phoneNumber.length < 7 ||
+        (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) ||
+        (phoneNumber.length > 0 && phoneNumber.length < 7) ||
         phoneNumber.length > 20 ||
-        !/^[A-Za-z0-9_-]{1,40}$/.test(planId) ||
+        planId.length > 100 ||
         !Number.isInteger(durationDays) ||
         durationDays < 1 ||
         durationDays > 366
@@ -67,9 +69,17 @@ function createMembersRouter({ db, requireAdmin }) {
       }
 
       const memberRef = db.collection('members').doc(membershipNumber);
+      const emailRef = db.collection('memberEmails').doc(crypto.createHash('sha256').update(email).digest('hex'));
 
       await db.runTransaction(async (transaction) => {
         const existing = await transaction.get(memberRef);
+        const emailIndex = email ? await transaction.get(emailRef) : { exists: false };
+        const duplicates = email ? await transaction.get(db.collection('members').where('email', '==', email).limit(1)) : { empty: true };
+        if (emailIndex.exists || !duplicates.empty) {
+          const error = new Error('email_exists');
+          error.code = 'EMAIL_EXISTS';
+          throw error;
+        }
 
         if (existing.exists) {
           const error = new Error('membership_number_exists');
@@ -82,15 +92,20 @@ function createMembersRouter({ db, requireAdmin }) {
           now.getTime() + durationDays * 24 * 60 * 60 * 1000
         );
 
+        if (email) transaction.create(emailRef, { memberId: membershipNumber });
         transaction.create(memberRef, {
           membershipNumber,
           fullName,
+          email,
           phoneNumber,
           planId,
           durationDays,
           status: 'pending_activation',
           createdAt: now,
           updatedAt: now,
+          startsAt: now,
+          startDate: now.toISOString().slice(0, 10),
+          expirationDate: new Date(expiresAt.getTime() - 1).toISOString().slice(0, 10),
           expiresAt,
           createdBy: req.user.uid,
         });
@@ -103,6 +118,9 @@ function createMembersRouter({ db, requireAdmin }) {
         status: 'pending_activation',
       });
     } catch (error) {
+      if (error.code === 'EMAIL_EXISTS') {
+        return res.status(409).json({ error: 'email_exists' });
+      }
       if (error.code === 'MEMBERSHIP_EXISTS') {
         return res.status(409).json({
           error: 'membership_number_exists',
@@ -129,10 +147,13 @@ function createMembersRouter({ db, requireAdmin }) {
         'fullName',
         'phoneNumber',
         'planId',
-        'durationDays',
       ];
 
       const updates = {};
+      // Date changes belong to the audited, idempotent renewal endpoint.
+      if (req.body?.durationDays !== undefined || req.body?.expiresAt !== undefined || req.body?.startsAt !== undefined) {
+        return res.status(400).json({ error: 'use_renewal' });
+      }
 
       for (const field of allowedFields) {
         if (req.body?.[field] !== undefined) {
@@ -160,7 +181,7 @@ function createMembersRouter({ db, requireAdmin }) {
       if (
         updates.phoneNumber !== undefined &&
         (typeof updates.phoneNumber !== 'string' ||
-          updates.phoneNumber.trim().length < 7 ||
+          (updates.phoneNumber.trim().length > 0 && updates.phoneNumber.trim().length < 7) ||
           updates.phoneNumber.trim().length > 20)
       ) {
         return res.status(400).json({
@@ -171,27 +192,11 @@ function createMembersRouter({ db, requireAdmin }) {
       if (
         updates.planId !== undefined &&
         (typeof updates.planId !== 'string' ||
-          !/^[A-Za-z0-9_-]{1,40}$/.test(updates.planId.trim()))
+          updates.planId.trim().length > 100)
       ) {
         return res.status(400).json({
           error: 'invalid_plan_id',
         });
-      }
-
-      if (updates.durationDays !== undefined) {
-        if (
-          !Number.isInteger(updates.durationDays) ||
-          updates.durationDays < 1 ||
-          updates.durationDays > 366
-        ) {
-          return res.status(400).json({
-            error: 'invalid_duration_days',
-          });
-        }
-
-        updates.expiresAt = new Date(
-          Date.now() + updates.durationDays * 24 * 60 * 60 * 1000
-        );
       }
 
       if (updates.fullName !== undefined) {
@@ -204,6 +209,7 @@ function createMembersRouter({ db, requireAdmin }) {
 
       if (updates.planId !== undefined) {
         updates.planId = updates.planId.trim();
+        updates.planName = '';
       }
 
       updates.updatedAt = new Date();
@@ -213,7 +219,7 @@ function createMembersRouter({ db, requireAdmin }) {
       await db.runTransaction(async (transaction) => {
         const snapshot = await transaction.get(memberRef);
 
-        if (!snapshot.exists) {
+        if (!snapshot.exists || snapshot.data().status === 'deleting') {
           const error = new Error('member_not_found');
           error.code = 'MEMBER_NOT_FOUND';
           throw error;
@@ -251,15 +257,29 @@ function createMembersRouter({ db, requireAdmin }) {
       }
 
       const memberRef = db.collection('members').doc(memberId);
-      const snapshot = await memberRef.get();
-
-      if (!snapshot.exists) {
-        return res.status(404).json({
-          error: 'member_not_found',
-        });
+      const marked = await db.runTransaction(async (tx) => {
+        const snapshot = await tx.get(memberRef);
+        const secret = await tx.get(db.collection('memberActivations').doc(memberId));
+        if (!snapshot.exists) return null;
+        const member = snapshot.data();
+        tx.update(memberRef, { status: 'deleting', updatedAt: new Date() });
+        if (member.uid) tx.set(db.collection('users').doc(member.uid), { isActive: false }, { merge: true });
+        return { uid: member.uid || secret.data()?.activationUid || null, email: member.email };
+      });
+      if (!marked) return res.status(404).json({ error: 'member_not_found' });
+      if (marked.uid) {
+        try { await auth.deleteUser(marked.uid); }
+        catch (error) { if (error.code !== 'auth/user-not-found') throw error; }
       }
-
-      await memberRef.delete();
+      await db.runTransaction(async (tx) => {
+        const latest = await tx.get(memberRef);
+        if (!latest.exists || latest.data().status !== 'deleting') throw new Error('member_changed');
+        for (const name of ['memberCredentials', 'memberActivations', 'memberPasswordResets']) tx.delete(db.collection(name).doc(memberId));
+        if (marked.uid) tx.delete(db.collection('users').doc(marked.uid));
+        if (marked.email) tx.delete(db.collection('memberEmails').doc(crypto.createHash('sha256').update(marked.email).digest('hex')));
+        tx.delete(memberRef);
+        tx.create(db.collection('adminAudit').doc(), { action: 'member_deleted', memberId, createdBy: req.user.uid, createdAt: new Date() });
+      });
 
       return res.json({
         message: 'member_deleted',

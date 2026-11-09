@@ -3,6 +3,8 @@ import '../../../l10n/app_localizations.dart';
 
 String authErrorMessage(AppLocalizations l10n, AuthErrorCode code) {
   switch (code) {
+    case AuthErrorCode.passwordSetupRequired:
+      return l10n.signUpSubtitle;
     case AuthErrorCode.invalidCredentials:
       return l10n.authErrorInvalidCredentials;
     case AuthErrorCode.emailInUse:

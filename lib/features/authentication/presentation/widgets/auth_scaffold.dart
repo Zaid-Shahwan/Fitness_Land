@@ -26,10 +26,7 @@ class AuthScaffold extends StatelessWidget {
     return Scaffold(
       backgroundColor: scheme.surface,
       appBar: showBackButton
-          ? AppBar(
-        backgroundColor: scheme.surface,
-        elevation: 0,
-      )
+          ? AppBar(backgroundColor: scheme.surface, elevation: 0)
           : null,
       body: SafeArea(
         child: Center(
@@ -43,9 +40,7 @@ class AuthScaffold extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  const Center(
-                    child: BrandLogo(height: 100),
-                  ),
+                  const Center(child: BrandLogo(height: 100)),
                   const SizedBox(height: 32),
                   Text(
                     title,
@@ -93,10 +88,7 @@ class AuthErrorBanner extends StatelessWidget {
         color: scheme.errorContainer,
         borderRadius: BorderRadius.circular(AppRadius.md),
       ),
-      child: Text(
-        message,
-        style: TextStyle(color: scheme.onErrorContainer),
-      ),
+      child: Text(message, style: TextStyle(color: scheme.onErrorContainer)),
     );
   }
 }
@@ -127,17 +119,17 @@ class LoadingButton extends StatelessWidget {
         ),
         child: loading
             ? const SizedBox(
-          width: 22,
-          height: 22,
-          child: CircularProgressIndicator(strokeWidth: 2.5),
-        )
+                width: 22,
+                height: 22,
+                child: CircularProgressIndicator(strokeWidth: 2.5),
+              )
             : Text(
-          label,
-          style: const TextStyle(
-            fontSize: 16,
-            fontWeight: FontWeight.w600,
-          ),
-        ),
+                label,
+                style: const TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
       ),
     );
   }

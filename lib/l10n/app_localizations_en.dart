@@ -72,10 +72,11 @@ class AppLocalizationsEn extends AppLocalizations {
       'Sign in to continue with your workouts and membership.';
 
   @override
-  String get signUpTitle => 'Create your account';
+  String get signUpTitle => 'First-time setup';
 
   @override
-  String get signUpSubtitle => 'Join Fitness Land in under a minute.';
+  String get signUpSubtitle =>
+      'For first access, enter your membership number as both ID and temporary password. You must then choose a new personal password.';
 
   @override
   String get resetTitle => 'Reset your password';
@@ -94,13 +95,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get phoneNumberLabel => 'Phone number';
 
   @override
-  String get initialPasswordHint =>
-      'Your initial password is your membership number.';
-
-  @override
-  String get sendVerificationCodeButton => 'Send verification code';
-
-  @override
   String get passwordLabel => 'Password';
 
   @override
@@ -113,7 +107,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get signInButton => 'Sign in';
 
   @override
-  String get signUpButton => 'Create account';
+  String get signUpButton => 'First-time setup';
 
   @override
   String get resetSendButton => 'Send reset link';
@@ -174,7 +168,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get verificationSent => 'Verification email sent.';
 
   @override
-  String get authErrorInvalidCredentials => 'Incorrect email or password.';
+  String get authErrorInvalidCredentials =>
+      'Incorrect sign-in details or code.';
 
   @override
   String get authErrorEmailInUse =>
@@ -201,4 +196,73 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get authErrorUnknown => 'Something went wrong. Please try again.';
+
+  @override
+  String get activationCodeLabel => 'Activation code';
+
+  @override
+  String get activationFailed =>
+      'Check your membership number and password. If setup is already complete, use your personal password.';
+
+  @override
+  String get verifyEmailTitle => 'Verify your email';
+
+  @override
+  String get verifyEmailBody =>
+      'Open the verification link in your email, then return here. If the link expired or is invalid, request a new email.';
+
+  @override
+  String get verifyEmailSend => 'Send verification email';
+
+  @override
+  String get verifyEmailCheck => 'I have verified my email';
+
+  @override
+  String get verifyEmailSent =>
+      'Verification email sent. You can request another after 60 seconds.';
+
+  @override
+  String get verifyEmailPending =>
+      'Your email is not verified yet. Open the latest email link and try again.';
+
+  @override
+  String get verificationCooldown =>
+      'Please wait before requesting another email.';
+
+  @override
+  String get accessTitle => 'Account access';
+
+  @override
+  String get accessDenied =>
+      'Your account does not have an active membership. Contact the gym to activate or renew it.';
+
+  @override
+  String get accessRetry => 'Check access again';
+
+  @override
+  String get accessError =>
+      'Could not check account access. Check your connection and try again.';
+
+  @override
+  String get adminSignIn => 'Administrator sign-in';
+
+  @override
+  String get memberResetTitle => 'Set a new password';
+
+  @override
+  String get memberResetBody =>
+      'Ask reception for a one-time reset code after verifying your identity, then enter it with your membership number and new password.';
+
+  @override
+  String get resetCodeLabel => 'Reset code';
+
+  @override
+  String get temporaryPasswordLabel => 'Temporary password (membership number)';
+
+  @override
+  String get continueSetup => 'Continue';
+
+  @override
+  String get chooseDifferentPassword =>
+      'Choose 8–128 characters, different from your membership number.';
 }

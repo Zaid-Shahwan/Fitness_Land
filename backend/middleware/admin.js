@@ -2,15 +2,19 @@ function createAdminMiddleware({ auth, db }) {
   return async function requireAdmin(req, res, next) {
     try {
       const authorization = req.headers.authorization || '';
-      const [scheme, token] = authorization.split(' ');
+      const match = /^Bearer ([^\s]+)$/.exec(authorization);
 
-      if (scheme !== 'Bearer' || !token) {
+      if (!match) {
         return res.status(401).json({
           error: 'unauthorized',
         });
       }
 
-      const decodedToken = await auth.verifyIdToken(token);
+      const decodedToken = await auth.verifyIdToken(match[1], true);
+
+      if (decodedToken.email_verified !== true) {
+        return res.status(403).json({ error: 'verification_required' });
+      }
 
       const adminDoc = await db
         .collection('users')

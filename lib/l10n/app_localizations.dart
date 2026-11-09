@@ -221,13 +221,13 @@ abstract class AppLocalizations {
   /// No description provided for @signUpTitle.
   ///
   /// In en, this message translates to:
-  /// **'Create your account'**
+  /// **'First-time setup'**
   String get signUpTitle;
 
   /// No description provided for @signUpSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Join Fitness Land in under a minute.'**
+  /// **'For first access, enter your membership number as both ID and temporary password. You must then choose a new personal password.'**
   String get signUpSubtitle;
 
   /// No description provided for @resetTitle.
@@ -260,18 +260,6 @@ abstract class AppLocalizations {
   /// **'Phone number'**
   String get phoneNumberLabel;
 
-  /// No description provided for @initialPasswordHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Your initial password is your membership number.'**
-  String get initialPasswordHint;
-
-  /// No description provided for @sendVerificationCodeButton.
-  ///
-  /// In en, this message translates to:
-  /// **'Send verification code'**
-  String get sendVerificationCodeButton;
-
   /// No description provided for @passwordLabel.
   ///
   /// In en, this message translates to:
@@ -299,7 +287,7 @@ abstract class AppLocalizations {
   /// No description provided for @signUpButton.
   ///
   /// In en, this message translates to:
-  /// **'Create account'**
+  /// **'First-time setup'**
   String get signUpButton;
 
   /// No description provided for @resetSendButton.
@@ -413,7 +401,7 @@ abstract class AppLocalizations {
   /// No description provided for @authErrorInvalidCredentials.
   ///
   /// In en, this message translates to:
-  /// **'Incorrect email or password.'**
+  /// **'Incorrect sign-in details or code.'**
   String get authErrorInvalidCredentials;
 
   /// No description provided for @authErrorEmailInUse.
@@ -457,6 +445,126 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Something went wrong. Please try again.'**
   String get authErrorUnknown;
+
+  /// No description provided for @activationCodeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Activation code'**
+  String get activationCodeLabel;
+
+  /// No description provided for @activationFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Check your membership number and password. If setup is already complete, use your personal password.'**
+  String get activationFailed;
+
+  /// No description provided for @verifyEmailTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify your email'**
+  String get verifyEmailTitle;
+
+  /// No description provided for @verifyEmailBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the verification link in your email, then return here. If the link expired or is invalid, request a new email.'**
+  String get verifyEmailBody;
+
+  /// No description provided for @verifyEmailSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send verification email'**
+  String get verifyEmailSend;
+
+  /// No description provided for @verifyEmailCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'I have verified my email'**
+  String get verifyEmailCheck;
+
+  /// No description provided for @verifyEmailSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification email sent. You can request another after 60 seconds.'**
+  String get verifyEmailSent;
+
+  /// No description provided for @verifyEmailPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Your email is not verified yet. Open the latest email link and try again.'**
+  String get verifyEmailPending;
+
+  /// No description provided for @verificationCooldown.
+  ///
+  /// In en, this message translates to:
+  /// **'Please wait before requesting another email.'**
+  String get verificationCooldown;
+
+  /// No description provided for @accessTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Account access'**
+  String get accessTitle;
+
+  /// No description provided for @accessDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'Your account does not have an active membership. Contact the gym to activate or renew it.'**
+  String get accessDenied;
+
+  /// No description provided for @accessRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Check access again'**
+  String get accessRetry;
+
+  /// No description provided for @accessError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not check account access. Check your connection and try again.'**
+  String get accessError;
+
+  /// No description provided for @adminSignIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Administrator sign-in'**
+  String get adminSignIn;
+
+  /// No description provided for @memberResetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Set a new password'**
+  String get memberResetTitle;
+
+  /// No description provided for @memberResetBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask reception for a one-time reset code after verifying your identity, then enter it with your membership number and new password.'**
+  String get memberResetBody;
+
+  /// No description provided for @resetCodeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset code'**
+  String get resetCodeLabel;
+
+  /// No description provided for @temporaryPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Temporary password (membership number)'**
+  String get temporaryPasswordLabel;
+
+  /// No description provided for @continueSetup.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get continueSetup;
+
+  /// No description provided for @chooseDifferentPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose 8–128 characters, different from your membership number.'**
+  String get chooseDifferentPassword;
 }
 
 class _AppLocalizationsDelegate

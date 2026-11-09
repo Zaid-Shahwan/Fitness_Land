@@ -7,7 +7,7 @@ import '../../../core/routing/app_routes.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/utils/validators.dart';
 import '../../../l10n/app_localizations.dart';
-import '../../../services/firebase/firebase_providers.dart';
+import '../application/auth_providers.dart';
 import '../../../shared/widgets/password_field.dart';
 import 'auth_error_text.dart';
 import 'widgets/auth_scaffold.dart';
@@ -21,15 +21,16 @@ class SignInPage extends ConsumerStatefulWidget {
 
 class _SignInPageState extends ConsumerState<SignInPage> {
   final _formKey = GlobalKey<FormState>();
-  final _membershipNumber = TextEditingController();
+  final _email = TextEditingController();
   final _password = TextEditingController();
 
   bool _loading = false;
+  bool _admin = false;
   String? _error;
 
   @override
   void dispose() {
-    _membershipNumber.dispose();
+    _email.dispose();
     _password.dispose();
     super.dispose();
   }
@@ -45,11 +46,23 @@ class _SignInPageState extends ConsumerState<SignInPage> {
     });
 
     try {
-      await ref.read(memberAuthApiProvider).signIn(
-        membershipNumber: _membershipNumber.text,
-        password: _password.text,
-      );
+      final repository = ref.read(authRepositoryProvider);
+      if (_admin) {
+        await repository.signIn(
+          email: _email.text.trim(),
+          password: _password.text,
+        );
+      } else {
+        await repository.signInMember(
+          membershipNumber: _email.text.trim(),
+          password: _password.text,
+        );
+      }
     } on AuthException catch (e) {
+      if (e.code == AuthErrorCode.passwordSetupRequired && mounted) {
+        context.go(AppRoutes.signUp, extra: _email.text.trim());
+        return;
+      }
       if (mounted) {
         setState(() => _error = authErrorMessage(l10n, e.code));
       }
@@ -72,21 +85,43 @@ class _SignInPageState extends ConsumerState<SignInPage> {
       title: l10n.signInTitle,
       subtitle: l10n.signInSubtitle,
       children: [
+        SwitchListTile(
+          title: Text(l10n.adminSignIn),
+          value: _admin,
+          onChanged: _loading
+              ? null
+              : (value) => setState(() {
+                  _admin = value;
+                  _email.clear();
+                  _password.clear();
+                  _error = null;
+                }),
+        ),
         Form(
           key: _formKey,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               TextFormField(
-                key: const Key('membershipNumberField'),
-                controller: _membershipNumber,
+                key: Key(_admin ? 'emailField' : 'membershipNumberField'),
+                controller: _email,
                 enabled: !_loading,
-                textCapitalization: TextCapitalization.characters,
+                keyboardType: _admin
+                    ? TextInputType.emailAddress
+                    : TextInputType.text,
+                autofillHints: const [
+                  AutofillHints.username,
+                  AutofillHints.email,
+                ],
                 autocorrect: false,
                 textInputAction: TextInputAction.next,
-                validator: (value) => Validators.notEmpty(l10n, value),
+                validator: (value) => _admin
+                    ? Validators.email(l10n, value)
+                    : Validators.notEmpty(l10n, value),
                 decoration: InputDecoration(
-                  labelText: l10n.membershipNumberLabel,
+                  labelText: _admin
+                      ? l10n.emailLabel
+                      : l10n.membershipNumberLabel,
                 ),
               ),
               const SizedBox(height: AppSpacing.md),
@@ -108,7 +143,11 @@ class _SignInPageState extends ConsumerState<SignInPage> {
           child: TextButton(
             onPressed: _loading
                 ? null
-                : () => context.push(AppRoutes.forgotPassword),
+                : () => context.push(
+                    _admin
+                        ? AppRoutes.adminPasswordReset
+                        : AppRoutes.forgotPassword,
+                  ),
             child: Text(l10n.forgotPasswordLink),
           ),
         ),
@@ -128,9 +167,7 @@ class _SignInPageState extends ConsumerState<SignInPage> {
           children: [
             Text(l10n.noAccountPrompt),
             TextButton(
-              onPressed: _loading
-                  ? null
-                  : () => context.push(AppRoutes.signUp),
+              onPressed: _loading ? null : () => context.push(AppRoutes.signUp),
               child: Text(l10n.signUpButton),
             ),
           ],

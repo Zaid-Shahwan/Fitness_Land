@@ -1,7 +1,7 @@
+import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../services/firebase/firebase_providers.dart';
-import '../../profile/application/profile_providers.dart';
 import '../data/firebase_auth_repository.dart';
 import '../domain/auth_repository.dart';
 import '../domain/auth_user.dart';
@@ -9,7 +9,7 @@ import '../domain/auth_user.dart';
 final authRepositoryProvider = Provider<AuthRepository>(
   (ref) => FirebaseAuthRepository(
     auth: ref.watch(firebaseAuthProvider),
-    profiles: ref.watch(userProfileRepositoryProvider),
+    members: ref.watch(memberAuthApiProvider),
   ),
 );
 
@@ -17,3 +17,13 @@ final authRepositoryProvider = Provider<AuthRepository>(
 final authStateProvider = StreamProvider<AuthUser?>(
   (ref) => ref.watch(authRepositoryProvider).authStateChanges(),
 );
+
+/// Every signed-in account must pass backend authorization.
+final accountAccessProvider = FutureProvider<Map<String, dynamic>>((ref) async {
+  final user = ref.watch(authStateProvider).value;
+  if (user == null) return {'allowed': false};
+  // Refresh expiry/renewal while the app stays open. Rules enforce exact expiry.
+  final timer = Timer(const Duration(minutes: 1), ref.invalidateSelf);
+  ref.onDispose(timer.cancel);
+  return ref.watch(memberAuthApiProvider).getAccess();
+});

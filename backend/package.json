@@ -4,8 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "test": "node --test",
+    "start": "node server.js",
+    "membership:preview": "node scripts/membership-lifecycle.js",
+    "membership:reconcile": "node scripts/membership-lifecycle.js --apply"
   },
   "keywords": [],
   "author": "",
@@ -14,8 +16,20 @@
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
+    "csv-parse": "7.0.3",
     "dotenv": "^18.0.7",
+    "exceljs": "4.4.0",
     "express": "^5.3.0",
-    "firebase-admin": "^14.5.0"
+    "firebase-admin": "^14.5.0",
+    "nodemailer": "^10.2.1",
+    "yauzl": "3.4.0"
+  },
+  "overrides": {
+    "exceljs": {
+      "uuid": "11.1.1"
+    },
+    "firebase-admin": {
+      "rimraf": "6.1.4"
+    }
   }
 }

@@ -4,10 +4,13 @@ import 'package:go_router/go_router.dart';
 
 import '../../features/authentication/application/auth_providers.dart';
 import '../../features/authentication/presentation/forgot_password_page.dart';
-import '../../features/authentication/presentation/phone_verification_page.dart';
+import '../../features/authentication/presentation/verify_email_page.dart';
+import '../../features/authentication/presentation/account_access_page.dart';
+import '../../features/admin/admin_page.dart';
 import '../../features/authentication/presentation/sign_in_page.dart';
 import '../../features/authentication/presentation/sign_up_page.dart';
 import '../../features/profile/profile_page.dart';
+import '../../features/membership/membership_page.dart';
 import '../../features/shell/main_shell.dart';
 import '../../features/splash/splash_screen.dart';
 import '../../l10n/app_localizations.dart';
@@ -18,8 +21,8 @@ import 'app_routes.dart';
 const Set<String> _publicRoutes = {
   AppRoutes.signIn,
   AppRoutes.signUp,
-  AppRoutes.phoneVerification,
   AppRoutes.forgotPassword,
+  AppRoutes.adminPasswordReset,
 };
 
 /// Handles authentication-based navigation.
@@ -40,15 +43,23 @@ String? _redirect(Ref ref, GoRouterState state) {
     return isPublicRoute ? null : AppRoutes.signIn;
   }
 
-  // Keep the user on the phone verification route while activation
-  // is in progress, even if Firebase authentication changes.
-  if (location == AppRoutes.phoneVerification) {
-    return null;
+  final access = ref.read(accountAccessProvider);
+  if (access.isLoading && !access.hasValue) {
+    return location == AppRoutes.splash ? null : AppRoutes.splash;
   }
-
-  // Signed-in users should not return to sign-in or sign-up.
-  if (isPublicRoute || location == AppRoutes.splash) {
-    return AppRoutes.home;
+  if (access.value?['requiresVerification'] == true) {
+    return location == AppRoutes.verifyEmail ? null : AppRoutes.verifyEmail;
+  }
+  if (access.hasError || access.value?['allowed'] != true) {
+    return location == AppRoutes.accountAccess ? null : AppRoutes.accountAccess;
+  }
+  final isAdmin = access.value?['role'] == 'admin';
+  if (location == AppRoutes.admin && !isAdmin) return AppRoutes.home;
+  if (isPublicRoute ||
+      location == AppRoutes.splash ||
+      location == AppRoutes.verifyEmail ||
+      location == AppRoutes.accountAccess) {
+    return isAdmin ? AppRoutes.admin : AppRoutes.home;
   }
 
   return null;
@@ -59,6 +70,10 @@ final routerProvider = Provider<GoRouter>((ref) {
   final refreshNotifier = ValueNotifier<int>(0);
 
   ref.listen(authStateProvider, (previous, next) {
+    refreshNotifier.value++;
+  });
+
+  ref.listen(accountAccessProvider, (previous, next) {
     refreshNotifier.value++;
   });
 
@@ -82,44 +97,34 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: AppRoutes.signUp,
-        builder: (context, state) => const SignUpPage(),
+        builder: (context, state) => SignUpPage(
+          initialMember: state.extra is String ? state.extra as String : null,
+        ),
       ),
       GoRoute(
-        path: AppRoutes.phoneVerification,
-        builder: (context, state) {
-          final extra = state.extra;
-
-          if (extra is! Map<String, dynamic>) {
-            return const _InvalidVerificationSessionPage();
-          }
-
-          final verificationId = extra['verificationId'];
-          final membershipNumber = extra['membershipNumber'];
-          final phoneNumber = extra['phoneNumber'];
-          final resendToken = extra['resendToken'];
-
-          if (verificationId is! String ||
-              membershipNumber is! String ||
-              phoneNumber is! String) {
-            return const _InvalidVerificationSessionPage();
-          }
-
-          return PhoneVerificationPage(
-            verificationId: verificationId,
-            membershipNumber: membershipNumber,
-            phoneNumber: phoneNumber,
-            resendToken: resendToken is int ? resendToken : null,
-          );
-        },
+        path: AppRoutes.verifyEmail,
+        builder: (context, state) => const VerifyEmailPage(),
+      ),
+      GoRoute(
+        path: AppRoutes.accountAccess,
+        builder: (context, state) => const AccountAccessPage(),
+      ),
+      GoRoute(
+        path: AppRoutes.admin,
+        builder: (context, state) => const AdminPage(),
       ),
       GoRoute(
         path: AppRoutes.forgotPassword,
-        builder: (context, state) => const ForgotPasswordPage(),
+        builder: (context, state) => const SignUpPage(resetPassword: true),
       ),
 
       // ---------------------------------------------------------------
       // Main application shell
       // ---------------------------------------------------------------
+      GoRoute(
+        path: AppRoutes.adminPasswordReset,
+        builder: (context, state) => const ForgotPasswordPage(),
+      ),
       StatefulShellRoute.indexedStack(
         builder: (context, state, navigationShell) {
           return MainShell(navigationShell: navigationShell);
@@ -151,10 +156,7 @@ final routerProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.membership,
-                builder: (context, state) => SectionPlaceholder(
-                  title: AppLocalizations.of(context).navMembership,
-                  icon: Icons.card_membership_outlined,
-                ),
+                builder: (context, state) => const MembershipPage(),
               ),
             ],
           ),
@@ -186,25 +188,3 @@ final routerProvider = Provider<GoRouter>((ref) {
 
   return router;
 });
-
-/// Shown if the phone verification route receives invalid or missing data.
-class _InvalidVerificationSessionPage extends StatelessWidget {
-  const _InvalidVerificationSessionPage();
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('Phone Verification')),
-      body: const Center(
-        child: Padding(
-          padding: EdgeInsets.all(24),
-          child: Text(
-            'Your verification session is invalid or expired. '
-            'Please return to sign up and try again.',
-            textAlign: TextAlign.center,
-          ),
-        ),
-      ),
-    );
-  }
-}

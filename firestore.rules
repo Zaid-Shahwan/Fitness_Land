@@ -1,77 +1,34 @@
 rules_version = '2';
-
 service cloud.firestore {
   match /databases/{database}/documents {
-
-    // ---------- helpers ----------
-    function signedIn() {
+    function verified() {
       return request.auth != null;
     }
-
-    function isOwner(uid) {
-      return signedIn() && request.auth.uid == uid;
+    function activeProfile(uid) {
+      let profile = get(/databases/$(database)/documents/users/$(uid)).data;
+      return profile.isActive == true && ((profile.role == 'admin' && request.auth.token.email_verified == true) || (
+        profile.role == 'member' && profile.credentialVersion == request.auth.token.credentialVersion && activeMember(profile.memberId, uid)
+      ));
     }
-
-    function roleOf(uid) {
-      return get(/databases/$(database)/documents/users/$(uid)).data.role;
+    function activeMember(memberId, uid) {
+      let member = get(/databases/$(database)/documents/members/$(memberId)).data;
+      return member.uid == uid
+        && member.status == 'active' && member.expiresAt > request.time
+        && (!member.keys().hasAny(['startsAt']) || member.startsAt <= request.time);
     }
-
-    function hasProfile(uid) {
-      return exists(/databases/$(database)/documents/users/$(uid));
-    }
-
-    // Roles live in users/{uid}.role. Only an admin (or the Firebase
-    // console, which bypasses rules) can change them.
-    function isAdmin() {
-      return signedIn() && hasProfile(request.auth.uid)
-        && roleOf(request.auth.uid) == 'admin';
-    }
-
-    function isStaff() {
-      return signedIn() && hasProfile(request.auth.uid)
-        && roleOf(request.auth.uid) in ['admin', 'staff'];
-    }
-
-    function validName(value) {
-      return value is string && value.size() >= 1 && value.size() <= 80;
-    }
-
-    // ---------- users/{userId} ----------
-    match /users/{userId} {
-      allow read: if isOwner(userId) || isStaff();
-
-      // A new account can only create its own profile as a plain member.
-      allow create: if isOwner(userId)
-        && request.resource.data.keys().hasOnly(
-             ['email', 'displayName', 'role', 'createdAt', 'updatedAt'])
-        && request.resource.data.keys().hasAll(
-             ['email', 'displayName', 'role', 'createdAt', 'updatedAt'])
-        && request.resource.data.role == 'member'
-        && request.resource.data.email == request.auth.token.email
-        && validName(request.resource.data.displayName)
-        && request.resource.data.createdAt == request.time
+    match /users/{uid} {
+      allow read: if verified() && request.auth.uid == uid && activeProfile(uid);
+      allow update: if verified() && request.auth.uid == uid && activeProfile(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['displayName', 'updatedAt'])
+        && request.resource.data.displayName is string
+        && request.resource.data.displayName.size() >= 1
+        && request.resource.data.displayName.size() <= 100
         && request.resource.data.updatedAt == request.time;
-
-      // Members may edit only their name; the role can never change here.
-      allow update: if (
-          isOwner(userId)
-          && request.resource.data.diff(resource.data).affectedKeys()
-               .hasOnly(['displayName', 'updatedAt'])
-          && validName(request.resource.data.displayName)
-          && request.resource.data.updatedAt == request.time
-        )
-        || (
-          isAdmin()
-          && request.resource.data.role in ['member', 'staff', 'admin']
-        );
-
-      // Account deletion removes the user's own profile.
-      allow delete: if isOwner(userId) || isAdmin();
+      // Provisioning, role assignment and deletion are trusted backend tasks.
+      allow create, delete: if false;
     }
-
-    // Everything else (including users/{uid}/... subcollections, plans,
-    // programs, announcements) is denied until its rules are added in the
-    // phase that introduces it.
+    // Memberships, activation secrets, rate counters, email indexes and all
+    // future collections remain private. The backend returns allowlisted data.
     match /{document=**} {
       allow read, write: if false;
     }

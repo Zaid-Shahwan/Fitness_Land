@@ -1,6 +1,21 @@
+import 'package:flutter/foundation.dart';
+
 class AppConfig {
   AppConfig._();
-
-  // Android Emulator connects to the computer through 10.0.2.2.
-  static const String apiBaseUrl = 'http://10.0.2.2:3000';
+  static const _configuredUrl = String.fromEnvironment(
+    'API_BASE_URL',
+    defaultValue: 'http://10.0.2.2:3000',
+  );
+  static String get apiBaseUrl {
+    final uri = Uri.tryParse(_configuredUrl);
+    if (uri == null ||
+        uri.host.isEmpty ||
+        !['http', 'https'].contains(uri.scheme) ||
+        (kReleaseMode && uri.scheme != 'https')) {
+      throw StateError(
+        'Set API_BASE_URL to a valid HTTPS backend URL for release builds.',
+      );
+    }
+    return _configuredUrl;
+  }
 }

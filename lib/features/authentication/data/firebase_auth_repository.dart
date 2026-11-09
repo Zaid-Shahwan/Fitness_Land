@@ -1,19 +1,20 @@
 import 'package:firebase_auth/firebase_auth.dart';
+import 'member_auth_api.dart';
 
 import '../../../core/errors/auth_exception.dart';
-import '../../profile/data/user_profile_repository.dart';
 import '../domain/auth_repository.dart';
 import '../domain/auth_user.dart';
 
 class FirebaseAuthRepository implements AuthRepository {
   FirebaseAuthRepository({
     required FirebaseAuth auth,
-    required UserProfileRepository profiles,
+    required MemberAuthApi members,
   }) : _auth = auth,
-       _profiles = profiles;
-
+       _members = members;
+  final MemberAuthApi _members;
   final FirebaseAuth _auth;
-  final UserProfileRepository _profiles;
+  DateTime? _lastVerificationSent;
+  String? _lastVerificationUid;
 
   @override
   Stream<AuthUser?> authStateChanges() => _auth.userChanges().map(_toAuthUser);
@@ -30,62 +31,22 @@ class FirebaseAuthRepository implements AuthRepository {
   }
 
   @override
-  Future<void> signUp({
-    required String name,
-    required String email,
-    required String password,
-  }) async {
+  Future<void> signIn({required String email, required String password}) async {
     try {
-      final credential = await _auth.createUserWithEmailAndPassword(
-        email: email.trim(),
+      await _auth.signInWithEmailAndPassword(
+        email: email.trim().toLowerCase(),
         password: password,
       );
-      final user = credential.user!;
-      final displayName = name.trim();
-      await user.updateDisplayName(displayName);
-      await _profiles.createIfMissing(
-        uid: user.uid,
-        email: user.email ?? email.trim(),
-        displayName: displayName,
-      );
-      try {
-        await user.sendEmailVerification();
-      } catch (_) {
-        // Not critical: the user can resend it from the profile screen.
-      }
     } on FirebaseAuthException catch (e) {
       throw AuthException(_mapCode(e.code));
-    } on FirebaseException {
-      // The account exists but the profile write failed (for example rules
-      // not deployed yet). The profile is created on the next sign-in.
-      throw const AuthException(AuthErrorCode.unknown);
     }
   }
 
   @override
-  Future<void> signIn({required String email, required String password}) async {
-    try {
-      final credential = await _auth.signInWithEmailAndPassword(
-        email: email.trim(),
-        password: password,
-      );
-      final user = credential.user;
-      if (user != null) {
-        // Repairs accounts whose profile document was never created.
-        try {
-          await _profiles.createIfMissing(
-            uid: user.uid,
-            email: user.email ?? email.trim(),
-            displayName: user.displayName ?? (user.email ?? email).split('@').first,
-          );
-        } catch (_) {
-          // Sign-in itself succeeded; do not block it.
-        }
-      }
-    } on FirebaseAuthException catch (e) {
-      throw AuthException(_mapCode(e.code));
-    }
-  }
+  Future<void> signInMember({
+    required String membershipNumber,
+    required String password,
+  }) => _members.signIn(membershipNumber: membershipNumber, password: password);
 
   @override
   Future<void> signOut() => _auth.signOut();
@@ -104,7 +65,34 @@ class FirebaseAuthRepository implements AuthRepository {
   @override
   Future<void> resendVerificationEmail() async {
     try {
-      await _auth.currentUser?.sendEmailVerification();
+      final user = _auth.currentUser;
+      if (user == null) {
+        throw const AuthException(AuthErrorCode.invalidCredentials);
+      }
+      if (user.emailVerified) return;
+      if (_lastVerificationUid == user.uid &&
+          _lastVerificationSent != null &&
+          DateTime.now().difference(_lastVerificationSent!).inSeconds < 60) {
+        throw const AuthException(AuthErrorCode.tooManyRequests);
+      }
+      await user.sendEmailVerification();
+      _lastVerificationSent = DateTime.now();
+      _lastVerificationUid = user.uid;
+    } on FirebaseAuthException catch (e) {
+      throw AuthException(_mapCode(e.code));
+    }
+  }
+
+  @override
+  Future<bool> refreshVerification() async {
+    try {
+      await _auth.currentUser?.reload();
+      final user = _auth.currentUser;
+      if (user == null) {
+        throw const AuthException(AuthErrorCode.invalidCredentials);
+      }
+      await user.getIdToken(true);
+      return user.emailVerified;
     } on FirebaseAuthException catch (e) {
       throw AuthException(_mapCode(e.code));
     }

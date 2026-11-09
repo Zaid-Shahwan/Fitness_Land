@@ -32,12 +32,17 @@ class FakeAuthRepository implements AuthRepository {
   }
 
   @override
-  Future<void> signUp({
-    required String name,
-    required String email,
+  Future<void> signInMember({
+    required String membershipNumber,
     required String password,
   }) async {
-    _emit(AuthUser(uid: 'u1', email: email.trim(), displayName: name.trim()));
+    if (password == membershipNumber) {
+      throw const AuthException(AuthErrorCode.passwordSetupRequired);
+    }
+    if (password == 'wrong-pass') {
+      throw const AuthException(AuthErrorCode.invalidCredentials);
+    }
+    _emit(const AuthUser(uid: 'u1'));
   }
 
   @override
@@ -48,4 +53,7 @@ class FakeAuthRepository implements AuthRepository {
 
   @override
   Future<void> resendVerificationEmail() async {}
+
+  @override
+  Future<bool> refreshVerification() async => _user?.emailVerified ?? false;
 }
