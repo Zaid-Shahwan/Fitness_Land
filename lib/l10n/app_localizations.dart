@@ -98,6 +98,12 @@ abstract class AppLocalizations {
     Locale('en'),
   ];
 
+  /// No description provided for @loginIdentifierLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Email or membership number'**
+  String get loginIdentifierLabel;
+
   /// No description provided for @appName.
   ///
   /// In en, this message translates to:
@@ -565,6 +571,192 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Choose 8–128 characters, different from your membership number.'**
   String get chooseDifferentPassword;
+
+  /// No description provided for @membershipNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Membership number'**
+  String get membershipNumber;
+
+  /// No description provided for @membershipFullName.
+  ///
+  /// In en, this message translates to:
+  /// **'Full name'**
+  String get membershipFullName;
+
+  /// No description provided for @membershipPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription plan'**
+  String get membershipPlan;
+
+  /// No description provided for @membershipStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start date'**
+  String get membershipStart;
+
+  /// No description provided for @membershipExpiry.
+  ///
+  /// In en, this message translates to:
+  /// **'Expiration date'**
+  String get membershipExpiry;
+
+  /// No description provided for @membershipDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Days remaining'**
+  String get membershipDays;
+
+  /// No description provided for @membershipElapsed.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription elapsed'**
+  String get membershipElapsed;
+
+  /// No description provided for @membershipActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Active'**
+  String get membershipActive;
+
+  /// No description provided for @membershipSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Expiring soon'**
+  String get membershipSoon;
+
+  /// No description provided for @membershipExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired'**
+  String get membershipExpired;
+
+  /// No description provided for @membershipSuspended.
+  ///
+  /// In en, this message translates to:
+  /// **'Suspended'**
+  String get membershipSuspended;
+
+  /// No description provided for @membershipCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled'**
+  String get membershipCancelled;
+
+  /// No description provided for @membershipPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending activation'**
+  String get membershipPending;
+
+  /// No description provided for @membershipUpcoming.
+  ///
+  /// In en, this message translates to:
+  /// **'Not started yet'**
+  String get membershipUpcoming;
+
+  /// No description provided for @membershipUnknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Status unavailable'**
+  String get membershipUnknown;
+
+  /// No description provided for @membershipRenewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Renew at the gym'**
+  String get membershipRenewTitle;
+
+  /// No description provided for @membershipRenew.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact gym administration with your membership number to renew or discuss your subscription.'**
+  String get membershipRenew;
+
+  /// No description provided for @membershipExpiredNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Your subscription has expired. Contact the gym to renew your membership.'**
+  String get membershipExpiredNotice;
+
+  /// No description provided for @membershipDatesUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription duration is unavailable. Contact administration to check your dates.'**
+  String get membershipDatesUnavailable;
+
+  /// No description provided for @membershipEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No membership details are available. Contact gym administration.'**
+  String get membershipEmpty;
+
+  /// No description provided for @membershipError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load your membership. Check your connection and try again.'**
+  String get membershipError;
+
+  /// No description provided for @membershipRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get membershipRetry;
+
+  /// No description provided for @membershipRefresh.
+  ///
+  /// In en, this message translates to:
+  /// **'Refresh membership'**
+  String get membershipRefresh;
+
+  /// No description provided for @membershipMonthly.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly membership'**
+  String get membershipMonthly;
+
+  /// No description provided for @membershipQuarterly.
+  ///
+  /// In en, this message translates to:
+  /// **'Three-month membership'**
+  String get membershipQuarterly;
+
+  /// No description provided for @membershipHalfYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Six-month membership'**
+  String get membershipHalfYear;
+
+  /// No description provided for @membershipYearly.
+  ///
+  /// In en, this message translates to:
+  /// **'Annual membership'**
+  String get membershipYearly;
+
+  /// No description provided for @membershipWeekly.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekly membership'**
+  String get membershipWeekly;
+
+  /// No description provided for @membershipDaily.
+  ///
+  /// In en, this message translates to:
+  /// **'Day membership'**
+  String get membershipDaily;
+
+  /// No description provided for @membershipCustom.
+  ///
+  /// In en, this message translates to:
+  /// **'Gym membership'**
+  String get membershipCustom;
+
+  /// No description provided for @navMembershipShort.
+  ///
+  /// In en, this message translates to:
+  /// **'My pass'**
+  String get navMembershipShort;
 }
 
 class _AppLocalizationsDelegate

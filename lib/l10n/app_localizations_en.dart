@@ -9,6 +9,9 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
+  String get loginIdentifierLabel => 'Email or membership number';
+
+  @override
   String get appName => 'Fitness Land';
 
   @override
@@ -265,4 +268,102 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get chooseDifferentPassword =>
       'Choose 8–128 characters, different from your membership number.';
+
+  @override
+  String get membershipNumber => 'Membership number';
+
+  @override
+  String get membershipFullName => 'Full name';
+
+  @override
+  String get membershipPlan => 'Subscription plan';
+
+  @override
+  String get membershipStart => 'Start date';
+
+  @override
+  String get membershipExpiry => 'Expiration date';
+
+  @override
+  String get membershipDays => 'Days remaining';
+
+  @override
+  String get membershipElapsed => 'Subscription elapsed';
+
+  @override
+  String get membershipActive => 'Active';
+
+  @override
+  String get membershipSoon => 'Expiring soon';
+
+  @override
+  String get membershipExpired => 'Expired';
+
+  @override
+  String get membershipSuspended => 'Suspended';
+
+  @override
+  String get membershipCancelled => 'Cancelled';
+
+  @override
+  String get membershipPending => 'Pending activation';
+
+  @override
+  String get membershipUpcoming => 'Not started yet';
+
+  @override
+  String get membershipUnknown => 'Status unavailable';
+
+  @override
+  String get membershipRenewTitle => 'Renew at the gym';
+
+  @override
+  String get membershipRenew =>
+      'Contact gym administration with your membership number to renew or discuss your subscription.';
+
+  @override
+  String get membershipExpiredNotice =>
+      'Your subscription has expired. Contact the gym to renew your membership.';
+
+  @override
+  String get membershipDatesUnavailable =>
+      'Subscription duration is unavailable. Contact administration to check your dates.';
+
+  @override
+  String get membershipEmpty =>
+      'No membership details are available. Contact gym administration.';
+
+  @override
+  String get membershipError =>
+      'Could not load your membership. Check your connection and try again.';
+
+  @override
+  String get membershipRetry => 'Try again';
+
+  @override
+  String get membershipRefresh => 'Refresh membership';
+
+  @override
+  String get membershipMonthly => 'Monthly membership';
+
+  @override
+  String get membershipQuarterly => 'Three-month membership';
+
+  @override
+  String get membershipHalfYear => 'Six-month membership';
+
+  @override
+  String get membershipYearly => 'Annual membership';
+
+  @override
+  String get membershipWeekly => 'Weekly membership';
+
+  @override
+  String get membershipDaily => 'Day membership';
+
+  @override
+  String get membershipCustom => 'Gym membership';
+
+  @override
+  String get navMembershipShort => 'My pass';
 }

@@ -1,5 +1,6 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'member_auth_api.dart';
+import '../../workouts/workout_notifications.dart';
 
 import '../../../core/errors/auth_exception.dart';
 import '../domain/auth_repository.dart';
@@ -49,7 +50,10 @@ class FirebaseAuthRepository implements AuthRepository {
   }) => _members.signIn(membershipNumber: membershipNumber, password: password);
 
   @override
-  Future<void> signOut() => _auth.signOut();
+  Future<void> signOut() async {
+    await WorkoutPushRegistration.detach(_members);
+    await _auth.signOut();
+  }
 
   @override
   Future<void> sendPasswordReset(String email) async {

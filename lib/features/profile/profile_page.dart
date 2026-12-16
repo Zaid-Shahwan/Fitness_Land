@@ -1,3 +1,4 @@
+import '../membership/membership_format.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -6,6 +7,9 @@ import '../../core/theme/app_spacing.dart';
 import '../../l10n/app_localizations.dart';
 import '../authentication/application/auth_providers.dart';
 import 'application/profile_providers.dart';
+import 'member_account_panel.dart';
+import 'profile_photo.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 
 class ProfilePage extends ConsumerWidget {
   const ProfilePage({super.key});
@@ -32,10 +36,14 @@ class ProfilePage extends ConsumerWidget {
               builder: (context) {
                 final snapshot = ref.watch(memberProfileProvider(user.uid));
                 if (snapshot.hasError) {
-                  return const Card(
+                  return Card(
                     child: Padding(
                       padding: EdgeInsets.all(16),
-                      child: Text('Could not load membership details.'),
+                      child: Text(
+                        isArabic
+                            ? 'تعذر تحميل بيانات العضوية.'
+                            : 'Could not load membership details.',
+                      ),
                     ),
                   );
                 }
@@ -66,20 +74,12 @@ class ProfilePage extends ConsumerWidget {
                 final fullName = member['fullName']?.toString() ?? '';
                 final membershipNumber =
                     member['membershipNumber']?.toString() ?? '';
-                final planId = member['planId']?.toString() ?? '—';
-                final status = member['status']?.toString() ?? '—';
-                final expiresAt =
-                    member['expirationDate'] ?? member['expiresAt'];
-
-                String expiryText = '—';
-                final expiryDate = expiresAt is String
-                    ? DateTime.tryParse(expiresAt)
-                    : null;
-                if (expiryDate != null) {
-                  expiryText =
-                      '${expiryDate.year}-${expiryDate.month.toString().padLeft(2, '0')}-${expiryDate.day.toString().padLeft(2, '0')}';
-                }
-
+                final planId = membershipPlan(context, member);
+                final status = member['status']?.toString() ?? '';
+                final expiryText = membershipDate(
+                  context,
+                  member['expirationDate'] ?? member['expiresAt'],
+                );
                 final statusText = switch (status) {
                   'active' => isArabic ? 'فعّال' : 'Active',
                   'pending_activation' =>
@@ -94,6 +94,7 @@ class ProfilePage extends ConsumerWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
+                        ProfilePhoto(key: ValueKey(user.uid), uid: user.uid),
                         _ProfileDetail(
                           label: isArabic ? 'الاسم الكامل' : 'Full name',
                           value: fullName.isEmpty ? '—' : fullName,
@@ -117,6 +118,11 @@ class ProfilePage extends ConsumerWidget {
                               ? 'تاريخ انتهاء الاشتراك'
                               : 'Expiry date',
                           value: expiryText,
+                        ),
+                        const SizedBox(height: AppSpacing.section),
+                        MemberAccountPanel(
+                          key: ValueKey('account-${user.uid}'),
+                          membershipNumber: membershipNumber,
                         ),
                       ],
                     ),
@@ -167,11 +173,59 @@ class ProfilePage extends ConsumerWidget {
                 controller.setThemeMode(selection.first),
           ),
           const SizedBox(height: AppSpacing.lg),
-          Text(
-            l10n.settingsNote,
-            style: theme.textTheme.bodySmall?.copyWith(
-              color: theme.colorScheme.onSurfaceVariant,
-            ),
+          ExpansionTile(
+            title: Text(isArabic ? 'المساعدة والدعم' : 'Help and support'),
+            children: [
+              ListTile(
+                title: Text(
+                  isArabic
+                      ? 'تجديد الاشتراك أو تصحيح بيانات العضوية'
+                      : 'Renew or correct a membership',
+                ),
+                subtitle: Text(
+                  isArabic
+                      ? 'راجع استقبال النادي برقم عضويتك.'
+                      : 'Contact gym reception with your membership number.',
+                ),
+              ),
+              ListTile(
+                title: Text(
+                  isArabic ? 'نسيت كلمة المرور؟' : 'Forgot your password?',
+                ),
+                subtitle: Text(
+                  isArabic
+                      ? 'اطلب من الاستقبال التحقق من هويتك وإصدار رمز إعادة تعيين.'
+                      : 'Ask reception to verify your identity and issue a reset code.',
+                ),
+              ),
+            ],
+          ),
+          ListTile(
+            title: Text(isArabic ? 'حول التطبيق' : 'About the app'),
+            onTap: () async {
+              try {
+                final info = await PackageInfo.fromPlatform();
+                if (context.mounted) {
+                  showAboutDialog(
+                    context: context,
+                    applicationName: l10n.appName,
+                    applicationVersion: '${info.version} (${info.buildNumber})',
+                  );
+                }
+              } catch (_) {
+                if (context.mounted) {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(
+                      content: Text(
+                        isArabic
+                            ? 'تعذر تحميل الإصدار.'
+                            : 'Could not load version information.',
+                      ),
+                    ),
+                  );
+                }
+              }
+            },
           ),
         ],
       ),

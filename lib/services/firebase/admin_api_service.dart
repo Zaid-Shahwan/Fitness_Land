@@ -4,8 +4,9 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:http/http.dart' as http;
 
 class AdminApiException implements Exception {
-  const AdminApiException(this.code);
+  const AdminApiException(this.code, {this.details});
   final String code;
+  final Map<String, dynamic>? details;
 }
 
 class AdminApiService {
@@ -14,6 +15,18 @@ class AdminApiService {
       _baseUrl = baseUrl.replaceFirst(RegExp(r'/+$'), '');
   final FirebaseAuth _auth;
   final String _baseUrl;
+  Future<Map<String, dynamic>> trainingRequest(
+    String method,
+    String path, {
+    Map<String, String>? query,
+    Map<String, dynamic>? body,
+  }) => _request(
+    method,
+    path,
+    query: query,
+    body: body,
+    scope: 'trainer/training',
+  );
   Future<Map<String, dynamic>> _request(
     String method,
     String path, {
@@ -21,13 +34,14 @@ class AdminApiService {
     Map<String, dynamic>? body,
     Uint8List? bytes,
     String? fileName,
+    String scope = 'admin',
   }) async {
     try {
       final token = await _auth.currentUser?.getIdToken();
       if (token == null) throw const AdminApiException('unauthorized');
       final request = http.Request(
         method,
-        Uri.parse('$_baseUrl/admin/$path').replace(queryParameters: query),
+        Uri.parse('$_baseUrl/$scope/$path').replace(queryParameters: query),
       );
       request.headers.addAll({
         'Authorization': 'Bearer $token',
@@ -47,7 +61,7 @@ class AdminApiService {
         response = await client
             .send(request)
             .then(http.Response.fromStream)
-            .timeout(const Duration(seconds: 90));
+            .timeout(Duration(seconds: method == 'GET' ? 20 : 90));
       } finally {
         client.close();
       }
@@ -58,6 +72,9 @@ class AdminApiService {
       if (response.statusCode < 200 || response.statusCode >= 300) {
         throw AdminApiException(
           data['error']?.toString() ?? 'service_unavailable',
+          details: data['details'] is Map<String, dynamic>
+              ? data['details'] as Map<String, dynamic>
+              : null,
         );
       }
       return data;
@@ -127,8 +144,24 @@ class AdminApiService {
   Future<Map<String, dynamic>> resetCode(String id) =>
       _request('POST', 'members/$id/reset-code', body: {});
   Future<Map<String, dynamic>> getPlans() => _request('GET', 'plans');
+  Future<Map<String, dynamic>> publishAnnouncement(Map<String, dynamic> data) =>
+      _request('POST', 'announcements', body: data);
   Future<Map<String, dynamic>> savePlan(String id, Map<String, dynamic> plan) =>
       _request('PUT', 'plans/$id', body: plan);
   Future<Map<String, dynamic>> getRenewals(String id, {String? cursor}) =>
       _request('GET', 'members/$id/renewals', query: {'cursor': ?cursor});
+  Future<Map<String, dynamic>> getTrainers({
+    String query = '',
+    String? cursor,
+  }) => _request('GET', 'trainers', query: {'q': query, 'cursor': ?cursor});
+  Future<Map<String, dynamic>> createTrainer(String name, String email) =>
+      _request('POST', 'trainers', body: {'fullName': name, 'email': email});
+  Future<Map<String, dynamic>> getTrainer(String uid) =>
+      _request('GET', 'trainers/$uid');
+  Future<Map<String, dynamic>> setTrainerActive(String uid, bool active) =>
+      _request('POST', 'trainers/$uid/active', body: {'active': active});
+  Future<Map<String, dynamic>> sendTrainerSetup(String uid, String locale) =>
+      _request('POST', 'trainers/$uid/setup-email', body: {'locale': locale});
+  Future<Map<String, dynamic>> getTrainerProfile() =>
+      _request('GET', 'profile', scope: 'trainer');
 }

@@ -11,11 +11,13 @@ import '../../features/authentication/presentation/sign_in_page.dart';
 import '../../features/authentication/presentation/sign_up_page.dart';
 import '../../features/profile/profile_page.dart';
 import '../../features/membership/membership_page.dart';
+import '../../features/home/member_home_page.dart';
+import '../../features/workouts/workouts_page.dart';
 import '../../features/shell/main_shell.dart';
 import '../../features/splash/splash_screen.dart';
-import '../../l10n/app_localizations.dart';
-import '../../shared/widgets/section_placeholder.dart';
+import '../../features/progress/progress_page.dart';
 import 'app_routes.dart';
+import '../../features/trainer/trainer_page.dart';
 
 /// Routes accessible without an authenticated Firebase user.
 const Set<String> _publicRoutes = {
@@ -44,7 +46,9 @@ String? _redirect(Ref ref, GoRouterState state) {
   }
 
   final access = ref.read(accountAccessProvider);
-  if (access.isLoading && !access.hasValue) {
+  if ((access.isLoading && !access.hasValue) ||
+      (access.value?['_sessionUid'] != null &&
+          access.value?['_sessionUid'] != auth.value?.uid)) {
     return location == AppRoutes.splash ? null : AppRoutes.splash;
   }
   if (access.value?['requiresVerification'] == true) {
@@ -53,13 +57,22 @@ String? _redirect(Ref ref, GoRouterState state) {
   if (access.hasError || access.value?['allowed'] != true) {
     return location == AppRoutes.accountAccess ? null : AppRoutes.accountAccess;
   }
-  final isAdmin = access.value?['role'] == 'admin';
-  if (location == AppRoutes.admin && !isAdmin) return AppRoutes.home;
+  final role = access.value?['role'];
+  final destination = role == 'admin'
+      ? AppRoutes.admin
+      : role == 'trainer'
+      ? AppRoutes.trainer
+      : AppRoutes.home;
+  if (role == 'trainer' && location != AppRoutes.trainer) {
+    return AppRoutes.trainer;
+  }
+  if (role != 'trainer' && location == AppRoutes.trainer) return destination;
+  if (location == AppRoutes.admin && role != 'admin') return destination;
   if (isPublicRoute ||
       location == AppRoutes.splash ||
       location == AppRoutes.verifyEmail ||
       location == AppRoutes.accountAccess) {
-    return isAdmin ? AppRoutes.admin : AppRoutes.home;
+    return destination;
   }
 
   return null;
@@ -67,6 +80,8 @@ String? _redirect(Ref ref, GoRouterState state) {
 
 /// Creates and manages the application's GoRouter.
 final routerProvider = Provider<GoRouter>((ref) {
+  // Recreate navigation on account switches, disposing role screens and dialogs.
+  ref.watch(authStateProvider.select((state) => state.value?.uid));
   final refreshNotifier = ValueNotifier<int>(0);
 
   ref.listen(authStateProvider, (previous, next) {
@@ -111,7 +126,13 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: AppRoutes.admin,
-        builder: (context, state) => const AdminPage(),
+        builder: (context, state) =>
+            AdminPage(key: ValueKey(ref.read(authStateProvider).value?.uid)),
+      ),
+      GoRoute(
+        path: AppRoutes.trainer,
+        builder: (context, state) =>
+            TrainerPage(key: ValueKey(ref.read(authStateProvider).value?.uid)),
       ),
       GoRoute(
         path: AppRoutes.forgotPassword,
@@ -134,10 +155,7 @@ final routerProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.home,
-                builder: (context, state) => SectionPlaceholder(
-                  title: AppLocalizations.of(context).navHome,
-                  icon: Icons.home_outlined,
-                ),
+                builder: (context, state) => const MemberHomePage(),
               ),
             ],
           ),
@@ -145,10 +163,7 @@ final routerProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.workouts,
-                builder: (context, state) => SectionPlaceholder(
-                  title: AppLocalizations.of(context).navWorkouts,
-                  icon: Icons.fitness_center,
-                ),
+                builder: (context, state) => const WorkoutsPage(),
               ),
             ],
           ),
@@ -164,10 +179,7 @@ final routerProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.progress,
-                builder: (context, state) => SectionPlaceholder(
-                  title: AppLocalizations.of(context).navProgress,
-                  icon: Icons.insights_outlined,
-                ),
+                builder: (context, state) => const ProgressPage(),
               ),
             ],
           ),

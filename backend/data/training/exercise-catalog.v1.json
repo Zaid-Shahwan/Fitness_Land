@@ -1,0 +1,886 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "exercises": [
+    {
+      "id": "pushup",
+      "name": {
+        "en": "Push-up",
+        "ar": "تمرين الضغط"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Place hands just wider than shoulders. Keep your trunk straight as you bend and extend your elbows.",
+        "ar": "ضع يديك أوسع قليلاً من كتفيك. حافظ على استقامة الجسم أثناء ثني المرفقين ومدهما."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true
+    },
+    {
+      "id": "row",
+      "name": {
+        "en": "Seated cable row",
+        "ar": "سحب الكابل جلوساً"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Sit tall with feet braced. Draw elbows back beside your ribs, then return with control.",
+        "ar": "اجلس مستقيماً وثبّت قدميك. اسحب مرفقيك بجانب أضلاعك ثم أعد المقبض ببطء."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true
+    },
+    {
+      "id": "raise",
+      "name": {
+        "en": "Lateral raise",
+        "ar": "الرفع الجانبي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand tall with elbows slightly bent. Lift to shoulder height and lower slowly.",
+        "ar": "قف مستقيماً مع ثني المرفقين قليلاً. ارفع حتى مستوى الكتفين ثم اخفض ببطء."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true
+    },
+    {
+      "id": "curl",
+      "name": {
+        "en": "Dumbbell curl",
+        "ar": "ثني الذراع بالدمبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep elbows beside your torso and palms forward. Bend your elbows without swinging, then lower.",
+        "ar": "أبق مرفقيك بجانب جذعك وراحتيك للأمام. اثن المرفقين دون تأرجح ثم اخفض الدمبل."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true
+    },
+    {
+      "id": "pressdown",
+      "name": {
+        "en": "Cable pressdown",
+        "ar": "دفع الكابل للأسفل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Hold a high cable with elbows close to your sides. Press down, then bend your elbows to return.",
+        "ar": "أمسك كابلاً علوياً وأبق مرفقيك بجانبيك. ادفع للأسفل ثم اثن المرفقين للعودة."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true
+    },
+    {
+      "id": "squat",
+      "name": {
+        "en": "Bodyweight squat",
+        "ar": "قرفصاء بوزن الجسم"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand with feet about shoulder-width apart. Bend hips and knees with heels planted, then stand tall.",
+        "ar": "قف وقدماك بعرض الكتفين تقريباً. اثن الوركين والركبتين مع تثبيت الكعبين ثم قف."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true
+    },
+    {
+      "id": "bridge",
+      "name": {
+        "en": "Bird dog",
+        "ar": "مد الذراع والساق المتعاكستين"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "abs"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Begin on hands and knees. Reach one arm forward and the opposite leg back. Return and switch sides.",
+        "ar": "ابدأ على يديك وركبتيك. مد ذراعاً للأمام والساق المقابلة للخلف. عد وبدّل الجهة."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true
+    },
+    {
+      "id": "thruster",
+      "name": {
+        "en": "Dumbbell thruster",
+        "ar": "قرفصاء مع دفع الدمبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "fullBody"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Start with dumbbells at your shoulders. Squat, stand and press overhead. Lower weights to your shoulders before the next rep.",
+        "ar": "ابدأ والدمبلان عند كتفيك. انزل للقرفصاء ثم قف وادفع فوق الرأس. أعد الدمبلين إلى كتفيك قبل التكرار التالي."
+      },
+      "difficulty": "advanced",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true
+    },
+    {
+      "id": "march",
+      "name": {
+        "en": "Standing march",
+        "ar": "المشي في المكان"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "cardio"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand upright and lift one knee, then the other. Keep a steady rhythm. Each knee lift counts as one rep.",
+        "ar": "قف مستقيماً وارفع ركبة ثم الأخرى بإيقاع ثابت. كل رفعة للركبة تحسب تكراراً."
+      },
+      "difficulty": "beginner",
+      "category": "cardio",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true
+    },
+    {
+      "id": "barbell-bench-press",
+      "name": {
+        "en": "Barbell Bench Press",
+        "ar": "ضغط بار مستوي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "incline-dumbbell-press",
+      "name": {
+        "en": "Incline Dumbbell Press",
+        "ar": "ضغط دمبلز مائل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "overhead-shoulder-press",
+      "name": {
+        "en": "Overhead Shoulder Press",
+        "ar": "ضغط أكتاف علوي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "deadlift",
+      "name": {
+        "en": "Deadlift",
+        "ar": "رفعة ميتة"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "pull-up",
+      "name": {
+        "en": "Pull-Up",
+        "ar": "عقلة"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "lat-pulldown",
+      "name": {
+        "en": "Lat Pulldown",
+        "ar": "سحب أمامي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "barbell-row",
+      "name": {
+        "en": "Barbell Row / Bent Over Row",
+        "ar": "تجديف بار منحني"
+      },
+      "aliases": [
+        "Bent Over Rows",
+        "Barbell Rows"
+      ],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "face-pull",
+      "name": {
+        "en": "Face Pull",
+        "ar": "سحب الحبل نحو الوجه"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "barbell-curl",
+      "name": {
+        "en": "Barbell Curl",
+        "ar": "ثني الذراع بالبار"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "compound-squat",
+      "name": {
+        "en": "Squat (compound; equipment unspecified)",
+        "ar": "سكوات (الجهاز غير محدد)"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "romanian-deadlift",
+      "name": {
+        "en": "Romanian Deadlift",
+        "ar": "رفعة ميتة رومانية"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "leg-press",
+      "name": {
+        "en": "Leg Press",
+        "ar": "ضغط الأرجل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "leg-curl",
+      "name": {
+        "en": "Leg Curl",
+        "ar": "ثني الأرجل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "calf-raise",
+      "name": {
+        "en": "Calf Raise",
+        "ar": "رفع السمانة"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "incline-barbell-press",
+      "name": {
+        "en": "Incline Barbell Press",
+        "ar": "ضغط بار مائل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "name": {
+        "en": "Dumbbell Shoulder Press",
+        "ar": "ضغط أكتاف بالدمبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "chest-fly",
+      "name": {
+        "en": "Chest Fly",
+        "ar": "فتح صدر"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "overhead-triceps-extension",
+      "name": {
+        "en": "Overhead Tricep Extension",
+        "ar": "تمديد ترايسبس فوق الرأس"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "straight-arm-pulldown",
+      "name": {
+        "en": "Straight Arm Pulldown",
+        "ar": "سحب بذراعين مستقيمتين"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "hammer-curl",
+      "name": {
+        "en": "Hammer Curl",
+        "ar": "باي شاكوش"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "rear-delt-fly",
+      "name": {
+        "en": "Rear Delt Fly",
+        "ar": "فتح كتف خلفي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": null,
+        "ar": null
+      },
+      "difficulty": null,
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": null,
+      "active": true,
+      "reviewFlags": [
+        "instruction-and-illustration-pending"
+      ],
+      "legacy": false
+    }
+  ]
+}

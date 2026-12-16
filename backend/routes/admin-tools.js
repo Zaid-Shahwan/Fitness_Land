@@ -13,6 +13,24 @@ function createAdminToolsRouter({ db, requireAdmin }) {
       error: error.message.startsWith('invalid_') || error.message === 'activation_in_progress' ? error.message : 'service_unavailable',
     }); }
   };
+  router.post('/announcements', wrap(async (req, res) => {
+    const { requestId, title, titleAr, days } = req.body || {};
+    if (typeof requestId !== 'string' || !/^[a-f0-9]{32}$/.test(requestId) ||
+        typeof title !== 'string' || typeof titleAr !== 'string' || (!title.trim() && !titleAr.trim()) ||
+        title.length > 200 || titleAr.length > 200 || !Number.isInteger(days) || days < 1 || days > 90) throw new Error('invalid_announcement');
+    const ref = db.collection('publishedAnnouncements').doc(requestId);
+    await db.runTransaction(async tx => {
+      const existing = (await tx.get(ref)).data();
+      if (existing) {
+        if (existing.createdBy !== req.user.uid || existing.title !== title.trim() || existing.titleAr !== titleAr.trim() || existing.days !== days) throw new Error('invalid_announcement');
+        return;
+      }
+      const now = new Date();
+      tx.create(ref, { title: title.trim(), titleAr: titleAr.trim(), days, createdBy: req.user.uid, publishedAt: now,
+        expiresAt: new Date(now.getTime() + days * 86400000) });
+    });
+    res.json({ published: true });
+  }));
   router.get('/dashboard', wrap(async (req, res) => {
     const members = db.collection('members'); const now = new Date();
     const queries = [members, members.where('status', '==', 'active').where('expiresAt', '>', now),
@@ -94,6 +112,7 @@ function createAdminToolsRouter({ db, requireAdmin }) {
       if (profile.exists && (profile.data().role !== 'member' || (profile.data().memberId && profile.data().memberId !== ref.id))) throw new Error('invalid_member');
       tx.set(db.collection('memberPasswordResets').doc(ref.id), { ...generated.secret, uid });
       tx.create(ref.collection('audit').doc(), { action: 'reset_code_issued', createdBy: req.user.uid, createdAt: new Date() });
+      tx.create(db.collection('users').doc(uid).collection('notifications').doc(), { kind: 'reset_code_issued', createdAt: new Date() });
     });
     res.json({ membershipNumber: ref.id, activationCode: generated.activationCode,
       activationCodeExpiresAt: generated.secret.activationCodeExpiresAt.toISOString() });

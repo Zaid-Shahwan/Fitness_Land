@@ -64,7 +64,7 @@ void main() {
         ),
         findsOneWidget,
       );
-      expect(find.text('2026-01-01'), findsOneWidget);
+      expect(find.text('Jan 1, 2026'), findsOneWidget);
       expect(find.byType(NavigationBar), findsNothing);
     },
   );

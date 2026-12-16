@@ -129,6 +129,21 @@ test('unmapped phone data is preserved during approved updates', async () => {
   f.data.set('members/FL001',member);f.data.get(f.jobRef.path).updateExisting=true;
   await commitRow({...f,updateExisting:true});assert.equal(f.data.get('members/FL001').phoneNumber,member.phoneNumber);
 });
+test('gym sheet without an email column can update an existing member with a contact email', async () => {
+  const member = { ...memberFields(normalizeRows(table, mapping)[0].data), uid: 'existing', status: 'active' };
+  const row = normalizeRows(table, mapping)[0];
+  row.data.email = '';
+  row.data.fullName = 'Updated Name';
+  row.action = 'existing';
+  row.expected = fingerprint(member);
+  const f = setup(row);
+  f.data.set('members/FL001', member);
+  f.data.get(f.jobRef.path).updateExisting = true;
+  const result = await commitRow({ ...f, updateExisting: true });
+  assert.equal(result.result, 'updated');
+  assert.equal(f.data.get('members/FL001').email, member.email);
+  assert.equal(f.data.get('members/FL001').fullName, 'Updated Name');
+});
 
 test('preview rejects absent, malformed and expired upload timestamps', async () => {
   for (const expiresAt of [undefined, 'invalid', new Date(0)]) {

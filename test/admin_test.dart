@@ -1,3 +1,4 @@
+import 'package:fitness_land/core/theme/app_theme.dart';
 import 'package:fitness_land/features/admin/admin_page.dart';
 import 'package:fitness_land/features/admin/member_excel_service.dart';
 import 'package:fitness_land/features/admin/member_import_panel.dart';
@@ -10,6 +11,9 @@ import 'package:flutter_test/flutter_test.dart';
 
 class FakeAdminApi extends Fake implements AdminApiService {
   bool? confirmedUpdates;
+  int historyRequests = 0;
+  String? lastField, lastQuery, lastStatus;
+  List<Map<String, dynamic>> members = [];
   List<Map<String, dynamic>> history = [];
   @override
   Future<Map<String, dynamic>> getDashboard() async => {
@@ -23,14 +27,24 @@ class FakeAdminApi extends Fake implements AdminApiService {
     'expiring': [],
   };
   @override
-  Future<Map<String, dynamic>> getHistory() async => {'imports': history};
+  Future<Map<String, dynamic>> getHistory() async {
+    historyRequests++;
+    return {'imports': history};
+  }
+
   @override
   Future<Map<String, dynamic>> getMembers({
     String? cursor,
     String query = '',
     String field = 'fullName',
     String status = '',
-  }) async => {'members': [], 'nextCursor': null};
+  }) async {
+    lastField = field;
+    lastQuery = query;
+    lastStatus = status;
+    return {'members': members, 'nextCursor': null};
+  }
+
   @override
   Future<Map<String, dynamic>> confirmImport(
     String id,
@@ -73,6 +87,8 @@ Future<void> pumpAdmin(
   Widget child, {
   Size size = const Size(390, 844),
   Locale locale = const Locale('en'),
+  double textScale = 1,
+  double keyboardHeight = 0,
 }) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
@@ -83,6 +99,14 @@ Future<void> pumpAdmin(
       overrides: [adminApiServiceProvider.overrideWithValue(api)],
       child: MaterialApp(
         locale: locale,
+        theme: AppTheme.light,
+        builder: (context, child) => MediaQuery(
+          data: MediaQuery.of(context).copyWith(
+            textScaler: TextScaler.linear(textScale),
+            viewInsets: EdgeInsets.only(bottom: keyboardHeight),
+          ),
+          child: child!,
+        ),
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         home: child,
@@ -93,6 +117,102 @@ Future<void> pumpAdmin(
 }
 
 void main() {
+  testWidgets('import history loads only when its tab opens and is retained', (
+    tester,
+  ) async {
+    final api = FakeAdminApi();
+    await pumpAdmin(tester, api, const AdminPage());
+    expect(api.historyRequests, 0);
+    await tester.tap(find.byIcon(Icons.history).last);
+    await tester.pumpAndSettle();
+    expect(api.historyRequests, 1);
+    await tester.tap(find.byIcon(Icons.dashboard_outlined).last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.byIcon(Icons.history).last);
+    await tester.pumpAndSettle();
+    expect(api.historyRequests, 1);
+  });
+
+  for (final locale in ['en', 'ar']) {
+    for (final size in [
+      const Size(320, 640),
+      const Size(390, 844),
+      const Size(844, 390),
+      const Size(1200, 900),
+    ]) {
+      testWidgets('admin responsive layout $locale $size', (tester) async {
+        final api = FakeAdminApi()
+          ..members = [
+            {
+              'id': 'FL001',
+              'membershipNumber': 'FL001',
+              'fullName': 'Fitness Test Member With A Long Name',
+              'status': 'pending_activation',
+              'expiresAt': '2026-12-01T00:00:00Z',
+            },
+          ];
+        await pumpAdmin(
+          tester,
+          api,
+          const AdminPage(),
+          size: size,
+          locale: Locale(locale),
+          textScale: 1.5,
+        );
+        expect(tester.takeException(), isNull);
+        await tester.tap(find.byIcon(Icons.people_outline).last);
+        await tester.pumpAndSettle();
+        expect(tester.takeException(), isNull);
+        final search = find.byType(TextField).first;
+        await tester.ensureVisible(search);
+        await tester.enterText(search, 'FL001');
+        await tester.testTextInput.receiveAction(TextInputAction.search);
+        await tester.pumpAndSettle();
+        expect(api.lastQuery, 'FL001');
+        final field = find.byType(DropdownButtonFormField<String>).first;
+        await tester.ensureVisible(field);
+        await tester.tap(field);
+        await tester.pumpAndSettle();
+        await tester.tap(
+          find.text(locale == 'en' ? 'Membership number' : 'رقم العضوية').last,
+        );
+        await tester.pumpAndSettle();
+        expect(api.lastField, 'membershipNumber');
+        expect(tester.takeException(), isNull);
+        await tester.scrollUntilVisible(
+          find.text('Fitness Test Member With A Long Name'),
+          200,
+          scrollable: find
+              .descendant(
+                of: find.byKey(const PageStorageKey('admin-members')),
+                matching: find.byType(Scrollable),
+              )
+              .first,
+        );
+        expect(find.textContaining('null'), findsNothing);
+        expect(tester.takeException(), isNull);
+      });
+    }
+  }
+  testWidgets('member tools scroll above keyboard and add form opens', (
+    tester,
+  ) async {
+    await pumpAdmin(
+      tester,
+      FakeAdminApi(),
+      const AdminPage(),
+      size: const Size(320, 640),
+      keyboardHeight: 280,
+    );
+    await tester.tap(find.byIcon(Icons.people_outline).last);
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    await tester.tap(find.text('Add member'));
+    await tester.pumpAndSettle();
+    expect(find.byType(AlertDialog), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('import history displays committed outcome counts', (
     tester,
   ) async {

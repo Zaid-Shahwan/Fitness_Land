@@ -53,7 +53,8 @@ async function activateMember({ db, auth, input }) {
         secret?.activationUid !== reservation.uid || profile.exists || credentials.exists) throw unavailable();
     const now = new Date(); const version = crypto.randomUUID();
     tx.create(userRef, { displayName: reservation.fullName, role: 'member', isActive: true, memberId: id,
-      credentialVersion: version, createdAt: now, updatedAt: now });
+      credentialVersion: version, createdAt: now, updatedAt: now,
+      ...require('./training/assignments').writeDefault(tx, db, reservation.uid, now) });
     tx.create(credentialRef, { uid: reservation.uid, password: passwordRecord, version, updatedAt: now });
     tx.update(ref, { uid: reservation.uid, status: member.status === 'expired' ? 'expired' : 'active', activatedAt: now, updatedAt: now,
       activationCodeHash: FieldValue.delete(), activationCodeExpiresAt: FieldValue.delete() });
@@ -93,6 +94,7 @@ async function resetMemberPassword({ db, input }) {
       isActive: profile.exists ? profile.data().isActive === true : true, credentialVersion: version, updatedAt: now });
     tx.delete(secretRef);
     tx.create(ref.collection('audit').doc(), { action: 'password_reset', createdAt: now });
+    tx.create(userRef.collection('notifications').doc(), { kind: 'password_reset', createdAt: now });
   });
 }
 module.exports = { activateMember, loginMember, resetMemberPassword, validCode, dateOf, memberId };

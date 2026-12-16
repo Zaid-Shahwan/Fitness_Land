@@ -25,7 +25,8 @@ class _SignInPageState extends ConsumerState<SignInPage> {
   final _password = TextEditingController();
 
   bool _loading = false;
-  bool _admin = false;
+  // Credential format selects transport only; the backend determines the role.
+  bool get _usesEmail => _email.text.trim().contains('@');
   String? _error;
 
   @override
@@ -47,7 +48,7 @@ class _SignInPageState extends ConsumerState<SignInPage> {
 
     try {
       final repository = ref.read(authRepositoryProvider);
-      if (_admin) {
+      if (_usesEmail) {
         await repository.signIn(
           email: _email.text.trim(),
           password: _password.text,
@@ -85,43 +86,27 @@ class _SignInPageState extends ConsumerState<SignInPage> {
       title: l10n.signInTitle,
       subtitle: l10n.signInSubtitle,
       children: [
-        SwitchListTile(
-          title: Text(l10n.adminSignIn),
-          value: _admin,
-          onChanged: _loading
-              ? null
-              : (value) => setState(() {
-                  _admin = value;
-                  _email.clear();
-                  _password.clear();
-                  _error = null;
-                }),
-        ),
         Form(
           key: _formKey,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               TextFormField(
-                key: Key(_admin ? 'emailField' : 'membershipNumberField'),
+                key: const Key('identifierField'),
                 controller: _email,
                 enabled: !_loading,
-                keyboardType: _admin
-                    ? TextInputType.emailAddress
-                    : TextInputType.text,
+                keyboardType: TextInputType.text,
                 autofillHints: const [
                   AutofillHints.username,
                   AutofillHints.email,
                 ],
                 autocorrect: false,
                 textInputAction: TextInputAction.next,
-                validator: (value) => _admin
+                validator: (value) => _usesEmail
                     ? Validators.email(l10n, value)
                     : Validators.notEmpty(l10n, value),
                 decoration: InputDecoration(
-                  labelText: _admin
-                      ? l10n.emailLabel
-                      : l10n.membershipNumberLabel,
+                  labelText: l10n.loginIdentifierLabel,
                 ),
               ),
               const SizedBox(height: AppSpacing.md),
@@ -144,7 +129,7 @@ class _SignInPageState extends ConsumerState<SignInPage> {
             onPressed: _loading
                 ? null
                 : () => context.push(
-                    _admin
+                    _usesEmail
                         ? AppRoutes.adminPasswordReset
                         : AppRoutes.forgotPassword,
                   ),

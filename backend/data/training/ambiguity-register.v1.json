@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "issues": [
+    {
+      "id": "arabic-sheet-a-execution-order",
+      "sourceId": "arabic-sheet-a",
+      "location": "all repetition cells",
+      "kind": "repetitions",
+      "detail": "Printed sequences are preserved left-to-right; execution direction must be confirmed before publishing.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-a-exercise-mapping",
+      "sourceId": "arabic-sheet-a",
+      "location": "all exercise rows",
+      "kind": "exercise",
+      "detail": "Confirm local names, canonical exercise mappings, and machine associations. Do not create duplicate catalog exercises from aliases.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-a-missing-days",
+      "sourceId": "arabic-sheet-a",
+      "location": "days 6 and 7",
+      "kind": "schedule",
+      "detail": "Not present in the source. Do not infer rest days.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-a-month-label",
+      "sourceId": "arabic-sheet-a",
+      "location": "heading",
+      "kind": "month",
+      "detail": "Heading cropped; no month number assigned.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-a-d1-e5-equipment",
+      "sourceId": "arabic-sheet-a",
+      "location": "d1-e5",
+      "kind": "equipment",
+      "detail": "Read annotation 6? from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-a-d1-e6-equipment",
+      "sourceId": "arabic-sheet-a",
+      "location": "d1-e6",
+      "kind": "equipment",
+      "detail": "Read annotation 4? from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-a-d5-e7-equipment",
+      "sourceId": "arabic-sheet-a",
+      "location": "d5-e7",
+      "kind": "equipment",
+      "detail": "Read annotation 31-10 from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-month-2-execution-order",
+      "sourceId": "arabic-month-2",
+      "location": "all repetition cells",
+      "kind": "repetitions",
+      "detail": "Printed sequences are preserved left-to-right; execution direction must be confirmed before publishing.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-month-2-exercise-mapping",
+      "sourceId": "arabic-month-2",
+      "location": "all exercise rows",
+      "kind": "exercise",
+      "detail": "Confirm local names, canonical exercise mappings, and machine associations. Do not create duplicate catalog exercises from aliases.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-month-2-missing-days",
+      "sourceId": "arabic-month-2",
+      "location": "days 6 and 7",
+      "kind": "schedule",
+      "detail": "Not present in the source. Do not infer rest days.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-month-2-d1-e4-equipment",
+      "sourceId": "arabic-month-2",
+      "location": "d1-e4",
+      "kind": "equipment",
+      "detail": "Read annotation 28? from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-month-2-d3-e7-sets",
+      "sourceId": "arabic-month-2",
+      "location": "d3-e7",
+      "kind": "sets",
+      "detail": "Printed set count does not match number of repetition values; preserve both until reviewed.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-month-3-execution-order",
+      "sourceId": "arabic-month-3",
+      "location": "all repetition cells",
+      "kind": "repetitions",
+      "detail": "Printed sequences are preserved left-to-right; execution direction must be confirmed before publishing.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-month-3-exercise-mapping",
+      "sourceId": "arabic-month-3",
+      "location": "all exercise rows",
+      "kind": "exercise",
+      "detail": "Confirm local names, canonical exercise mappings, and machine associations. Do not create duplicate catalog exercises from aliases.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-month-3-missing-days",
+      "sourceId": "arabic-month-3",
+      "location": "days 6 and 7",
+      "kind": "schedule",
+      "detail": "Not present in the source. Do not infer rest days.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-month-3-d1-e9-equipment",
+      "sourceId": "arabic-month-3",
+      "location": "d1-e9",
+      "kind": "equipment",
+      "detail": "Read annotation 31-10 from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-month-3-d2-e3-equipment",
+      "sourceId": "arabic-month-3",
+      "location": "d2-e3",
+      "kind": "equipment",
+      "detail": "Read annotation 48? from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-month-3-d3-e2-equipment",
+      "sourceId": "arabic-month-3",
+      "location": "d3-e2",
+      "kind": "equipment",
+      "detail": "Read annotation 49? from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-month-3-d5-e7-equipment",
+      "sourceId": "arabic-month-3",
+      "location": "d5-e7",
+      "kind": "equipment",
+      "detail": "Read annotation 31-10 from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-execution-order",
+      "sourceId": "arabic-sheet-d",
+      "location": "all repetition cells",
+      "kind": "repetitions",
+      "detail": "Printed sequences are preserved left-to-right; execution direction must be confirmed before publishing.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-exercise-mapping",
+      "sourceId": "arabic-sheet-d",
+      "location": "all exercise rows",
+      "kind": "exercise",
+      "detail": "Confirm local names, canonical exercise mappings, and machine associations. Do not create duplicate catalog exercises from aliases.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-missing-days",
+      "sourceId": "arabic-sheet-d",
+      "location": "days 6 and 7",
+      "kind": "schedule",
+      "detail": "Not present in the source. Do not infer rest days.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-month-label",
+      "sourceId": "arabic-sheet-d",
+      "location": "heading",
+      "kind": "month",
+      "detail": "Heading cropped; no month number assigned.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-d1-e5-equipment",
+      "sourceId": "arabic-sheet-d",
+      "location": "d1-e5",
+      "kind": "equipment",
+      "detail": "Read annotation 51? from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-d1-e7-equipment",
+      "sourceId": "arabic-sheet-d",
+      "location": "d1-e7",
+      "kind": "equipment",
+      "detail": "Read annotation 49? from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-d1-e8-equipment",
+      "sourceId": "arabic-sheet-d",
+      "location": "d1-e8",
+      "kind": "equipment",
+      "detail": "Read annotation 49? from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-d1-e9-equipment",
+      "sourceId": "arabic-sheet-d",
+      "location": "d1-e9",
+      "kind": "equipment",
+      "detail": "Read annotation 31-10 from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-d2-e7-notation",
+      "sourceId": "arabic-sheet-d",
+      "location": "d2-e7",
+      "kind": "exercise",
+      "detail": "Preserve V notation; stance/grip/sequence meaning is not confirmed.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-d5-e1-superset",
+      "sourceId": "arabic-sheet-d",
+      "location": "d5-e1",
+      "kind": "superset",
+      "detail": "Source describes a pair; resolve two exercise IDs, shared prescription and equipment attribution before constructing a superset.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-d5-e2-superset",
+      "sourceId": "arabic-sheet-d",
+      "location": "d5-e2",
+      "kind": "superset",
+      "detail": "Source describes a pair; resolve two exercise IDs, shared prescription and equipment attribution before constructing a superset.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-d5-e5-notation",
+      "sourceId": "arabic-sheet-d",
+      "location": "d5-e5",
+      "kind": "exercise",
+      "detail": "Preserve V notation; stance/grip/sequence meaning is not confirmed.",
+      "status": "open"
+    },
+    {
+      "id": "arabic-sheet-d-d5-e6-equipment",
+      "sourceId": "arabic-sheet-d",
+      "location": "d5-e6",
+      "kind": "equipment",
+      "detail": "Read annotation 31-10 from source; exact ID or multiple-ID interpretation requires review.",
+      "status": "open"
+    },
+    {
+      "id": "exercise-log-reference-missing",
+      "sourceId": "exercise-log",
+      "location": "attachment",
+      "kind": "missingReference",
+      "detail": "The four newly attached images are Arabic program sheets. No separate Exercise Log image was identifiable; do not infer a supplied log layout.",
+      "status": "open"
+    },
+    {
+      "id": "catalog-content-pending",
+      "sourceId": "english-gym-plan",
+      "location": "new catalog entries",
+      "kind": "content",
+      "detail": "Original/licensed illustrations and authored bilingual instructions will be added in the library phase. No external image or paid/Storage dependency added here.",
+      "status": "open"
+    }
+  ]
+}

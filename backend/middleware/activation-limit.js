@@ -5,7 +5,8 @@ const crypto = require('crypto');
 function createActivationLimiter(db) {
   return async (req, res, next) => {
     const membership = typeof req.body?.membershipNumber === 'string' ? req.body.membershipNumber.trim().toUpperCase().slice(0, 30) : '';
-    const refs = [`ip:${req.ip}`, `member:${membership}`].map((key) =>
+    const accountKey = req.user?.uid ? `uid:${req.user.uid}` : `member:${membership}`;
+    const refs = [`ip:${req.ip}`, accountKey].map((key) =>
       db.collection('authRateLimits').doc(crypto.createHash('sha256').update(key).digest('hex')));
     try {
       const allowed = await db.runTransaction(async (tx) => {

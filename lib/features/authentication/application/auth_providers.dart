@@ -25,5 +25,6 @@ final accountAccessProvider = FutureProvider<Map<String, dynamic>>((ref) async {
   // Refresh expiry/renewal while the app stays open. Rules enforce exact expiry.
   final timer = Timer(const Duration(minutes: 1), ref.invalidateSelf);
   ref.onDispose(timer.cancel);
-  return ref.watch(memberAuthApiProvider).getAccess();
+  final access = await ref.watch(memberAuthApiProvider).getAccess();
+  return {...access, '_sessionUid': user.uid};
 });

@@ -10,6 +10,7 @@ class AppConfig {
     final uri = Uri.tryParse(_configuredUrl);
     if (uri == null ||
         uri.host.isEmpty ||
+        uri.userInfo.isNotEmpty || uri.hasQuery || uri.hasFragment ||
         !['http', 'https'].contains(uri.scheme) ||
         (kReleaseMode && uri.scheme != 'https')) {
       throw StateError(
