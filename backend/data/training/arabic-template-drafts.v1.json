@@ -1,0 +1,3907 @@
+{
+  "schemaVersion": 1,
+  "templates": [
+    {
+      "schemaVersion": 1,
+      "id": "arabic-sheet-a",
+      "revision": 1,
+      "status": "reviewDraft",
+      "name": {
+        "en": "Arabic reference A",
+        "ar": "برنامج عربي — الشهر غير مؤكد"
+      },
+      "sourceId": "arabic-sheet-a",
+      "durationWeeks": null,
+      "sourceDurationWeeks": null,
+      "sourceMonth": null,
+      "split": "custom",
+      "days": [
+        {
+          "day": 1,
+          "kind": "training",
+          "label": "اليوم 1",
+          "entries": [
+            {
+              "occurrenceId": "d1-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "40"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر مستوي (الجهاز الأحمر)",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "40",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "27"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر جالس علوي",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "27",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "28"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر جالس سفلي",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "28",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "7"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر جالس مستوي",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "7",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "تجميع همر جالس",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "6",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "uncertain"
+            },
+            {
+              "occurrenceId": "d1-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر خلف الراس",
+              "sourceNote": "تراي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "4",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "uncertain"
+            },
+            {
+              "occurrenceId": "d1-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "48"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "مسطرة كيبل",
+              "sourceNote": "تراي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "48",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e8",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "48"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "V كيبل",
+              "sourceNote": "تراي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "48",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e9",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": null,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "معدة",
+              "sourceNote": "معدة",
+              "sourceReps": null,
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "missing-prescription"
+              ],
+              "equipmentReadingStatus": "absent"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "kind": "training",
+          "label": "اليوم 2",
+          "entries": [
+            {
+              "occurrenceId": "d2-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "2"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب همر واسع",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "2",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "3"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "ROW جالس",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "3",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "37"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر منشار",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "37",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "25"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب همر عكسي وسط",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "25",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "11"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "أسفل الظهر",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "11",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "تبادل دمبلز واقف",
+              "sourceNote": "باي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d2-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "بار واسع مستقيم",
+              "sourceNote": "باي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d2-e8",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "54"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "لاري سكوت",
+              "sourceNote": "باي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "54",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "kind": "training",
+          "label": "اليوم 3",
+          "entries": [
+            {
+              "occurrenceId": "d3-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "35"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر نائم جانبي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "35",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "9"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر ضيق",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "9",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "9"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر جالس واسع",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "9",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "8"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة همر جانبي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "8",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "6"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر خلفي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "6",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "45"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "هز ترابيس همر",
+              "sourceNote": "ترابيس",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "45",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "50"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سواعد",
+              "sourceNote": "سواعد",
+              "sourceReps": "15X15X15X15",
+              "equipmentAnnotation": "50",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "kind": "rest",
+          "label": "OFF",
+          "entries": []
+        },
+        {
+          "day": 5,
+          "kind": "training",
+          "label": "اليوم 5",
+          "entries": [
+            {
+              "occurrenceId": "d5-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "12"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة امامي",
+              "sourceNote": "رجلين",
+              "sourceReps": "8X10X12X15",
+              "equipmentAnnotation": "12",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "15"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر خارجي",
+              "sourceNote": "رجلين",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "15",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "20"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "دفاش",
+              "sourceNote": "رجلين",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "20",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "13"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة خلفي",
+              "sourceNote": "رجلين",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "13",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "14"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر داخلي",
+              "sourceNote": "رجلين",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "14",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 3,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر بطات جالس",
+              "sourceNote": "بطات",
+              "sourceReps": "10X10X10",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d5-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": null,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "معدة",
+              "sourceNote": "معدة",
+              "sourceReps": null,
+              "equipmentAnnotation": "31-10",
+              "reviewFlags": [
+                "exercise-mapping",
+                "missing-prescription",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "unresolvedMultiple"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "kind": "unspecified",
+          "label": "اليوم 6",
+          "entries": []
+        },
+        {
+          "day": 7,
+          "kind": "unspecified",
+          "label": "اليوم 7",
+          "entries": []
+        }
+      ],
+      "reviewFlags": [
+        "execution-order",
+        "exercise-mapping",
+        "missing-days",
+        "month-label"
+      ],
+      "guidance": {},
+      "sourceFile": "IMG_20261129_144620_923.jpg"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "arabic-month-2",
+      "revision": 1,
+      "status": "reviewDraft",
+      "name": {
+        "en": "Arabic reference 2",
+        "ar": "برنامج الشهر 2"
+      },
+      "sourceId": "arabic-month-2",
+      "durationWeeks": null,
+      "sourceDurationWeeks": null,
+      "sourceMonth": 2,
+      "split": "custom",
+      "days": [
+        {
+          "day": 1,
+          "kind": "training",
+          "label": "اليوم 1",
+          "entries": [
+            {
+              "occurrenceId": "d1-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "44"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سمث بار مستوي",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "44",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "44"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سمث بار مائل",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "44",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "39"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر فتح مائل",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "39",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر سفلي",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "28",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "uncertain"
+            },
+            {
+              "occurrenceId": "d1-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "6"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "تجميع همر جالس",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "6",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "48"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "حبل كيبل",
+              "sourceNote": "تراي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "48",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "38"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "طحن",
+              "sourceNote": "تراي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "38",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e8",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "48"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "عكسي كيبل",
+              "sourceNote": "تراي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "48",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e9",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": null,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "معدة",
+              "sourceNote": "معدة",
+              "sourceReps": null,
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "missing-prescription"
+              ],
+              "equipmentReadingStatus": "absent"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "kind": "training",
+          "label": "اليوم 2",
+          "entries": [
+            {
+              "occurrenceId": "d2-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "1"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب V كيبل امامي",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "1",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "48"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب V جالس",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "48",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "37"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر منشار",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "37",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "34"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب همر واسع جالس وسط",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "34",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "11"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "أسفل الظهر",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "11",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "تبادل دمبلز جالس",
+              "sourceNote": "باي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d2-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "بار متعرج وسط",
+              "sourceNote": "باي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d2-e8",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "29"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "تكوير همر",
+              "sourceNote": "باي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "29",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "kind": "training",
+          "label": "اليوم 3",
+          "entries": [
+            {
+              "occurrenceId": "d3-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "30"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر واسع جالس",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "30",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة امامي دمبلز",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d3-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة جانبي دمبلز",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d3-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "48"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب حبل خلفي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "48",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "6"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر خلفي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "6",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 3,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "هز ترابيس دمبلز",
+              "sourceNote": "ترابيس",
+              "sourceReps": "10X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d3-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "50"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سواعد",
+              "sourceNote": "سواعد",
+              "sourceReps": "15X15X15",
+              "equipmentAnnotation": "50",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "set-count-mismatch"
+              ],
+              "equipmentReadingStatus": "clear"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "kind": "rest",
+          "label": "OFF",
+          "entries": []
+        },
+        {
+          "day": 5,
+          "kind": "training",
+          "label": "اليوم 5",
+          "entries": [
+            {
+              "occurrenceId": "d5-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "12"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة امامي",
+              "sourceNote": "رجلين",
+              "sourceReps": "8X10X12X15",
+              "equipmentAnnotation": "12",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "17"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر سكوات",
+              "sourceNote": "رجلين",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "17",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "20"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "دفاش",
+              "sourceNote": "رجلين",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "20",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "13"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة خلفي",
+              "sourceNote": "رجلين",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "13",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "22"
+              ],
+              "sets": 3,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "بطات واقف",
+              "sourceNote": "بطات",
+              "sourceReps": "10X10X10",
+              "equipmentAnnotation": "22",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": null,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "معدة",
+              "sourceNote": "معدة",
+              "sourceReps": null,
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "missing-prescription"
+              ],
+              "equipmentReadingStatus": "absent"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "kind": "unspecified",
+          "label": "اليوم 6",
+          "entries": []
+        },
+        {
+          "day": 7,
+          "kind": "unspecified",
+          "label": "اليوم 7",
+          "entries": []
+        }
+      ],
+      "reviewFlags": [
+        "execution-order",
+        "exercise-mapping",
+        "missing-days"
+      ],
+      "guidance": {},
+      "sourceFile": "IMG_20261129_144625_342.jpg"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "arabic-month-3",
+      "revision": 1,
+      "status": "reviewDraft",
+      "name": {
+        "en": "Arabic reference 3",
+        "ar": "برنامج الشهر 3"
+      },
+      "sourceId": "arabic-month-3",
+      "durationWeeks": null,
+      "sourceDurationWeeks": null,
+      "sourceMonth": 3,
+      "split": "custom",
+      "days": [
+        {
+          "day": 1,
+          "kind": "training",
+          "label": "اليوم 1",
+          "entries": [
+            {
+              "occurrenceId": "d1-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "41"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "بار حر مستوي",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "41",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "43"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "بار حر مائل",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "43",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "27"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر مائل جالس",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "27",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "28"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر سفلي",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "28",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "51"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "تجميع كيبل مستوي",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "51",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "دمبلز خلف الراس",
+              "sourceNote": "تراي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d1-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "48"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "مسطرة كيبل",
+              "sourceNote": "تراي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "48",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e8",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "38"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "طحن",
+              "sourceNote": "تراي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "38",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d1-e9",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": null,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "معدة",
+              "sourceNote": "معدة",
+              "sourceReps": null,
+              "equipmentAnnotation": "31-10",
+              "reviewFlags": [
+                "exercise-mapping",
+                "missing-prescription",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "unresolvedMultiple"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "kind": "training",
+          "label": "اليوم 2",
+          "entries": [
+            {
+              "occurrenceId": "d2-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "1"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب امامي واسع",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "1",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "1"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب امامي عكسي",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "1",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "تجديف جالس عكسي",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "48",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "uncertain"
+            },
+            {
+              "occurrenceId": "d2-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "منشار دمبلز",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d2-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "11"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "أسفل الظهر",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "11",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "بار متعرج لاري سكوت",
+              "sourceNote": "باي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d2-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "تبادل دمبلز شاكوش",
+              "sourceNote": "باي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d2-e8",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "بار مستقيم واسع",
+              "sourceNote": "باي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "kind": "training",
+          "label": "اليوم 3",
+          "entries": [
+            {
+              "occurrenceId": "d3-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "44"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سمث بار امامي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "44",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة همر امامي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "49",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "uncertain"
+            },
+            {
+              "occurrenceId": "d3-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة جانبي كيبل",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d3-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب بار امامي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d3-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "51"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب بار خلفي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "51",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "44"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سمث بار امامي",
+              "sourceNote": "ترابيس",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "44",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "50"
+              ],
+              "sets": 3,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سواعد",
+              "sourceNote": "سواعد",
+              "sourceReps": "15X15X20",
+              "equipmentAnnotation": "50",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "kind": "rest",
+          "label": "OFF",
+          "entries": []
+        },
+        {
+          "day": 5,
+          "kind": "training",
+          "label": "اليوم 5",
+          "entries": [
+            {
+              "occurrenceId": "d5-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "46"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سكوات حر",
+              "sourceNote": "رجلين",
+              "sourceReps": "8X10X12X15",
+              "equipmentAnnotation": "46",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "26"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "دفاش V",
+              "sourceNote": "رجلين",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "26",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "12"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة امامي",
+              "sourceNote": "رجلين",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "12",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "13"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة خلفي",
+              "sourceNote": "رجلين",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "13",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "14"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر داخلي",
+              "sourceNote": "رجلين",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "14",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "22"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر بطات واقف",
+              "sourceNote": "بطات",
+              "sourceReps": "10X10X10X10",
+              "equipmentAnnotation": "22",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": null,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "معدة",
+              "sourceNote": "معدة",
+              "sourceReps": null,
+              "equipmentAnnotation": "31-10",
+              "reviewFlags": [
+                "exercise-mapping",
+                "missing-prescription",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "unresolvedMultiple"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "kind": "unspecified",
+          "label": "اليوم 6",
+          "entries": []
+        },
+        {
+          "day": 7,
+          "kind": "unspecified",
+          "label": "اليوم 7",
+          "entries": []
+        }
+      ],
+      "reviewFlags": [
+        "execution-order",
+        "exercise-mapping",
+        "missing-days"
+      ],
+      "guidance": {},
+      "sourceFile": "IMG_20261129_144630_801.jpg"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "arabic-sheet-d",
+      "revision": 1,
+      "status": "reviewDraft",
+      "name": {
+        "en": "Arabic reference D",
+        "ar": "برنامج عربي — الشهر غير مؤكد"
+      },
+      "sourceId": "arabic-sheet-d",
+      "durationWeeks": null,
+      "sourceDurationWeeks": null,
+      "sourceMonth": null,
+      "split": "custom",
+      "days": [
+        {
+          "day": 1,
+          "kind": "training",
+          "label": "اليوم 1",
+          "entries": [
+            {
+              "occurrenceId": "d1-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "ضغط دمبلز مستوي",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d1-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "فتح دمبلز مستوي",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d1-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "ضغط دمبلز مائل",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d1-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "فتح دمبلز مائل",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d1-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "تجميع كيبل سفلي",
+              "sourceNote": "صدر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "51",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "uncertain"
+            },
+            {
+              "occurrenceId": "d1-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "بار اعوج نائم",
+              "sourceNote": "تراي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d1-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "V كيبل",
+              "sourceNote": "تراي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "49",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "uncertain"
+            },
+            {
+              "occurrenceId": "d1-e8",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "كيك باك",
+              "sourceNote": "تراي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "49",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "uncertain"
+            },
+            {
+              "occurrenceId": "d1-e9",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": null,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "معدة",
+              "sourceNote": "معدة",
+              "sourceReps": null,
+              "equipmentAnnotation": "31-10",
+              "reviewFlags": [
+                "exercise-mapping",
+                "missing-prescription",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "unresolvedMultiple"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "kind": "training",
+          "label": "اليوم 2",
+          "entries": [
+            {
+              "occurrenceId": "d2-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "46"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفعة ميتة Dead lift",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "46",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "46"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب بار عكسي",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "46",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "48"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب V امامي",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "48",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "منشار دمبلز",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d2-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "اوفر دمبلز",
+              "sourceNote": "ظهر",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d2-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "51"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "كيبل منفرد",
+              "sourceNote": "باي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "51",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d2-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "بار اعوج V * V",
+              "sourceNote": "باي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "variant-notation"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d2-e8",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "48"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "تكوير كيبل",
+              "sourceNote": "باي",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": "48",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "kind": "training",
+          "label": "اليوم 3",
+          "entries": [
+            {
+              "occurrenceId": "d3-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "ضغط دمبلز جانبي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d3-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة جانبي جالس",
+              "sourceNote": "اكتاف",
+              "sourceReps": "6X8X10X12",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d3-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 3,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة امامي طارة",
+              "sourceNote": "اكتاف",
+              "sourceReps": "10X12X15",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d3-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 3,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "ضغط دمبلز خلفي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "10X12X15",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d3-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "6"
+              ],
+              "sets": 3,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "همر خلفي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "10X12X15",
+              "equipmentAnnotation": "6",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": 3,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سحب بار امامي",
+              "sourceNote": "اكتاف",
+              "sourceReps": "10X12X15",
+              "equipmentAnnotation": null,
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "absent"
+            },
+            {
+              "occurrenceId": "d3-e7",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "40"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "هز بار حر امامي",
+              "sourceNote": "ترابيس",
+              "sourceReps": "10X10X10X10",
+              "equipmentAnnotation": "40",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d3-e8",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "50"
+              ],
+              "sets": 3,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "سواعد",
+              "sourceNote": "سواعد",
+              "sourceReps": "15X15X20",
+              "equipmentAnnotation": "50",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "kind": "rest",
+          "label": "OFF",
+          "entries": []
+        },
+        {
+          "day": 5,
+          "kind": "training",
+          "label": "اليوم 5",
+          "entries": [
+            {
+              "occurrenceId": "d5-e1",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "15"
+              ],
+              "sets": 3,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة امامي سوبر مع همر خارجي",
+              "sourceNote": "رجلين",
+              "sourceReps": "10X10X10",
+              "equipmentAnnotation": "15",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "superset-association"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e2",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "14"
+              ],
+              "sets": 3,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "رفرفة خلفي سوبر مع همر داخلي",
+              "sourceNote": "رجلين",
+              "sourceReps": "10X10X10",
+              "equipmentAnnotation": "14",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "superset-association"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e3",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "18"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "هاك سكوات",
+              "sourceNote": "رجلين",
+              "sourceReps": "8X10X12X15",
+              "equipmentAnnotation": "18",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e4",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "20"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "دفاش",
+              "sourceNote": "رجلين",
+              "sourceReps": "8X10X12X15",
+              "equipmentAnnotation": "20",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e5",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [
+                "22"
+              ],
+              "sets": 4,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "بطات واقف (V*V*V)",
+              "sourceNote": "بطات",
+              "sourceReps": "10X10X10X10",
+              "equipmentAnnotation": "22",
+              "reviewFlags": [
+                "exercise-mapping",
+                "execution-order",
+                "variant-notation"
+              ],
+              "equipmentReadingStatus": "clear"
+            },
+            {
+              "occurrenceId": "d5-e6",
+              "exerciseOptions": [],
+              "selectedExerciseId": null,
+              "equipmentIds": [],
+              "sets": null,
+              "reps": {
+                "kind": "unresolved",
+                "min": null,
+                "max": null,
+                "sequence": []
+              },
+              "restSeconds": null,
+              "targetWeightKg": null,
+              "intensity": null,
+              "durationSeconds": null,
+              "distanceMeters": null,
+              "supersetId": null,
+              "sourceLabel": "معدة",
+              "sourceNote": "معدة",
+              "sourceReps": null,
+              "equipmentAnnotation": "31-10",
+              "reviewFlags": [
+                "exercise-mapping",
+                "missing-prescription",
+                "equipment-annotation"
+              ],
+              "equipmentReadingStatus": "unresolvedMultiple"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "kind": "unspecified",
+          "label": "اليوم 6",
+          "entries": []
+        },
+        {
+          "day": 7,
+          "kind": "unspecified",
+          "label": "اليوم 7",
+          "entries": []
+        }
+      ],
+      "reviewFlags": [
+        "execution-order",
+        "exercise-mapping",
+        "missing-days",
+        "month-label"
+      ],
+      "guidance": {},
+      "sourceFile": "IMG_20261129_144635_576.jpg"
+    }
+  ]
+}

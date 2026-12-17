@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "equipment": [
+    {
+      "id": "1",
+      "label": {
+        "en": "Equipment 1",
+        "ar": "الجهاز 1"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-2/d2-e1",
+        "arabic-month-3/d2-e1",
+        "arabic-month-3/d2-e2"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "2",
+      "label": {
+        "en": "Equipment 2",
+        "ar": "الجهاز 2"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d2-e1"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "3",
+      "label": {
+        "en": "Equipment 3",
+        "ar": "الجهاز 3"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d2-e2"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "6",
+      "label": {
+        "en": "Equipment 6",
+        "ar": "الجهاز 6"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d3-e5",
+        "arabic-month-2/d1-e5",
+        "arabic-month-2/d3-e5",
+        "arabic-sheet-d/d3-e5"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "7",
+      "label": {
+        "en": "Equipment 7",
+        "ar": "الجهاز 7"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d1-e4"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "8",
+      "label": {
+        "en": "Equipment 8",
+        "ar": "الجهاز 8"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d3-e4"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "9",
+      "label": {
+        "en": "Equipment 9",
+        "ar": "الجهاز 9"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d3-e2",
+        "arabic-sheet-a/d3-e3"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "11",
+      "label": {
+        "en": "Equipment 11",
+        "ar": "الجهاز 11"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d2-e5",
+        "arabic-month-2/d2-e5",
+        "arabic-month-3/d2-e5"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "12",
+      "label": {
+        "en": "Equipment 12",
+        "ar": "الجهاز 12"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d5-e1",
+        "arabic-month-2/d5-e1",
+        "arabic-month-3/d5-e3"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "13",
+      "label": {
+        "en": "Equipment 13",
+        "ar": "الجهاز 13"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d5-e4",
+        "arabic-month-2/d5-e4",
+        "arabic-month-3/d5-e4"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "14",
+      "label": {
+        "en": "Equipment 14",
+        "ar": "الجهاز 14"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d5-e5",
+        "arabic-month-3/d5-e5",
+        "arabic-sheet-d/d5-e2"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "15",
+      "label": {
+        "en": "Equipment 15",
+        "ar": "الجهاز 15"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d5-e2",
+        "arabic-sheet-d/d5-e1"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "17",
+      "label": {
+        "en": "Equipment 17",
+        "ar": "الجهاز 17"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-2/d5-e2"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "18",
+      "label": {
+        "en": "Equipment 18",
+        "ar": "الجهاز 18"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-d/d5-e3"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "20",
+      "label": {
+        "en": "Equipment 20",
+        "ar": "الجهاز 20"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d5-e3",
+        "arabic-month-2/d5-e3",
+        "arabic-sheet-d/d5-e4"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "22",
+      "label": {
+        "en": "Equipment 22",
+        "ar": "الجهاز 22"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-2/d5-e5",
+        "arabic-month-3/d5-e6",
+        "arabic-sheet-d/d5-e5"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "25",
+      "label": {
+        "en": "Equipment 25",
+        "ar": "الجهاز 25"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d2-e4"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "26",
+      "label": {
+        "en": "Equipment 26",
+        "ar": "الجهاز 26"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-3/d5-e2"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "27",
+      "label": {
+        "en": "Equipment 27",
+        "ar": "الجهاز 27"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d1-e2",
+        "arabic-month-3/d1-e3"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "28",
+      "label": {
+        "en": "Equipment 28",
+        "ar": "الجهاز 28"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d1-e3",
+        "arabic-month-3/d1-e4"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "29",
+      "label": {
+        "en": "Equipment 29",
+        "ar": "الجهاز 29"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-2/d2-e8"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "30",
+      "label": {
+        "en": "Equipment 30",
+        "ar": "الجهاز 30"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-2/d3-e1"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "34",
+      "label": {
+        "en": "Equipment 34",
+        "ar": "الجهاز 34"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-2/d2-e4"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "35",
+      "label": {
+        "en": "Equipment 35",
+        "ar": "الجهاز 35"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d3-e1"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "37",
+      "label": {
+        "en": "Equipment 37",
+        "ar": "الجهاز 37"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d2-e3",
+        "arabic-month-2/d2-e3"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "38",
+      "label": {
+        "en": "Equipment 38",
+        "ar": "الجهاز 38"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-2/d1-e7",
+        "arabic-month-3/d1-e8"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "39",
+      "label": {
+        "en": "Equipment 39",
+        "ar": "الجهاز 39"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-2/d1-e3"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "40",
+      "label": {
+        "en": "Equipment 40",
+        "ar": "الجهاز 40"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d1-e1",
+        "arabic-sheet-d/d3-e7"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "41",
+      "label": {
+        "en": "Equipment 41",
+        "ar": "الجهاز 41"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-3/d1-e1"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "43",
+      "label": {
+        "en": "Equipment 43",
+        "ar": "الجهاز 43"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-3/d1-e2"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "44",
+      "label": {
+        "en": "Equipment 44",
+        "ar": "الجهاز 44"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-2/d1-e1",
+        "arabic-month-2/d1-e2",
+        "arabic-month-3/d3-e1",
+        "arabic-month-3/d3-e6"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "45",
+      "label": {
+        "en": "Equipment 45",
+        "ar": "الجهاز 45"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d3-e6"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "46",
+      "label": {
+        "en": "Equipment 46",
+        "ar": "الجهاز 46"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-3/d5-e1",
+        "arabic-sheet-d/d2-e1",
+        "arabic-sheet-d/d2-e2"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "48",
+      "label": {
+        "en": "Equipment 48",
+        "ar": "الجهاز 48"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d1-e7",
+        "arabic-sheet-a/d1-e8",
+        "arabic-month-2/d1-e6",
+        "arabic-month-2/d1-e8",
+        "arabic-month-2/d2-e2",
+        "arabic-month-2/d3-e4",
+        "arabic-month-3/d1-e7",
+        "arabic-sheet-d/d2-e3",
+        "arabic-sheet-d/d2-e8"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "50",
+      "label": {
+        "en": "Equipment 50",
+        "ar": "الجهاز 50"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d3-e7",
+        "arabic-month-2/d3-e7",
+        "arabic-month-3/d3-e7",
+        "arabic-sheet-d/d3-e8"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "51",
+      "label": {
+        "en": "Equipment 51",
+        "ar": "الجهاز 51"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-month-3/d1-e5",
+        "arabic-month-3/d3-e5",
+        "arabic-sheet-d/d2-e6"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    },
+    {
+      "id": "54",
+      "label": {
+        "en": "Equipment 54",
+        "ar": "الجهاز 54"
+      },
+      "machineName": null,
+      "status": "observed",
+      "sourceLocations": [
+        "arabic-sheet-a/d2-e8"
+      ],
+      "reviewFlags": [
+        "machine-association-unverified"
+      ]
+    }
+  ]
+}

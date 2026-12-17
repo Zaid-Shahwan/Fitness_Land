@@ -1,0 +1,865 @@
+{
+  "schemaVersion": 1,
+  "id": "gym-plan-default",
+  "revision": 1,
+  "status": "approvedReference",
+  "name": {
+    "en": "GYM PLAN",
+    "ar": "الخطة الأساسية"
+  },
+  "sourceId": "english-gym-plan",
+  "durationWeeks": 8,
+  "sourceDurationWeeks": {
+    "min": 8,
+    "max": 12
+  },
+  "split": "pushPullLegs",
+  "days": [
+    {
+      "day": 1,
+      "kind": "training",
+      "label": "Push",
+      "entries": [
+        {
+          "occurrenceId": "d1-e1",
+          "exerciseOptions": [
+            "barbell-bench-press"
+          ],
+          "selectedExerciseId": "barbell-bench-press",
+          "equipmentIds": [],
+          "sets": 4,
+          "reps": {
+            "kind": "range",
+            "min": 6,
+            "max": 10,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Barbell Bench Press",
+          "sourceNote": "Compound / Heavy",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d1-e2",
+          "exerciseOptions": [
+            "incline-dumbbell-press"
+          ],
+          "selectedExerciseId": "incline-dumbbell-press",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 8,
+            "max": 12,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Incline Dumbbell Press",
+          "sourceNote": "Upper Chest",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d1-e3",
+          "exerciseOptions": [
+            "overhead-shoulder-press"
+          ],
+          "selectedExerciseId": "overhead-shoulder-press",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 6,
+            "max": 10,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Overhead Shoulder Press",
+          "sourceNote": "Shoulders",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d1-e4",
+          "exerciseOptions": [
+            "raise"
+          ],
+          "selectedExerciseId": "raise",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 12,
+            "max": 15,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Lateral Raises",
+          "sourceNote": "Side Delts",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d1-e5",
+          "exerciseOptions": [
+            "pressdown"
+          ],
+          "selectedExerciseId": "pressdown",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 10,
+            "max": 15,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Tricep Pushdowns",
+          "sourceNote": "Triceps",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "kind": "training",
+      "label": "Pull",
+      "entries": [
+        {
+          "occurrenceId": "d2-e1",
+          "exerciseOptions": [
+            "deadlift"
+          ],
+          "selectedExerciseId": "deadlift",
+          "equipmentIds": [],
+          "sets": 4,
+          "reps": {
+            "kind": "range",
+            "min": 5,
+            "max": 8,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Deadlift",
+          "sourceNote": "Compound / Heavy",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d2-e2",
+          "exerciseOptions": [
+            "pull-up",
+            "lat-pulldown"
+          ],
+          "selectedExerciseId": null,
+          "equipmentIds": [],
+          "sets": 4,
+          "reps": {
+            "kind": "range",
+            "min": 8,
+            "max": 12,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Pull-Ups / Lat Pulldown",
+          "sourceNote": "Back Width",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d2-e3",
+          "exerciseOptions": [
+            "barbell-row"
+          ],
+          "selectedExerciseId": "barbell-row",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 8,
+            "max": 12,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Barbell Rows",
+          "sourceNote": "Back Thickness",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d2-e4",
+          "exerciseOptions": [
+            "face-pull"
+          ],
+          "selectedExerciseId": "face-pull",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 12,
+            "max": 15,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Face Pulls",
+          "sourceNote": "Rear Delts",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d2-e5",
+          "exerciseOptions": [
+            "barbell-curl"
+          ],
+          "selectedExerciseId": "barbell-curl",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 10,
+            "max": 15,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Barbell Curls",
+          "sourceNote": "Biceps",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "kind": "training",
+      "label": "Legs",
+      "entries": [
+        {
+          "occurrenceId": "d3-e1",
+          "exerciseOptions": [
+            "compound-squat"
+          ],
+          "selectedExerciseId": "compound-squat",
+          "equipmentIds": [],
+          "sets": 4,
+          "reps": {
+            "kind": "range",
+            "min": 6,
+            "max": 10,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Squat",
+          "sourceNote": "Compound / Heavy",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d3-e2",
+          "exerciseOptions": [
+            "romanian-deadlift"
+          ],
+          "selectedExerciseId": "romanian-deadlift",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 8,
+            "max": 12,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Romanian Deadlift",
+          "sourceNote": "Hamstrings",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d3-e3",
+          "exerciseOptions": [
+            "leg-press"
+          ],
+          "selectedExerciseId": "leg-press",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 10,
+            "max": 15,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Leg Press",
+          "sourceNote": "Quads",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d3-e4",
+          "exerciseOptions": [
+            "leg-curl"
+          ],
+          "selectedExerciseId": "leg-curl",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 10,
+            "max": 15,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Leg Curls",
+          "sourceNote": "Hamstrings",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d3-e5",
+          "exerciseOptions": [
+            "calf-raise"
+          ],
+          "selectedExerciseId": "calf-raise",
+          "equipmentIds": [],
+          "sets": 4,
+          "reps": {
+            "kind": "range",
+            "min": 12,
+            "max": 20,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Calf Raises",
+          "sourceNote": "Calves",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "kind": "training",
+      "label": "Push",
+      "entries": [
+        {
+          "occurrenceId": "d4-e1",
+          "exerciseOptions": [
+            "incline-barbell-press"
+          ],
+          "selectedExerciseId": "incline-barbell-press",
+          "equipmentIds": [],
+          "sets": 4,
+          "reps": {
+            "kind": "range",
+            "min": 6,
+            "max": 10,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Incline Barbell Press",
+          "sourceNote": "Upper Chest",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d4-e2",
+          "exerciseOptions": [
+            "dumbbell-shoulder-press"
+          ],
+          "selectedExerciseId": "dumbbell-shoulder-press",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 8,
+            "max": 12,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Dumbbell Shoulder Press",
+          "sourceNote": "Shoulders",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d4-e3",
+          "exerciseOptions": [
+            "chest-fly"
+          ],
+          "selectedExerciseId": "chest-fly",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 10,
+            "max": 15,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Chest Flys",
+          "sourceNote": "Chest Isolation",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d4-e4",
+          "exerciseOptions": [
+            "raise"
+          ],
+          "selectedExerciseId": "raise",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 12,
+            "max": 15,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Lateral Raises",
+          "sourceNote": "Side Delts",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d4-e5",
+          "exerciseOptions": [
+            "overhead-triceps-extension"
+          ],
+          "selectedExerciseId": "overhead-triceps-extension",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 10,
+            "max": 15,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Overhead Tricep Extension",
+          "sourceNote": "Triceps",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "kind": "training",
+      "label": "Pull",
+      "entries": [
+        {
+          "occurrenceId": "d5-e1",
+          "exerciseOptions": [
+            "barbell-row"
+          ],
+          "selectedExerciseId": "barbell-row",
+          "equipmentIds": [],
+          "sets": 4,
+          "reps": {
+            "kind": "range",
+            "min": 6,
+            "max": 10,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Bent Over Rows",
+          "sourceNote": "Back Thickness",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d5-e2",
+          "exerciseOptions": [
+            "row"
+          ],
+          "selectedExerciseId": "row",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 8,
+            "max": 12,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Seated Cable Row",
+          "sourceNote": "Mid Back",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d5-e3",
+          "exerciseOptions": [
+            "straight-arm-pulldown"
+          ],
+          "selectedExerciseId": "straight-arm-pulldown",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 12,
+            "max": 15,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Straight Arm Pulldown",
+          "sourceNote": "Lat Isolation",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d5-e4",
+          "exerciseOptions": [
+            "hammer-curl"
+          ],
+          "selectedExerciseId": "hammer-curl",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 10,
+            "max": 15,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Hammer Curls",
+          "sourceNote": "Biceps",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        },
+        {
+          "occurrenceId": "d5-e5",
+          "exerciseOptions": [
+            "rear-delt-fly"
+          ],
+          "selectedExerciseId": "rear-delt-fly",
+          "equipmentIds": [],
+          "sets": 3,
+          "reps": {
+            "kind": "range",
+            "min": 12,
+            "max": 15,
+            "sequence": []
+          },
+          "restSeconds": {
+            "min": 60,
+            "max": 120
+          },
+          "targetWeightKg": null,
+          "intensity": null,
+          "durationSeconds": null,
+          "distanceMeters": null,
+          "supersetId": null,
+          "sourceLabel": "Rear Delt Flys",
+          "sourceNote": "Rear Delts",
+          "sourceReps": null,
+          "equipmentAnnotation": null,
+          "reviewFlags": [],
+          "equipmentReadingStatus": "absent"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "kind": "restOrActiveRecovery",
+      "label": "Rest / Active Recovery",
+      "entries": []
+    },
+    {
+      "day": 7,
+      "kind": "restOrActiveRecovery",
+      "label": "Rest / Active Recovery",
+      "entries": []
+    }
+  ],
+  "reviewFlags": [],
+  "guidance": {
+    "headline": "BUILD STRENGTH. BUILD DISCIPLINE. BECOME YOUR BEST.",
+    "goals": [
+      "Build Lean Muscle",
+      "Increase Strength",
+      "Improve Fitness",
+      "Stay Consistent"
+    ],
+    "overview": [
+      "5 Days Per Week",
+      "Progressive Overload",
+      "Compound Lifts Focus",
+      "60–90 Min Per Session",
+      "8–12 Weeks Per Phase"
+    ],
+    "progression": [
+      "Try to add more weight, more reps, more sets",
+      "Track your workouts and improve weekly"
+    ],
+    "general": [
+      "Focus on form",
+      "Warm up properly",
+      "Rest 60–120 sec between sets",
+      "Stay hydrated",
+      "Sleep 7–9 hours",
+      "Be consistent"
+    ],
+    "warmup": [
+      "10–15 min",
+      "5 min light cardio",
+      "Dynamic stretching",
+      "2–3 warmup sets"
+    ],
+    "nutrition": [
+      "Eat in a slight calorie surplus",
+      "1.6–2.2g protein per kg bodyweight",
+      "Focus on whole foods",
+      "Drink plenty of water"
+    ],
+    "tracking": [
+      "Log your workouts",
+      "Track your progress",
+      "Set goals",
+      "Stay disciplined"
+    ],
+    "footer": "CONSISTENCY TODAY. RESULTS TOMORROW. YOU VS YOU."
+  }
+}

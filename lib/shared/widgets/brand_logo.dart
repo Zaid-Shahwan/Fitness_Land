@@ -22,6 +22,7 @@ class BrandLogo extends StatelessWidget {
     return Image.asset(
       isDark ? darkAsset : lightAsset,
       height: height,
+      cacheHeight: (height * MediaQuery.devicePixelRatioOf(context)).round(),
       fit: BoxFit.contain,
       errorBuilder: (context, error, stackTrace) =>
           _LogoPlaceholder(height: height),
@@ -46,15 +47,12 @@ class _LogoPlaceholder extends StatelessWidget {
         children: [
           Icon(Icons.fitness_center, size: height * 0.4, color: scheme.primary),
           const SizedBox(height: 8),
-          Text(
-            l10n.appName,
-            style: Theme.of(context).textTheme.headlineSmall,
-          ),
+          Text(l10n.appName, style: Theme.of(context).textTheme.headlineSmall),
           Text(
             l10n.logoPlaceholderNotice,
-            style: Theme.of(context).textTheme.bodySmall?.copyWith(
-              color: scheme.onSurfaceVariant,
-            ),
+            style: Theme.of(
+              context,
+            ).textTheme.bodySmall?.copyWith(color: scheme.onSurfaceVariant),
           ),
         ],
       ),

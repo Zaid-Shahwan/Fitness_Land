@@ -1,5 +1,4 @@
 const { parentPort, workerData } = require('node:worker_threads');
-const ExcelJS = require('exceljs');
 const { parse } = require('csv-parse/sync');
 const yauzl = require('yauzl');
 
@@ -45,6 +44,7 @@ async function main() {
     const rows = parse(text, { bom: true, skip_empty_lines: false, relax_column_count: true, max_record_size: 32000 });
     sheets = [{ name: 'CSV', rows }];
   } else {
+    const ExcelJS = require('exceljs');
     if (buffer.readUInt32LE(0) !== 0x04034b50) throw new Error('invalid_file');
     await validateZip(buffer);
     const workbook = new ExcelJS.Workbook();

@@ -17,6 +17,13 @@ async function getAccess(db, token) {
   const profile = (await db.collection('users').doc(token.uid).get()).data();
   if (!profile || profile.isActive !== true) return { allowed: false };
   if (profile.role === 'admin') return { allowed: token.email_verified === true, role: 'admin', requiresVerification: token.email_verified !== true };
+  if (profile.role === 'trainer') {
+    if (profile.setupComplete !== true) await require('./trainers').completeTrainerSetup(db, token);
+    return {
+      allowed: token.email_verified === true && profile.managementPending !== true,
+      role: 'trainer', requiresVerification: token.email_verified !== true,
+    };
+  }
   if (profile.role !== 'member' || typeof profile.memberId !== 'string' ||
       !/^[A-Z0-9-]{1,30}$/.test(profile.memberId)) return { allowed: false };
   const member = (await db.collection('members').doc(profile.memberId).get()).data();
@@ -26,6 +33,7 @@ async function getAccess(db, token) {
   // Explicit allowlist: activation secrets and internal fields never leave here.
   return { allowed: state.accessAllowed, role: 'member', member: {
     membershipNumber: member.membershipNumber || profile.memberId, fullName: member.fullName,
+    preferredName: profile.preferredName || '', privateGreeting: profile.privateGreeting === true,
     planId: member.planId, planName: member.planName || '', status: state.status,
     startsAt: state.startsAt, expiresAt: state.expiresAt, expirationDate: member.expirationDate || null,
     startDate: member.startDate || null, remainingDays: state.remainingDays, notStarted: state.notStarted,

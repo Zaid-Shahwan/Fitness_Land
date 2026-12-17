@@ -1,0 +1,1595 @@
+{
+  "existingCatalogCount": 96,
+  "eligibleCount": 56,
+  "defaultOnlyIds": [
+    "barbell-curl",
+    "barbell-row",
+    "calf-raise",
+    "chest-fly",
+    "compound-squat",
+    "dumbbell-shoulder-press",
+    "face-pull",
+    "lat-pulldown",
+    "leg-curl",
+    "overhead-shoulder-press",
+    "overhead-triceps-extension",
+    "pressdown",
+    "pull-up",
+    "rear-delt-fly",
+    "romanian-deadlift",
+    "row",
+    "straight-arm-pulldown"
+  ],
+  "excludedIds": [
+    "barbell-back-squat",
+    "barbell-curl",
+    "barbell-romanian-deadlift",
+    "barbell-row",
+    "bridge",
+    "burpee",
+    "cable-crunch",
+    "calf-raise",
+    "chest-fly",
+    "compound-squat",
+    "crunch",
+    "curl",
+    "dumbbell-kickback",
+    "dumbbell-shoulder-press",
+    "face-pull",
+    "hammer-chest-press",
+    "hip-thrust",
+    "lat-pulldown",
+    "leg-curl",
+    "lying-leg-curl",
+    "march",
+    "overhead-shoulder-press",
+    "overhead-triceps-extension",
+    "plank",
+    "pressdown",
+    "pull-up",
+    "pushup",
+    "rear-delt-fly",
+    "reverse-wrist-curl",
+    "romanian-deadlift",
+    "row",
+    "rowing-ergometer",
+    "seated-leg-curl",
+    "squat",
+    "standing-calf-bodyweight",
+    "stationary-bike",
+    "straight-arm-pulldown",
+    "thruster",
+    "treadmill-walk",
+    "wrist-curl"
+  ],
+  "unresolvedSourceNames": [
+    {
+      "category": "صدر",
+      "name": "همر مستوي (الجهاز الأحمر)"
+    },
+    {
+      "category": "صدر",
+      "name": "همر جالس علوي"
+    },
+    {
+      "category": "صدر",
+      "name": "همر جالس سفلي"
+    },
+    {
+      "category": "صدر",
+      "name": "همر جالس مستوي"
+    },
+    {
+      "category": "تراي",
+      "name": "همر خلف الراس"
+    },
+    {
+      "category": "تراي",
+      "name": "مسطرة كيبل"
+    },
+    {
+      "category": "معدة",
+      "name": "معدة"
+    },
+    {
+      "category": "ظهر",
+      "name": "سحب همر واسع"
+    },
+    {
+      "category": "ظهر",
+      "name": "ROW جالس"
+    },
+    {
+      "category": "ظهر",
+      "name": "سحب همر عكسي وسط"
+    },
+    {
+      "category": "باي",
+      "name": "بار واسع مستقيم"
+    },
+    {
+      "category": "باي",
+      "name": "لاري سكوت"
+    },
+    {
+      "category": "اكتاف",
+      "name": "همر نائم جانبي"
+    },
+    {
+      "category": "اكتاف",
+      "name": "همر ضيق"
+    },
+    {
+      "category": "اكتاف",
+      "name": "همر جالس واسع"
+    },
+    {
+      "category": "سواعد",
+      "name": "سواعد"
+    },
+    {
+      "category": "رجلين",
+      "name": "رفرفة خلفي"
+    },
+    {
+      "category": "صدر",
+      "name": "همر فتح مائل"
+    },
+    {
+      "category": "تراي",
+      "name": "طحن"
+    },
+    {
+      "category": "ظهر",
+      "name": "سحب همر واسع جالس وسط"
+    },
+    {
+      "category": "اكتاف",
+      "name": "همر واسع جالس"
+    },
+    {
+      "category": "اكتاف",
+      "name": "سحب حبل خلفي"
+    },
+    {
+      "category": "رجلين",
+      "name": "همر سكوات"
+    },
+    {
+      "category": "بطات",
+      "name": "بطات واقف"
+    },
+    {
+      "category": "اكتاف",
+      "name": "رفرفة همر امامي"
+    },
+    {
+      "category": "اكتاف",
+      "name": "سحب بار امامي"
+    },
+    {
+      "category": "اكتاف",
+      "name": "سحب بار خلفي"
+    },
+    {
+      "category": "ترابيس",
+      "name": "سمث بار امامي"
+    },
+    {
+      "category": "رجلين",
+      "name": "سكوات حر"
+    },
+    {
+      "category": "رجلين",
+      "name": "دفاش V"
+    },
+    {
+      "category": "تراي",
+      "name": "كيك باك"
+    },
+    {
+      "category": "ظهر",
+      "name": "سحب V امامي"
+    },
+    {
+      "category": "باي",
+      "name": "بار اعوج V * V"
+    },
+    {
+      "category": "اكتاف",
+      "name": "ضغط دمبلز جانبي"
+    },
+    {
+      "category": "اكتاف",
+      "name": "ضغط دمبلز خلفي"
+    },
+    {
+      "category": "رجلين",
+      "name": "رفرفة امامي سوبر مع همر خارجي"
+    },
+    {
+      "category": "رجلين",
+      "name": "رفرفة خلفي سوبر مع همر داخلي"
+    },
+    {
+      "category": "بطات",
+      "name": "بطات واقف (V*V*V)"
+    }
+  ],
+  "eligible": [
+    {
+      "id": "raise",
+      "english": "Lateral raise",
+      "source": {
+        "sourceLabel": "رفرفة جانبي دمبلز",
+        "sourceCategory": "اكتاف",
+        "category": "shoulders",
+        "exerciseId": "raise",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d3-e3",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "barbell-bench-press",
+      "english": "Barbell Bench Press",
+      "source": {
+        "sourceLabel": "بار حر مستوي",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "barbell-bench-press",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d1-e1",
+            "equipmentIds": [
+              "41"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "incline-dumbbell-press",
+      "english": "Incline Dumbbell Press",
+      "source": {
+        "sourceLabel": "ضغط دمبلز مائل",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "incline-dumbbell-press",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d1-e3",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "deadlift",
+      "english": "Deadlift",
+      "source": {
+        "sourceLabel": "رفعة ميتة Dead lift",
+        "sourceCategory": "ظهر",
+        "category": "back",
+        "exerciseId": "deadlift",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d2-e1",
+            "equipmentIds": [
+              "46"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "leg-press",
+      "english": "Leg Press",
+      "source": {
+        "sourceLabel": "دفاش",
+        "sourceCategory": "رجلين",
+        "category": "legs",
+        "exerciseId": "leg-press",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d5-e3",
+            "equipmentIds": [
+              "20"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d5-e3",
+            "equipmentIds": [
+              "20"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d5-e4",
+            "equipmentIds": [
+              "20"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "8X10X12X15",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "incline-barbell-press",
+      "english": "Incline Barbell Press",
+      "source": {
+        "sourceLabel": "بار حر مائل",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "incline-barbell-press",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d1-e2",
+            "equipmentIds": [
+              "43"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "hammer-curl",
+      "english": "Hammer Curl",
+      "source": {
+        "sourceLabel": "تبادل دمبلز شاكوش",
+        "sourceCategory": "باي",
+        "category": "biceps",
+        "exerciseId": "hammer-curl",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d2-e7",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "dumbbell-bench-press",
+      "english": "Dumbbell bench press",
+      "source": {
+        "sourceLabel": "ضغط دمبلز مستوي",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "dumbbell-bench-press",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d1-e1",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "dumbbell-flat-fly",
+      "english": "Flat dumbbell fly",
+      "source": {
+        "sourceLabel": "فتح دمبلز مستوي",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "dumbbell-flat-fly",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d1-e2",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "dumbbell-incline-fly",
+      "english": "Incline dumbbell fly",
+      "source": {
+        "sourceLabel": "فتح دمبلز مائل",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "dumbbell-incline-fly",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d1-e4",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "smith-flat-press",
+      "english": "Smith flat bench press",
+      "source": {
+        "sourceLabel": "سمث بار مستوي",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "smith-flat-press",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d1-e1",
+            "equipmentIds": [
+              "44"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "smith-incline-press",
+      "english": "Smith incline bench press",
+      "source": {
+        "sourceLabel": "سمث بار مائل",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "smith-incline-press",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d1-e2",
+            "equipmentIds": [
+              "44"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "hammer-incline-press",
+      "english": "Hammer Strength incline press",
+      "source": {
+        "sourceLabel": "همر مائل جالس",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "hammer-incline-press",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d1-e3",
+            "equipmentIds": [
+              "27"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "hammer-decline-press",
+      "english": "Hammer Strength decline press",
+      "source": {
+        "sourceLabel": "همر سفلي",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "hammer-decline-press",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d1-e4",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "uncertain",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d1-e4",
+            "equipmentIds": [
+              "28"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "pec-deck",
+      "english": "Seated pec deck fly",
+      "source": {
+        "sourceLabel": "تجميع همر جالس",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "pec-deck",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d1-e5",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "uncertain",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d1-e5",
+            "equipmentIds": [
+              "6"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "cable-chest-fly",
+      "english": "Standing cable chest fly",
+      "source": {
+        "sourceLabel": "تجميع كيبل مستوي",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "cable-chest-fly",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d1-e5",
+            "equipmentIds": [
+              "51"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "low-cable-fly",
+      "english": "Low cable fly",
+      "source": {
+        "sourceLabel": "تجميع كيبل سفلي",
+        "sourceCategory": "صدر",
+        "category": "chest",
+        "exerciseId": "low-cable-fly",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d1-e5",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "uncertain",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "dumbbell-pullover",
+      "english": "Dumbbell pullover",
+      "source": {
+        "sourceLabel": "اوفر دمبلز",
+        "sourceCategory": "ظهر",
+        "category": "back",
+        "exerciseId": "dumbbell-pullover",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d2-e5",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "one-arm-dumbbell-row",
+      "english": "One-arm dumbbell row",
+      "source": {
+        "sourceLabel": "منشار دمبلز",
+        "sourceCategory": "ظهر",
+        "category": "back",
+        "exerciseId": "one-arm-dumbbell-row",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d2-e4",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d2-e4",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "reverse-barbell-row",
+      "english": "Underhand barbell row",
+      "source": {
+        "sourceLabel": "سحب بار عكسي",
+        "sourceCategory": "ظهر",
+        "category": "back",
+        "exerciseId": "reverse-barbell-row",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d2-e2",
+            "equipmentIds": [
+              "46"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "wide-lat-pulldown",
+      "english": "Wide-grip lat pulldown",
+      "source": {
+        "sourceLabel": "سحب امامي واسع",
+        "sourceCategory": "ظهر",
+        "category": "back",
+        "exerciseId": "wide-lat-pulldown",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d2-e1",
+            "equipmentIds": [
+              "1"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "reverse-lat-pulldown",
+      "english": "Underhand lat pulldown",
+      "source": {
+        "sourceLabel": "سحب امامي عكسي",
+        "sourceCategory": "ظهر",
+        "category": "back",
+        "exerciseId": "reverse-lat-pulldown",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d2-e2",
+            "equipmentIds": [
+              "1"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "close-lat-pulldown",
+      "english": "Close-grip cable pulldown",
+      "source": {
+        "sourceLabel": "سحب V كيبل امامي",
+        "sourceCategory": "ظهر",
+        "category": "back",
+        "exerciseId": "close-lat-pulldown",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d2-e1",
+            "equipmentIds": [
+              "1"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "close-cable-row",
+      "english": "Close-grip seated cable row",
+      "source": {
+        "sourceLabel": "سحب V جالس",
+        "sourceCategory": "ظهر",
+        "category": "back",
+        "exerciseId": "close-cable-row",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d2-e2",
+            "equipmentIds": [
+              "48"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "reverse-cable-row",
+      "english": "Underhand seated cable row",
+      "source": {
+        "sourceLabel": "تجديف جالس عكسي",
+        "sourceCategory": "ظهر",
+        "category": "back",
+        "exerciseId": "reverse-cable-row",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d2-e3",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "uncertain",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "hammer-row",
+      "english": "Hammer Strength row",
+      "source": {
+        "sourceLabel": "همر منشار",
+        "sourceCategory": "ظهر",
+        "category": "back",
+        "exerciseId": "hammer-row",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d2-e3",
+            "equipmentIds": [
+              "37"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d2-e3",
+            "equipmentIds": [
+              "37"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "back-extension",
+      "english": "Back extension",
+      "source": {
+        "sourceLabel": "أسفل الظهر",
+        "sourceCategory": "ظهر",
+        "category": "back",
+        "exerciseId": "back-extension",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d2-e5",
+            "equipmentIds": [
+              "11"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d2-e5",
+            "equipmentIds": [
+              "11"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d2-e5",
+            "equipmentIds": [
+              "11"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "smith-shoulder-press",
+      "english": "Smith shoulder press",
+      "source": {
+        "sourceLabel": "سمث بار امامي",
+        "sourceCategory": "اكتاف",
+        "category": "shoulders",
+        "exerciseId": "smith-shoulder-press",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d3-e1",
+            "equipmentIds": [
+              "44"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "dumbbell-front-raise",
+      "english": "Dumbbell front raise",
+      "source": {
+        "sourceLabel": "رفرفة امامي دمبلز",
+        "sourceCategory": "اكتاف",
+        "category": "shoulders",
+        "exerciseId": "dumbbell-front-raise",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d3-e2",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "plate-front-raise",
+      "english": "Plate front raise",
+      "source": {
+        "sourceLabel": "رفرفة امامي طارة",
+        "sourceCategory": "اكتاف",
+        "category": "shoulders",
+        "exerciseId": "plate-front-raise",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d3-e3",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "10X12X15",
+            "sets": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cable-lateral-raise",
+      "english": "Cable lateral raise",
+      "source": {
+        "sourceLabel": "رفرفة جانبي كيبل",
+        "sourceCategory": "اكتاف",
+        "category": "shoulders",
+        "exerciseId": "cable-lateral-raise",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d3-e3",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "seated-lateral-raise",
+      "english": "Seated dumbbell lateral raise",
+      "source": {
+        "sourceLabel": "رفرفة جانبي جالس",
+        "sourceCategory": "اكتاف",
+        "category": "shoulders",
+        "exerciseId": "seated-lateral-raise",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d3-e2",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "machine-lateral-raise",
+      "english": "Machine lateral raise",
+      "source": {
+        "sourceLabel": "رفرفة همر جانبي",
+        "sourceCategory": "اكتاف",
+        "category": "shoulders",
+        "exerciseId": "machine-lateral-raise",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d3-e4",
+            "equipmentIds": [
+              "8"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "machine-rear-fly",
+      "english": "Reverse pec deck",
+      "source": {
+        "sourceLabel": "همر خلفي",
+        "sourceCategory": "اكتاف",
+        "category": "shoulders",
+        "exerciseId": "machine-rear-fly",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d3-e5",
+            "equipmentIds": [
+              "6"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d3-e5",
+            "equipmentIds": [
+              "6"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d3-e5",
+            "equipmentIds": [
+              "6"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "10X12X15",
+            "sets": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "alternating-standing-curl",
+      "english": "Standing alternating dumbbell curl",
+      "source": {
+        "sourceLabel": "تبادل دمبلز واقف",
+        "sourceCategory": "باي",
+        "category": "biceps",
+        "exerciseId": "alternating-standing-curl",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d2-e6",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "alternating-seated-curl",
+      "english": "Seated alternating dumbbell curl",
+      "source": {
+        "sourceLabel": "تبادل دمبلز جالس",
+        "sourceCategory": "باي",
+        "category": "biceps",
+        "exerciseId": "alternating-seated-curl",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d2-e6",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "ez-bar-curl",
+      "english": "EZ-bar curl",
+      "source": {
+        "sourceLabel": "بار متعرج وسط",
+        "sourceCategory": "باي",
+        "category": "biceps",
+        "exerciseId": "ez-bar-curl",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d2-e7",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "wide-barbell-curl",
+      "english": "Wide-grip barbell curl",
+      "source": {
+        "sourceLabel": "بار مستقيم واسع",
+        "sourceCategory": "باي",
+        "category": "biceps",
+        "exerciseId": "wide-barbell-curl",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d2-e8",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "ez-preacher-curl",
+      "english": "EZ-bar preacher curl",
+      "source": {
+        "sourceLabel": "بار متعرج لاري سكوت",
+        "sourceCategory": "باي",
+        "category": "biceps",
+        "exerciseId": "ez-preacher-curl",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d2-e6",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "machine-preacher-curl",
+      "english": "Machine preacher curl",
+      "source": {
+        "sourceLabel": "تكوير همر",
+        "sourceCategory": "باي",
+        "category": "biceps",
+        "exerciseId": "machine-preacher-curl",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d2-e8",
+            "equipmentIds": [
+              "29"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "single-arm-cable-curl",
+      "english": "Single-arm cable curl",
+      "source": {
+        "sourceLabel": "كيبل منفرد",
+        "sourceCategory": "باي",
+        "category": "biceps",
+        "exerciseId": "single-arm-cable-curl",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d2-e6",
+            "equipmentIds": [
+              "51"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "cable-curl",
+      "english": "Cable curl",
+      "source": {
+        "sourceLabel": "تكوير كيبل",
+        "sourceCategory": "باي",
+        "category": "biceps",
+        "exerciseId": "cable-curl",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d2-e8",
+            "equipmentIds": [
+              "48"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "rope-pressdown",
+      "english": "Rope triceps pressdown",
+      "source": {
+        "sourceLabel": "حبل كيبل",
+        "sourceCategory": "تراي",
+        "category": "triceps",
+        "exerciseId": "rope-pressdown",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d1-e6",
+            "equipmentIds": [
+              "48"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-bar-pressdown",
+      "english": "V-bar triceps pressdown",
+      "source": {
+        "sourceLabel": "V كيبل",
+        "sourceCategory": "تراي",
+        "category": "triceps",
+        "exerciseId": "v-bar-pressdown",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d1-e8",
+            "equipmentIds": [
+              "48"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d1-e7",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "uncertain",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "reverse-pressdown",
+      "english": "Reverse-grip cable pressdown",
+      "source": {
+        "sourceLabel": "عكسي كيبل",
+        "sourceCategory": "تراي",
+        "category": "triceps",
+        "exerciseId": "reverse-pressdown",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d1-e8",
+            "equipmentIds": [
+              "48"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "ez-skullcrusher",
+      "english": "Lying EZ-bar triceps extension",
+      "source": {
+        "sourceLabel": "بار اعوج نائم",
+        "sourceCategory": "تراي",
+        "category": "triceps",
+        "exerciseId": "ez-skullcrusher",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d1-e6",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "dumbbell-overhead-extension",
+      "english": "Dumbbell overhead triceps extension",
+      "source": {
+        "sourceLabel": "دمبلز خلف الراس",
+        "sourceCategory": "تراي",
+        "category": "triceps",
+        "exerciseId": "dumbbell-overhead-extension",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d1-e6",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "hack-squat",
+      "english": "Hack squat",
+      "source": {
+        "sourceLabel": "هاك سكوات",
+        "sourceCategory": "رجلين",
+        "category": "legs",
+        "exerciseId": "hack-squat",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d5-e3",
+            "equipmentIds": [
+              "18"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "8X10X12X15",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "leg-extension",
+      "english": "Leg extension",
+      "source": {
+        "sourceLabel": "رفرفة امامي",
+        "sourceCategory": "رجلين",
+        "category": "legs",
+        "exerciseId": "leg-extension",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d5-e1",
+            "equipmentIds": [
+              "12"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "8X10X12X15",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d5-e1",
+            "equipmentIds": [
+              "12"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "8X10X12X15",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d5-e3",
+            "equipmentIds": [
+              "12"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "hip-abduction",
+      "english": "Hip abduction machine",
+      "source": {
+        "sourceLabel": "همر خارجي",
+        "sourceCategory": "رجلين",
+        "category": "legs",
+        "exerciseId": "hip-abduction",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d5-e2",
+            "equipmentIds": [
+              "15"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "hip-adduction",
+      "english": "Hip adduction machine",
+      "source": {
+        "sourceLabel": "همر داخلي",
+        "sourceCategory": "رجلين",
+        "category": "legs",
+        "exerciseId": "hip-adduction",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d5-e5",
+            "equipmentIds": [
+              "14"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          },
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d5-e5",
+            "equipmentIds": [
+              "14"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "standing-calf-machine",
+      "english": "Standing machine calf raise",
+      "source": {
+        "sourceLabel": "همر بطات واقف",
+        "sourceCategory": "بطات",
+        "category": "calves",
+        "exerciseId": "standing-calf-machine",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-3",
+            "occurrenceId": "d5-e6",
+            "equipmentIds": [
+              "22"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "10X10X10X10",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "seated-calf-machine",
+      "english": "Seated machine calf raise",
+      "source": {
+        "sourceLabel": "همر بطات جالس",
+        "sourceCategory": "بطات",
+        "category": "calves",
+        "exerciseId": "seated-calf-machine",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d5-e6",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "10X10X10",
+            "sets": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "dumbbell-shrug",
+      "english": "Dumbbell shrug",
+      "source": {
+        "sourceLabel": "هز ترابيس دمبلز",
+        "sourceCategory": "ترابيس",
+        "category": "traps",
+        "exerciseId": "dumbbell-shrug",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-month-2",
+            "occurrenceId": "d3-e6",
+            "equipmentIds": [],
+            "equipmentReadingStatus": "absent",
+            "sourceReps": "10X10X12",
+            "sets": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "barbell-shrug",
+      "english": "Barbell shrug",
+      "source": {
+        "sourceLabel": "هز بار حر امامي",
+        "sourceCategory": "ترابيس",
+        "category": "traps",
+        "exerciseId": "barbell-shrug",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-d",
+            "occurrenceId": "d3-e7",
+            "equipmentIds": [
+              "40"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "10X10X10X10",
+            "sets": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "hammer-shrug",
+      "english": "Hammer Strength shrug",
+      "source": {
+        "sourceLabel": "هز ترابيس همر",
+        "sourceCategory": "ترابيس",
+        "category": "traps",
+        "exerciseId": "hammer-shrug",
+        "status": "supported",
+        "sourceAssociations": [
+          {
+            "sourceId": "arabic-sheet-a",
+            "occurrenceId": "d3-e6",
+            "equipmentIds": [
+              "45"
+            ],
+            "equipmentReadingStatus": "clear",
+            "sourceReps": "6X8X10X12",
+            "sets": 4
+          }
+        ]
+      }
+    }
+  ]
+}

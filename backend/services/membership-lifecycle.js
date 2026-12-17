@@ -62,6 +62,9 @@ async function renewMembership({ db, id, days, requestId, planId, actor, now = n
     }
     if (plan) { updates.planId = planId; updates.planName = plan.name; }
     tx.update(ref, updates);
+    if (data.uid) tx.create(db.collection('users').doc(data.uid).collection('notifications').doc(requestId), {
+      kind: 'renewed', days, createdAt: now,
+    });
     tx.create(history, { days, selectedPlanId: planId || null, planName: plan?.name || null,
       previousExpiresAt: data.expiresAt || null, startsAt: base, expiresAt, createdAt: now, createdBy: actor });
     return { renewed: true, repeated: false };

@@ -60,7 +60,7 @@ async function commitRow({ db, jobRef, row, index, uid, updateExisting }) {
       if (emailConflict) outcome = { ...outcome, result: 'failed', errors: ['email_exists'] };
       else if (row.action === 'existing' && !updateExisting) outcome = { ...outcome, result: 'skipped', errors: [] };
       else if (member.exists) {
-        if (member.data().status === 'deleting' || row.action !== 'existing' || fingerprint(member.data()) !== row.expected || member.data().email !== row.data.email) {
+        if (member.data().status === 'deleting' || row.action !== 'existing' || fingerprint(member.data()) !== row.expected || (row.data.email && member.data().email !== row.data.email)) {
           outcome = { ...outcome, result: 'failed', errors: ['member_changed'] };
         } else {
           const old = member.data();

@@ -9,6 +9,9 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
+  String get loginIdentifierLabel => 'البريد الإلكتروني أو رقم العضوية';
+
+  @override
   String get appName => 'فتنس لاند';
 
   @override
@@ -260,4 +263,102 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get chooseDifferentPassword =>
       'اختر من 8 إلى 128 حرفاً تختلف عن رقم عضويتك.';
+
+  @override
+  String get membershipNumber => 'رقم العضوية';
+
+  @override
+  String get membershipFullName => 'الاسم الكامل';
+
+  @override
+  String get membershipPlan => 'نوع الاشتراك';
+
+  @override
+  String get membershipStart => 'تاريخ البداية';
+
+  @override
+  String get membershipExpiry => 'تاريخ الانتهاء';
+
+  @override
+  String get membershipDays => 'الأيام المتبقية';
+
+  @override
+  String get membershipElapsed => 'المدة المنقضية';
+
+  @override
+  String get membershipActive => 'نشطة';
+
+  @override
+  String get membershipSoon => 'تنتهي قريباً';
+
+  @override
+  String get membershipExpired => 'منتهية';
+
+  @override
+  String get membershipSuspended => 'موقوفة';
+
+  @override
+  String get membershipCancelled => 'ملغاة';
+
+  @override
+  String get membershipPending => 'بانتظار التفعيل';
+
+  @override
+  String get membershipUpcoming => 'لم تبدأ بعد';
+
+  @override
+  String get membershipUnknown => 'الحالة غير متاحة';
+
+  @override
+  String get membershipRenewTitle => 'التجديد في النادي';
+
+  @override
+  String get membershipRenew =>
+      'تواصل مع إدارة النادي برقم عضويتك لتجديد اشتراكك أو الاستفسار عنه.';
+
+  @override
+  String get membershipExpiredNotice =>
+      'انتهى اشتراكك. تواصل مع النادي لتجديد عضويتك.';
+
+  @override
+  String get membershipDatesUnavailable =>
+      'مدة الاشتراك غير متاحة. تواصل مع الإدارة للتحقق من التواريخ.';
+
+  @override
+  String get membershipEmpty =>
+      'لا تتوفر تفاصيل للعضوية. تواصل مع إدارة النادي.';
+
+  @override
+  String get membershipError =>
+      'تعذر تحميل عضويتك. تحقق من اتصالك وحاول مجدداً.';
+
+  @override
+  String get membershipRetry => 'إعادة المحاولة';
+
+  @override
+  String get membershipRefresh => 'تحديث العضوية';
+
+  @override
+  String get membershipMonthly => 'اشتراك شهري';
+
+  @override
+  String get membershipQuarterly => 'اشتراك ثلاثة أشهر';
+
+  @override
+  String get membershipHalfYear => 'اشتراك ستة أشهر';
+
+  @override
+  String get membershipYearly => 'اشتراك سنوي';
+
+  @override
+  String get membershipWeekly => 'اشتراك أسبوعي';
+
+  @override
+  String get membershipDaily => 'اشتراك يومي';
+
+  @override
+  String get membershipCustom => 'اشتراك النادي';
+
+  @override
+  String get navMembershipShort => 'عضويتي';
 }

@@ -1,4 +1,5 @@
 import 'dart:math';
+import '../../core/theme/app_spacing.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/settings/settings_controller.dart';
@@ -7,10 +8,14 @@ import '../../services/firebase/admin_api_service.dart';
 import '../../services/firebase/firebase_providers.dart';
 import '../authentication/application/auth_providers.dart';
 import 'admin_strings.dart';
+import 'admin_design.dart';
 import 'member_excel_service.dart';
 import 'member_import_panel.dart';
 import 'membership_plans_page.dart';
+import 'announcement_dialog.dart';
 import 'renewal_history_dialog.dart';
+import 'admin_trainers_panel.dart';
+import '../trainer/trainer_strings.dart';
 
 class AdminPage extends ConsumerStatefulWidget {
   const AdminPage({super.key});
@@ -20,7 +25,9 @@ class AdminPage extends ConsumerStatefulWidget {
 
 class _AdminPageState extends ConsumerState<AdminPage> {
   late final AdminApiService _api;
-  late Future<Map<String, dynamic>> _dashboard, _history;
+  late Future<Map<String, dynamic>> _dashboard;
+  Future<Map<String, dynamic>>? _history;
+  final _visitedTabs = <int>{0};
   final _search = TextEditingController();
   final _members = <Map<String, dynamic>>[];
   final _renewalRequests = <String, String>{};
@@ -45,7 +52,7 @@ class _AdminPageState extends ConsumerState<AdminPage> {
 
   void _refresh() {
     _dashboard = _api.getDashboard();
-    _history = _api.getHistory();
+    if (_history != null) _history = _api.getHistory();
     // FutureBuilder subscribes immediately through the IndexedStack.
     if (mounted) setState(() {});
   }
@@ -559,70 +566,129 @@ class _AdminPageState extends ConsumerState<AdminPage> {
     (data) => ListView(
       padding: const EdgeInsets.all(20),
       children: [
-        Text(
-          s.t('dashboard'),
-          style: Theme.of(context).textTheme.headlineMedium,
+        Container(
+          padding: const EdgeInsets.all(24),
+          decoration: BoxDecoration(
+            gradient: const LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [Color(0xFF102B49), Color(0xFF235F97)],
+            ),
+            borderRadius: BorderRadius.circular(26),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Icon(
+                Icons.fitness_center_rounded,
+                color: Color(0xFF9AC9FA),
+                size: 28,
+              ),
+              const SizedBox(height: 20),
+              Text(
+                s.arabic ? 'ناديك، بنظرة واحدة' : 'Your gym, at a glance',
+                style: Theme.of(
+                  context,
+                ).textTheme.headlineSmall?.copyWith(color: Colors.white),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                s.arabic
+                    ? 'تابع الأعضاء والاشتراكات، وخلّي يومك أسهل.'
+                    : 'Stay on top of members, memberships and your day.',
+                style: const TextStyle(color: Color(0xFFD5E7FA), height: 1.5),
+              ),
+              const SizedBox(height: 20),
+              FilledButton.icon(
+                style: FilledButton.styleFrom(
+                  backgroundColor: Colors.white,
+                  foregroundColor: const Color(0xFF163F68),
+                  minimumSize: const Size(0, 48),
+                ),
+                onPressed: _busy ? null : _addMember,
+                icon: const Icon(Icons.add_rounded),
+                label: Text(s.t('addMember')),
+              ),
+            ],
+          ),
         ),
-        const SizedBox(height: 16),
-        Wrap(
-          spacing: 12,
-          runSpacing: 12,
-          children:
-              [
-                    'total',
-                    'active',
-                    'expired',
-                    'pending',
-                    'suspended',
-                    'cancelled',
-                  ]
-                  .map(
-                    (key) => SizedBox(
-                      width: 190,
-                      child: Card(
-                        child: Padding(
-                          padding: const EdgeInsets.all(18),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(s.t(key)),
-                              Text(
-                                '${data[key]}',
-                                style: Theme.of(
-                                  context,
-                                ).textTheme.headlineMedium,
-                              ),
-                              if (key != 'total')
-                                LinearProgressIndicator(
-                                  value: (data['total'] as num) > 0
-                                      ? (data[key] as num) /
-                                            (data['total'] as num)
-                                      : 0,
-                                ),
-                            ],
+        const SizedBox(height: 24),
+        Text(
+          s.arabic ? 'ملخص العضويات' : 'Membership snapshot',
+          style: Theme.of(context).textTheme.titleLarge,
+        ),
+        const SizedBox(height: 14),
+        LayoutBuilder(
+          builder: (context, constraints) {
+            final minWidth = MediaQuery.textScalerOf(context).scale(150);
+            final columns = ((constraints.maxWidth + 12) / (minWidth + 12))
+                .floor()
+                .clamp(1, 4);
+            final width = (constraints.maxWidth - (columns - 1) * 12) / columns;
+            return Wrap(
+              spacing: 12,
+              runSpacing: 12,
+              children:
+                  [
+                        'total',
+                        'active',
+                        'expired',
+                        'pending',
+                        'suspended',
+                        'cancelled',
+                      ]
+                      .map(
+                        (key) => SizedBox(
+                          width: width,
+                          child: AdminStatCard(
+                            label: s.t(key),
+                            value: data[key] ?? 0,
+                            icon: switch (key) {
+                              'total' => Icons.groups_rounded,
+                              'active' => Icons.verified_outlined,
+                              'expired' => Icons.event_busy_outlined,
+                              'pending' => Icons.hourglass_empty_rounded,
+                              'suspended' => Icons.pause_circle_outline,
+                              _ => Icons.block_outlined,
+                            },
+                            color: key == 'active'
+                                ? (Theme.of(context).brightness ==
+                                          Brightness.dark
+                                      ? const Color(0xFF7CDAB6)
+                                      : const Color(0xFF147451))
+                                : key == 'expired'
+                                ? Theme.of(context).colorScheme.error
+                                : Theme.of(context).colorScheme.primary,
                           ),
                         ),
-                      ),
-                    ),
-                  )
-                  .toList(),
+                      )
+                      .toList(),
+            );
+          },
         ),
         const SizedBox(height: 24),
         for (final key in ['recent', 'expiring']) ...[
           Text(s.t(key), style: Theme.of(context).textTheme.titleLarge),
           if ((data[key] as List).isEmpty)
-            Padding(
-              padding: const EdgeInsets.all(16),
-              child: Text(s.t('empty')),
-            ),
+            AdminEmptyState(message: s.t('empty')),
           for (final member in (data[key] as List).cast<Map<String, dynamic>>())
             Card(
               child: ListTile(
                 title: Text(member['fullName'].toString()),
-                subtitle: Text(
-                  '${member['membershipNumber']} • ${_date(member['expirationDate'] ?? member['expiresAt'])}',
+                contentPadding: const EdgeInsets.all(16),
+                subtitle: Padding(
+                  padding: const EdgeInsets.only(top: 8),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        '${member['membershipNumber']} • ${_date(member['expirationDate'] ?? member['expiresAt'])}',
+                      ),
+                      const SizedBox(height: 8),
+                      AdminStatusBadge(status: member['status'].toString()),
+                    ],
+                  ),
                 ),
-                trailing: Chip(label: Text(s.t(member['status'].toString()))),
                 onTap: () => _action('view', member),
               ),
             ),
@@ -631,12 +697,21 @@ class _AdminPageState extends ConsumerState<AdminPage> {
       ],
     ),
   );
-  Widget _memberList(AdminStrings s) => Column(
+  Widget _memberList(AdminStrings s) => ListView(
+    key: const PageStorageKey('admin-members'),
+    keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
+    padding: const EdgeInsets.all(16),
     children: [
+      AdminIntro(
+        title: s.t('members'),
+        subtitle: s.arabic
+            ? 'كل أعضاء النادي، في مكان واحد.'
+            : 'Your gym community, all in one place.',
+      ),
       Align(
         alignment: AlignmentDirectional.centerStart,
         child: Padding(
-          padding: const EdgeInsets.all(16),
+          padding: const EdgeInsets.only(bottom: 16),
           child: FilledButton.icon(
             onPressed: _busy ? null : _addMember,
             icon: const Icon(Icons.person_add),
@@ -644,143 +719,199 @@ class _AdminPageState extends ConsumerState<AdminPage> {
           ),
         ),
       ),
-      Padding(
-        padding: const EdgeInsets.all(16),
-        child: Wrap(
-          spacing: 12,
-          runSpacing: 12,
-          crossAxisAlignment: WrapCrossAlignment.center,
-          children: [
-            SizedBox(
-              width: 200,
-              child: TextField(
-                controller: _search,
-                decoration: InputDecoration(
-                  labelText: s.t('search'),
-                  prefixIcon: const Icon(Icons.search),
-                ),
-                onSubmitted: (_) {
-                  if (!_busy) {
-                    _query = _search.text;
-                    _loadMembers(reset: true);
-                  }
-                },
-              ),
-            ),
-            SizedBox(
-              width: 180,
-              child: DropdownButtonFormField<String>(
-                initialValue: _field,
-                items: ['fullName', 'email', 'membershipNumber']
-                    .map((f) => DropdownMenuItem(value: f, child: Text(s.t(f))))
-                    .toList(),
-                onChanged: _busy
-                    ? null
-                    : (value) {
-                        setState(() => _field = value!);
-                        _loadMembers(reset: true);
+      Card(
+        margin: EdgeInsets.zero,
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: LayoutBuilder(
+            builder: (context, constraints) {
+              final wide =
+                  constraints.maxWidth >= 700 &&
+                  MediaQuery.textScalerOf(context).scale(14) <= 18;
+              final fieldWidth = wide
+                  ? (constraints.maxWidth - 24) / 3
+                  : constraints.maxWidth;
+              return Wrap(
+                spacing: 12,
+                runSpacing: 16,
+                crossAxisAlignment: WrapCrossAlignment.center,
+                children: [
+                  SizedBox(
+                    width: fieldWidth,
+                    child: TextField(
+                      controller: _search,
+                      textInputAction: TextInputAction.search,
+                      decoration: InputDecoration(
+                        labelText: s.t('search'),
+                        border: const OutlineInputBorder(),
+                        prefixIcon: const Icon(Icons.search),
+                      ),
+                      onSubmitted: (_) {
+                        if (!_busy) {
+                          _query = _search.text;
+                          _loadMembers(reset: true);
+                        }
                       },
-              ),
-            ),
-            SizedBox(
-              width: 180,
-              child: DropdownButtonFormField<String>(
-                initialValue: _status,
-                items:
-                    [
-                          '',
-                          'active',
-                          'pending_activation',
-                          'expired',
-                          'suspended',
-                          'cancelled',
-                        ]
-                        .map(
-                          (f) => DropdownMenuItem(
-                            value: f,
-                            child: Text(s.t(f.isEmpty ? 'all' : f)),
-                          ),
-                        )
-                        .toList(),
-                onChanged: _busy
-                    ? null
-                    : (value) {
-                        setState(() => _status = value!);
-                        _loadMembers(reset: true);
-                      },
-              ),
-            ),
-            FilledButton(
-              onPressed: _busy
-                  ? null
-                  : () {
-                      _query = _search.text;
-                      _loadMembers(reset: true);
-                    },
-              child: Text(s.t('search')),
-            ),
-            OutlinedButton.icon(
-              onPressed: _busy ? null : _exportMembers,
-              icon: const Icon(Icons.download),
-              label: Text(s.t('export')),
-            ),
-          ],
+                    ),
+                  ),
+                  SizedBox(
+                    width: fieldWidth,
+                    child: DropdownButtonFormField<String>(
+                      initialValue: _field,
+                      isExpanded: true,
+                      decoration: InputDecoration(
+                        labelText: s.arabic ? 'البحث حسب' : 'Search by',
+                        border: const OutlineInputBorder(),
+                      ),
+                      items: ['fullName', 'email', 'membershipNumber']
+                          .map(
+                            (f) => DropdownMenuItem(
+                              value: f,
+                              child: Text(
+                                s.t(f),
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                              ),
+                            ),
+                          )
+                          .toList(),
+                      onChanged: _busy
+                          ? null
+                          : (value) {
+                              setState(() => _field = value!);
+                              _loadMembers(reset: true);
+                            },
+                    ),
+                  ),
+                  SizedBox(
+                    width: fieldWidth,
+                    child: DropdownButtonFormField<String>(
+                      initialValue: _status,
+                      isExpanded: true,
+                      decoration: InputDecoration(
+                        labelText: s.t('status'),
+                        border: const OutlineInputBorder(),
+                      ),
+                      items:
+                          [
+                                '',
+                                'active',
+                                'pending_activation',
+                                'expired',
+                                'suspended',
+                                'cancelled',
+                              ]
+                              .map(
+                                (f) => DropdownMenuItem(
+                                  value: f,
+                                  child: Text(
+                                    s.t(f.isEmpty ? 'all' : f),
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                  ),
+                                ),
+                              )
+                              .toList(),
+                      onChanged: _busy
+                          ? null
+                          : (value) {
+                              setState(() => _status = value!);
+                              _loadMembers(reset: true);
+                            },
+                    ),
+                  ),
+                  FilledButton(
+                    style: FilledButton.styleFrom(
+                      minimumSize: const Size(120, 48),
+                    ),
+                    onPressed: _busy
+                        ? null
+                        : () {
+                            _query = _search.text;
+                            _loadMembers(reset: true);
+                          },
+                    child: Text(s.t('search')),
+                  ),
+                  OutlinedButton.icon(
+                    style: OutlinedButton.styleFrom(
+                      minimumSize: const Size(120, 48),
+                    ),
+                    onPressed: _busy ? null : _exportMembers,
+                    icon: const Icon(Icons.download),
+                    label: Text(s.t('export')),
+                  ),
+                ],
+              );
+            },
+          ),
         ),
       ),
-      Expanded(
-        child: ListView(
-          padding: const EdgeInsets.symmetric(horizontal: 16),
-          children: [
-            if (_members.isEmpty && !_busy) Text(s.t('empty')),
-            for (final member in _members)
-              Card(
-                child: ListTile(
-                  title: Text(member['fullName'].toString()),
-                  subtitle: Text(
-                    '${member['membershipNumber']} • ${member['email']}\n${s.t(member['status'].toString())} • ${_date(member['expirationDate'] ?? member['expiresAt'])}',
+      const SizedBox(height: 16),
+      if (_members.isEmpty && !_busy) AdminEmptyState(message: s.t('empty')),
+      for (final member in _members)
+        Card(
+          margin: const EdgeInsets.only(bottom: 12),
+          child: ListTile(
+            contentPadding: const EdgeInsetsDirectional.fromSTEB(16, 8, 8, 8),
+            title: Text(member['fullName'].toString()),
+            subtitle: Padding(
+              padding: const EdgeInsets.only(top: 10),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    '${s.t('membershipNumber')}: ${member['membershipNumber']}',
                   ),
-                  onTap: () => _action('view', member),
-                  isThreeLine: true,
-                  trailing: PopupMenuButton<String>(
-                    enabled: !_busy,
-                    onSelected: (action) => _action(action, member),
-                    itemBuilder: (context) => [
-                      for (final action in [
-                        'view',
-                        'edit',
-                        'renew',
-                        'renewalHistory',
-                        if (member['status'] != 'cancelled') 'cancelMembership',
-                        'delete',
-                        if (member['activated'] == true) 'resetCode',
-                        member['status'] == 'suspended' ||
-                                member['status'] == 'cancelled'
-                            ? 'restore'
-                            : 'suspend',
-                      ])
-                        PopupMenuItem(value: action, child: Text(s.t(action))),
-                    ],
+                  if (member['email'] is String &&
+                      (member['email'] as String).isNotEmpty)
+                    Text(member['email'] as String),
+                  const SizedBox(height: 10),
+                  AdminStatusBadge(status: member['status'].toString()),
+                  const SizedBox(height: 8),
+                  Text(
+                    '${s.t('expirationDate')}: ${_date(member['expirationDate'] ?? member['expiresAt'])}',
                   ),
-                ),
+                ],
               ),
-            if (_cursor != null)
-              TextButton(
-                onPressed: _busy ? null : () => _loadMembers(),
-                child: Text(s.t('more')),
-              ),
-          ],
+            ),
+            onTap: () => _action('view', member),
+            trailing: PopupMenuButton<String>(
+              enabled: !_busy,
+              onSelected: (action) => _action(action, member),
+              itemBuilder: (context) => [
+                for (final action in [
+                  'view',
+                  'edit',
+                  'renew',
+                  'renewalHistory',
+                  if (member['status'] != 'cancelled') 'cancelMembership',
+                  'delete',
+                  if (member['activated'] == true) 'resetCode',
+                  member['status'] == 'suspended' ||
+                          member['status'] == 'cancelled'
+                      ? 'restore'
+                      : 'suspend',
+                ])
+                  PopupMenuItem(value: action, child: Text(s.t(action))),
+              ],
+            ),
+          ),
         ),
-      ),
+      if (_cursor != null)
+        TextButton(
+          onPressed: _busy ? null : () => _loadMembers(),
+          child: Text(s.t('more')),
+        ),
     ],
   );
   Widget _historyList(AdminStrings s) => _future(
-    _history,
+    _history!,
     (data) => ListView(
       padding: const EdgeInsets.all(20),
       children: [
-        Text(s.t('history'), style: Theme.of(context).textTheme.headlineSmall),
-        Text(s.t('reportNote')),
-        if ((data['imports'] as List).isEmpty) Text(s.t('empty')),
+        AdminIntro(title: s.t('history'), subtitle: s.t('reportNote')),
+        if ((data['imports'] as List).isEmpty)
+          AdminEmptyState(message: s.t('empty')),
         for (final item
             in (data['imports'] as List).cast<Map<String, dynamic>>())
           Card(
@@ -846,136 +977,231 @@ class _AdminPageState extends ConsumerState<AdminPage> {
   Widget build(BuildContext context) {
     final s = AdminStrings(context);
     final wide = MediaQuery.sizeOf(context).width >= 900;
-    final labels = ['dashboard', 'members', 'import', 'history'];
+    final labels = ['dashboard', 'members', 'import', 'history', 'trainers'];
     final icons = [
       Icons.dashboard_outlined,
       Icons.people_outline,
       Icons.upload_file,
       Icons.history,
+      Icons.sports,
     ];
     void select(int tab) {
-      setState(() => _tab = tab);
+      setState(() {
+        _tab = tab;
+        _visitedTabs.add(tab);
+        if (tab == 3) _history ??= _api.getHistory();
+      });
       if (tab == 1 && _members.isEmpty && !_busy) _loadMembers(reset: true);
     }
 
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(s.t('title')),
-        actions: [
-          IconButton(
-            tooltip: s.t('plans'),
-            icon: const Icon(Icons.list_alt),
-            onPressed: _busy || _importBusy
-                ? null
-                : () => Navigator.of(context).push<void>(
+    final theme = Theme.of(context);
+    return Theme(
+      data: theme.copyWith(
+        cardTheme: CardThemeData(
+          color: theme.colorScheme.surfaceContainerLowest,
+          elevation: 0,
+          margin: const EdgeInsets.only(bottom: AppSpacing.cardGap),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(20),
+            side: BorderSide(color: theme.colorScheme.outlineVariant),
+          ),
+        ),
+        inputDecorationTheme: theme.inputDecorationTheme.copyWith(
+          filled: true,
+          fillColor: theme.colorScheme.surfaceContainerLow,
+          contentPadding: const EdgeInsets.symmetric(
+            horizontal: 16,
+            vertical: 18,
+          ),
+          enabledBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(14),
+            borderSide: BorderSide(color: theme.colorScheme.outlineVariant),
+          ),
+          focusedBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(14),
+            borderSide: BorderSide(color: theme.colorScheme.primary, width: 2),
+          ),
+        ),
+      ),
+      child: Scaffold(
+        appBar: AppBar(
+          title: Text(
+            s.t('title'),
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+          ),
+          actions: [
+            PopupMenuButton<String>(
+              enabled: !_busy && !_importBusy,
+              tooltip: s.arabic ? 'أدوات الإدارة' : 'Admin tools',
+              icon: const Icon(Icons.list_alt),
+              itemBuilder: (context) => [
+                PopupMenuItem(value: 'plans', child: Text(s.t('plans'))),
+                PopupMenuItem(
+                  value: 'announcement',
+                  child: Text(s.arabic ? 'نشر إعلان' : 'Publish announcement'),
+                ),
+              ],
+              onSelected: (value) async {
+                if (value == 'plans') {
+                  await Navigator.of(context).push<void>(
                     MaterialPageRoute(
-                      builder: (context) => MembershipPlansPage(api: _api),
+                      builder: (_) => MembershipPlansPage(api: _api),
                     ),
-                  ),
-          ),
-          IconButton(
-            tooltip: s.t('refresh'),
-            onPressed: _busy
-                ? null
-                : () {
-                    _refresh();
-                    if (_tab == 1) _loadMembers(reset: true);
-                  },
-            icon: const Icon(Icons.refresh),
-          ),
-          IconButton(
-            tooltip: s.arabic ? 'English' : 'العربية',
-            onPressed: () => ref
-                .read(settingsProvider.notifier)
-                .setLocale(Locale(s.arabic ? 'en' : 'ar')),
-            icon: const Icon(Icons.language),
-          ),
-          IconButton(
-            tooltip: AppLocalizations.of(context).settingsTheme,
-            onPressed: () => ref
-                .read(settingsProvider.notifier)
-                .setThemeMode(
-                  Theme.of(context).brightness == Brightness.dark
-                      ? ThemeMode.light
-                      : ThemeMode.dark,
+                  );
+                  return;
+                }
+                final published = await showDialog<bool>(
+                  context: context,
+                  barrierDismissible: false,
+                  builder: (_) => AnnouncementDialog(api: _api),
+                );
+                if (context.mounted && published == true) {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(
+                      content: Text(
+                        s.arabic
+                            ? 'تم نشر الإعلان.'
+                            : 'Announcement published.',
+                      ),
+                    ),
+                  );
+                }
+              },
+            ),
+            IconButton(
+              tooltip: s.t('refresh'),
+              onPressed: _busy
+                  ? null
+                  : () {
+                      _refresh();
+                      if (_tab == 1) _loadMembers(reset: true);
+                    },
+              icon: const Icon(Icons.refresh),
+            ),
+            PopupMenuButton<String>(
+              tooltip: s.arabic ? 'الإعدادات' : 'Settings',
+              icon: const Icon(Icons.more_vert),
+              onSelected: (value) {
+                if (value == 'language') {
+                  ref
+                      .read(settingsProvider.notifier)
+                      .setLocale(Locale(s.arabic ? 'en' : 'ar'));
+                } else if (value == 'theme') {
+                  ref
+                      .read(settingsProvider.notifier)
+                      .setThemeMode(
+                        Theme.of(context).brightness == Brightness.dark
+                            ? ThemeMode.light
+                            : ThemeMode.dark,
+                      );
+                } else if (value == 'signOut') {
+                  ref.read(authRepositoryProvider).signOut();
+                }
+              },
+              itemBuilder: (context) => [
+                PopupMenuItem(
+                  value: 'language',
+                  child: Text(s.arabic ? 'English' : 'العربية'),
                 ),
-            icon: const Icon(Icons.brightness_6),
-          ),
-          IconButton(
-            tooltip: AppLocalizations.of(context).signOut,
-            onPressed: _busy || _importBusy
-                ? null
-                : () => ref.read(authRepositoryProvider).signOut(),
-            icon: const Icon(Icons.logout),
-          ),
-        ],
-      ),
-      body: Column(
-        children: [
-          if (_busy) const LinearProgressIndicator(),
-          if (_error != null)
-            MaterialBanner(
-              content: Text(s.t(_error!)),
-              actions: [
-                TextButton(
-                  onPressed: () => setState(() => _error = null),
-                  child: Text(s.t('cancel')),
+                PopupMenuItem(
+                  value: 'theme',
+                  child: Text(AppLocalizations.of(context).settingsTheme),
+                ),
+                PopupMenuItem(
+                  value: 'signOut',
+                  enabled: !_busy && !_importBusy,
+                  child: Text(AppLocalizations.of(context).signOut),
                 ),
               ],
             ),
-          Expanded(
-            child: Row(
-              children: [
-                if (wide)
-                  NavigationRail(
-                    selectedIndex: _tab,
-                    onDestinationSelected: select,
-                    labelType: NavigationRailLabelType.all,
-                    destinations: List.generate(
-                      4,
-                      (i) => NavigationRailDestination(
-                        icon: Icon(icons[i]),
-                        label: Text(s.t(labels[i])),
+          ],
+        ),
+        body: SafeArea(
+          top: false,
+          child: Column(
+            children: [
+              if (_busy) const LinearProgressIndicator(),
+              if (_error != null)
+                MaterialBanner(
+                  content: Text(s.t(_error!)),
+                  actions: [
+                    TextButton(
+                      onPressed: () => setState(() => _error = null),
+                      child: Text(s.t('cancel')),
+                    ),
+                  ],
+                ),
+              Expanded(
+                child: Row(
+                  children: [
+                    if (wide)
+                      NavigationRail(
+                        selectedIndex: _tab,
+                        onDestinationSelected: select,
+                        labelType: NavigationRailLabelType.all,
+                        destinations: List.generate(
+                          labels.length,
+                          (i) => NavigationRailDestination(
+                            icon: Icon(icons[i]),
+                            label: Text(
+                              labels[i] == 'trainers'
+                                  ? TrainerStrings(context).t('trainers')
+                                  : s.t(labels[i]),
+                            ),
+                          ),
+                        ),
+                      ),
+                    Expanded(
+                      child: IndexedStack(
+                        index: _tab,
+                        children: [
+                          _overview(s),
+                          _memberList(s),
+                          MemberImportPanel(
+                            key: ValueKey(_importVersion),
+                            api: _api,
+                            onChanged: _refresh,
+                            initialJob: _resumeJob,
+                            onBusy: (busy) {
+                              if (mounted) setState(() => _importBusy = busy);
+                            },
+                          ),
+                          if (_visitedTabs.contains(3))
+                            _historyList(s)
+                          else
+                            const SizedBox.shrink(),
+                          if (_visitedTabs.contains(4))
+                            AdminTrainersPanel(api: _api)
+                          else
+                            const SizedBox.shrink(),
+                        ],
                       ),
                     ),
-                  ),
-                Expanded(
-                  child: IndexedStack(
-                    index: _tab,
-                    children: [
-                      _overview(s),
-                      _memberList(s),
-                      MemberImportPanel(
-                        key: ValueKey(_importVersion),
-                        api: _api,
-                        onChanged: _refresh,
-                        initialJob: _resumeJob,
-                        onBusy: (busy) {
-                          if (mounted) setState(() => _importBusy = busy);
-                        },
-                      ),
-                      _historyList(s),
-                    ],
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ],
-      ),
-      bottomNavigationBar: wide
-          ? null
-          : NavigationBar(
-              selectedIndex: _tab,
-              onDestinationSelected: select,
-              destinations: List.generate(
-                4,
-                (i) => NavigationDestination(
-                  icon: Icon(icons[i]),
-                  label: s.t(labels[i]),
+                  ],
                 ),
               ),
-            ),
+            ],
+          ),
+        ),
+        bottomNavigationBar: wide
+            ? null
+            : NavigationBar(
+                selectedIndex: _tab,
+                labelBehavior:
+                    NavigationDestinationLabelBehavior.onlyShowSelected,
+                onDestinationSelected: select,
+                destinations: List.generate(
+                  labels.length,
+                  (i) => NavigationDestination(
+                    icon: Icon(icons[i]),
+                    label: labels[i] == 'trainers'
+                        ? TrainerStrings(context).t('trainers')
+                        : s.t(labels[i]),
+                  ),
+                ),
+              ),
+      ),
     );
   }
 }

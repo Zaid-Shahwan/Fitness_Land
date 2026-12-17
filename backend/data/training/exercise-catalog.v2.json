@@ -1,0 +1,3663 @@
+{
+  "schemaVersion": 1,
+  "revision": 2,
+  "exercises": [
+    {
+      "id": "pushup",
+      "name": {
+        "en": "Push-up",
+        "ar": "تمرين الضغط"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Place hands just wider than shoulders. Keep your trunk straight as you bend and extend your elbows.",
+        "ar": "ضع يديك أوسع قليلاً من كتفيك. حافظ على استقامة الجسم أثناء ثني المرفقين ومدهما."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "row",
+      "name": {
+        "en": "Seated cable row",
+        "ar": "سحب الكابل جلوساً"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Sit tall with feet braced. Draw elbows back beside your ribs, then return with control.",
+        "ar": "اجلس مستقيماً وثبّت قدميك. اسحب مرفقيك بجانب أضلاعك ثم أعد المقبض ببطء."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "raise",
+      "name": {
+        "en": "Lateral raise",
+        "ar": "الرفع الجانبي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand tall with elbows slightly bent. Lift to shoulder height and lower slowly.",
+        "ar": "قف مستقيماً مع ثني المرفقين قليلاً. ارفع حتى مستوى الكتفين ثم اخفض ببطء."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "curl",
+      "name": {
+        "en": "Dumbbell curl",
+        "ar": "ثني الذراع بالدمبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep elbows beside your torso and palms forward. Bend your elbows without swinging, then lower.",
+        "ar": "أبق مرفقيك بجانب جذعك وراحتيك للأمام. اثن المرفقين دون تأرجح ثم اخفض الدمبل."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "pressdown",
+      "name": {
+        "en": "Cable pressdown",
+        "ar": "دفع الكابل للأسفل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Hold a high cable with elbows close to your sides. Press down, then bend your elbows to return.",
+        "ar": "أمسك كابلاً علوياً وأبق مرفقيك بجانبيك. ادفع للأسفل ثم اثن المرفقين للعودة."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "squat",
+      "name": {
+        "en": "Bodyweight squat",
+        "ar": "قرفصاء بوزن الجسم"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand with feet about shoulder-width apart. Bend hips and knees with heels planted, then stand tall.",
+        "ar": "قف وقدماك بعرض الكتفين تقريباً. اثن الوركين والركبتين مع تثبيت الكعبين ثم قف."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "bridge",
+      "name": {
+        "en": "Bird dog",
+        "ar": "مد الذراع والساق المتعاكستين"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "abs"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Begin on hands and knees. Reach one arm forward and the opposite leg back. Return and switch sides.",
+        "ar": "ابدأ على يديك وركبتيك. مد ذراعاً للأمام والساق المقابلة للخلف. عد وبدّل الجهة."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [
+        "legacy-id-name-mapping-review"
+      ],
+      "legacy": true,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "thruster",
+      "name": {
+        "en": "Dumbbell thruster",
+        "ar": "قرفصاء مع دفع الدمبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "fullBody"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Start with dumbbells at your shoulders. Squat, stand and press overhead. Lower weights to your shoulders before the next rep.",
+        "ar": "ابدأ والدمبلان عند كتفيك. انزل للقرفصاء ثم قف وادفع فوق الرأس. أعد الدمبلين إلى كتفيك قبل التكرار التالي."
+      },
+      "difficulty": "advanced",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "march",
+      "name": {
+        "en": "Standing march",
+        "ar": "المشي في المكان"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "cardio"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand upright and lift one knee, then the other. Keep a steady rhythm. Each knee lift counts as one rep.",
+        "ar": "قف مستقيماً وارفع ركبة ثم الأخرى بإيقاع ثابت. كل رفعة للركبة تحسب تكراراً."
+      },
+      "difficulty": "beginner",
+      "category": "cardio",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": true,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "barbell-bench-press",
+      "name": {
+        "en": "Barbell Bench Press",
+        "ar": "ضغط بار مستوي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set the bench or seat so the handles start near chest height. Brace your feet and trunk, press away with wrists aligned, then lower under control without bouncing.",
+        "ar": "اضبط المقعد لتبدأ المقابض قرب الصدر. ثبّت القدمين والجذع وادفع مع استقامة الرسغين ثم اخفض بتحكم دون ارتداد."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "incline-dumbbell-press",
+      "name": {
+        "en": "Incline Dumbbell Press",
+        "ar": "ضغط دمبلز مائل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set the bench or seat so the handles start near chest height. Brace your feet and trunk, press away with wrists aligned, then lower under control without bouncing.",
+        "ar": "اضبط المقعد لتبدأ المقابض قرب الصدر. ثبّت القدمين والجذع وادفع مع استقامة الرسغين ثم اخفض بتحكم دون ارتداد."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "overhead-shoulder-press",
+      "name": {
+        "en": "Overhead Shoulder Press",
+        "ar": "ضغط أكتاف علوي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Sit or stand with your trunk braced and the weights near shoulder height. Press overhead through a comfortable range, then lower slowly without arching your back.",
+        "ar": "اجلس أو قف مع تثبيت الجذع والأوزان قرب الكتفين. ادفع للأعلى ضمن مدى مريح ثم اخفض ببطء دون تقويس الظهر."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [
+        "equipment-variant-review"
+      ],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "deadlift",
+      "name": {
+        "en": "Deadlift",
+        "ar": "رفعة ميتة"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand close to the bar or weights and brace your trunk. Hinge at the hips with a steady spine, keep the load close, then stand by extending the hips. Lower with control.",
+        "ar": "قف قريباً من البار أو الأوزان وثبّت الجذع. اثن الوركين مع ثبات الظهر وأبق الحمل قريباً ثم قف بمد الوركين. اخفض بتحكم."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "pull-up",
+      "name": {
+        "en": "Pull-Up",
+        "ar": "عقلة"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Grip the bar and brace the trunk. Pull the chest toward the bar without kicking, then lower with control. Use assistance when needed.",
+        "ar": "أمسك البار وثبّت الجذع. اسحب الصدر نحو البار دون ركل ثم اخفض بتحكم. استخدم المساعدة عند الحاجة."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "lat-pulldown",
+      "name": {
+        "en": "Lat Pulldown",
+        "ar": "سحب أمامي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Secure your legs under the pads and sit tall. Pull the handle toward the upper chest with elbows down, then let the arms extend slowly without swinging.",
+        "ar": "ثبّت الفخذين تحت الوسائد واجلس مستقيماً. اسحب المقبض نحو أعلى الصدر مع خفض المرفقين ثم مد الذراعين ببطء دون تأرجح."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "barbell-row",
+      "name": {
+        "en": "Barbell Row / Bent Over Row",
+        "ar": "تجديف بار منحني"
+      },
+      "aliases": [
+        "Bent Over Rows",
+        "Barbell Rows"
+      ],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Brace your trunk and keep the spine steady. Pull the handle or weight toward your ribs with elbows moving back, then extend the arms under control.",
+        "ar": "ثبّت الجذع وحافظ على استقامة الظهر. اسحب المقبض أو الوزن نحو الأضلاع بتحريك المرفقين للخلف ثم مد الذراعين بتحكم."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "face-pull",
+      "name": {
+        "en": "Face Pull",
+        "ar": "سحب الحبل نحو الوجه"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set a rope attachment near face height. Pull toward the face with elbows out while keeping the trunk steady, then return slowly.",
+        "ar": "اضبط الحبل قرب ارتفاع الوجه. اسحب نحو الوجه مع فتح المرفقين وثبات الجذع ثم عد ببطء."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "barbell-curl",
+      "name": {
+        "en": "Barbell Curl",
+        "ar": "ثني الذراع بالبار"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms still beside your trunk or supported on the pad. Curl by bending the elbows, then lower slowly without swinging your shoulders.",
+        "ar": "ثبّت العضدين بجانب الجذع أو على الوسادة. ارفع بثني المرفقين ثم اخفض ببطء دون تأرجح الكتفين."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "compound-squat",
+      "name": {
+        "en": "Squat (compound; equipment unspecified)",
+        "ar": "سكوات (الجهاز غير محدد)"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set your feet firmly and brace the trunk. Bend hips and knees together while tracking knees with toes, then press through the feet to stand without bouncing.",
+        "ar": "ثبّت القدمين والجذع. اثن الوركين والركبتين مع اتجاه الركبتين نحو أصابع القدم ثم ادفع بالقدمين للوقوف دون ارتداد."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [
+        "equipment-variant-review"
+      ],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "romanian-deadlift",
+      "name": {
+        "en": "Romanian Deadlift",
+        "ar": "رفعة ميتة رومانية"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand close to the bar or weights and brace your trunk. Hinge at the hips with a steady spine, keep the load close, then stand by extending the hips. Lower with control.",
+        "ar": "قف قريباً من البار أو الأوزان وثبّت الجذع. اثن الوركين مع ثبات الظهر وأبق الحمل قريباً ثم قف بمد الوركين. اخفض بتحكم."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [
+        "equipment-variant-review"
+      ],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "leg-press",
+      "name": {
+        "en": "Leg Press",
+        "ar": "ضغط الأرجل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Sit with your back and pelvis supported and feet securely on the platform. Lower by bending the knees, then press away without lifting the pelvis or locking the knees forcefully.",
+        "ar": "اجلس مع إسناد الظهر والحوض وتثبيت القدمين على المنصة. اخفض بثني الركبتين ثم ادفع دون رفع الحوض أو قفل الركبتين بعنف."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "leg-curl",
+      "name": {
+        "en": "Leg Curl",
+        "ar": "ثني الأرجل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Align the machine pivot with the knees and adjust the pads. Bend the knees against resistance, then straighten them slowly while keeping the hips supported.",
+        "ar": "حاذ محور الجهاز مع الركبتين واضبط الوسائد. اثن الركبتين ضد المقاومة ثم مدهما ببطء مع تثبيت الوركين."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "calf-raise",
+      "name": {
+        "en": "Calf Raise",
+        "ar": "رفع السمانة"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Support the balls of your feet securely. Raise the heels, pause, and lower slowly through a comfortable range.",
+        "ar": "ثبّت مقدمة القدمين. ارفع الكعبين وتوقف قليلاً ثم اخفض ببطء ضمن مدى مريح."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [
+        "equipment-variant-review"
+      ],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "incline-barbell-press",
+      "name": {
+        "en": "Incline Barbell Press",
+        "ar": "ضغط بار مائل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set the bench or seat so the handles start near chest height. Brace your feet and trunk, press away with wrists aligned, then lower under control without bouncing.",
+        "ar": "اضبط المقعد لتبدأ المقابض قرب الصدر. ثبّت القدمين والجذع وادفع مع استقامة الرسغين ثم اخفض بتحكم دون ارتداد."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "name": {
+        "en": "Dumbbell Shoulder Press",
+        "ar": "ضغط أكتاف بالدمبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Sit or stand with your trunk braced and the weights near shoulder height. Press overhead through a comfortable range, then lower slowly without arching your back.",
+        "ar": "اجلس أو قف مع تثبيت الجذع والأوزان قرب الكتفين. ادفع للأعلى ضمن مدى مريح ثم اخفض ببطء دون تقويس الظهر."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "chest-fly",
+      "name": {
+        "en": "Chest Fly",
+        "ar": "فتح صدر"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep a small bend in the elbows and the shoulders stable. Bring the arms together in a wide arc, then open slowly only as far as comfortable.",
+        "ar": "اثن المرفقين قليلاً وثبّت الكتفين. قرّب الذراعين بقوس واسع ثم افتحهما ببطء ضمن مدى مريح."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [
+        "equipment-variant-review"
+      ],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "overhead-triceps-extension",
+      "name": {
+        "en": "Overhead Tricep Extension",
+        "ar": "تمديد ترايسبس فوق الرأس"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms steady and wrists aligned. Bend the elbows to lower the weight behind or above the head, then extend with control without forceful lockout.",
+        "ar": "ثبّت العضدين والرسغين. اثن المرفقين لخفض الوزن خلف الرأس أو أعلاه ثم مدهما بتحكم دون قفل عنيف."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [
+        "equipment-variant-review"
+      ],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "straight-arm-pulldown",
+      "name": {
+        "en": "Straight Arm Pulldown",
+        "ar": "سحب بذراعين مستقيمتين"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand facing a high cable with a slight bend in the elbows. Draw the handle toward the thighs using the shoulders, then return slowly without changing elbow angle.",
+        "ar": "قف أمام كابل مرتفع مع ثني بسيط للمرفقين. اسحب المقبض نحو الفخذين بحركة الكتفين ثم عد ببطء دون تغيير زاوية المرفق."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "hammer-curl",
+      "name": {
+        "en": "Hammer Curl",
+        "ar": "باي شاكوش"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms still beside your trunk or supported on the pad. Curl by bending the elbows, then lower slowly without swinging your shoulders.",
+        "ar": "ثبّت العضدين بجانب الجذع أو على الوسادة. ارفع بثني المرفقين ثم اخفض ببطء دون تأرجح الكتفين."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "rear-delt-fly",
+      "name": {
+        "en": "Rear Delt Fly",
+        "ar": "فتح كتف خلفي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "unspecified",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the torso supported or hinged steadily and elbows slightly bent. Open the arms out to the sides, then return with control without arching the lower back.",
+        "ar": "اسند الجذع أو ثبّته مائلاً واثن المرفقين قليلاً. افتح الذراعين جانباً ثم عد بتحكم دون تقويس أسفل الظهر."
+      },
+      "difficulty": "intermediate",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [
+        "equipment-variant-review"
+      ],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "dumbbell-bench-press",
+      "name": {
+        "en": "Dumbbell bench press",
+        "ar": "ضغط دمبلز مستوي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set the bench or seat so the handles start near chest height. Brace your feet and trunk, press away with wrists aligned, then lower under control without bouncing.",
+        "ar": "اضبط المقعد لتبدأ المقابض قرب الصدر. ثبّت القدمين والجذع وادفع مع استقامة الرسغين ثم اخفض بتحكم دون ارتداد."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "dumbbell-flat-fly",
+      "name": {
+        "en": "Flat dumbbell fly",
+        "ar": "فتح دمبلز مستوي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep a small bend in the elbows and the shoulders stable. Bring the arms together in a wide arc, then open slowly only as far as comfortable.",
+        "ar": "اثن المرفقين قليلاً وثبّت الكتفين. قرّب الذراعين بقوس واسع ثم افتحهما ببطء ضمن مدى مريح."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "dumbbell-incline-fly",
+      "name": {
+        "en": "Incline dumbbell fly",
+        "ar": "فتح دمبلز مائل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep a small bend in the elbows and the shoulders stable. Bring the arms together in a wide arc, then open slowly only as far as comfortable.",
+        "ar": "اثن المرفقين قليلاً وثبّت الكتفين. قرّب الذراعين بقوس واسع ثم افتحهما ببطء ضمن مدى مريح."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "smith-flat-press",
+      "name": {
+        "en": "Smith flat bench press",
+        "ar": "سمث بار مستوي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "smithMachine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set the bench or seat so the handles start near chest height. Brace your feet and trunk, press away with wrists aligned, then lower under control without bouncing.",
+        "ar": "اضبط المقعد لتبدأ المقابض قرب الصدر. ثبّت القدمين والجذع وادفع مع استقامة الرسغين ثم اخفض بتحكم دون ارتداد."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "smith-incline-press",
+      "name": {
+        "en": "Smith incline bench press",
+        "ar": "سمث بار مائل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "smithMachine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set the bench or seat so the handles start near chest height. Brace your feet and trunk, press away with wrists aligned, then lower under control without bouncing.",
+        "ar": "اضبط المقعد لتبدأ المقابض قرب الصدر. ثبّت القدمين والجذع وادفع مع استقامة الرسغين ثم اخفض بتحكم دون ارتداد."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "hammer-chest-press",
+      "name": {
+        "en": "Hammer Strength chest press",
+        "ar": "ضغط صدر همر"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "hammerStrength",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set the bench or seat so the handles start near chest height. Brace your feet and trunk, press away with wrists aligned, then lower under control without bouncing.",
+        "ar": "اضبط المقعد لتبدأ المقابض قرب الصدر. ثبّت القدمين والجذع وادفع مع استقامة الرسغين ثم اخفض بتحكم دون ارتداد."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "hammer-incline-press",
+      "name": {
+        "en": "Hammer Strength incline press",
+        "ar": "همر مائل جالس"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "hammerStrength",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set the bench or seat so the handles start near chest height. Brace your feet and trunk, press away with wrists aligned, then lower under control without bouncing.",
+        "ar": "اضبط المقعد لتبدأ المقابض قرب الصدر. ثبّت القدمين والجذع وادفع مع استقامة الرسغين ثم اخفض بتحكم دون ارتداد."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "hammer-decline-press",
+      "name": {
+        "en": "Hammer Strength decline press",
+        "ar": "همر سفلي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "hammerStrength",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set the bench or seat so the handles start near chest height. Brace your feet and trunk, press away with wrists aligned, then lower under control without bouncing.",
+        "ar": "اضبط المقعد لتبدأ المقابض قرب الصدر. ثبّت القدمين والجذع وادفع مع استقامة الرسغين ثم اخفض بتحكم دون ارتداد."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "pec-deck",
+      "name": {
+        "en": "Seated pec deck fly",
+        "ar": "تجميع همر جالس"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep a small bend in the elbows and the shoulders stable. Bring the arms together in a wide arc, then open slowly only as far as comfortable.",
+        "ar": "اثن المرفقين قليلاً وثبّت الكتفين. قرّب الذراعين بقوس واسع ثم افتحهما ببطء ضمن مدى مريح."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "cable-chest-fly",
+      "name": {
+        "en": "Standing cable chest fly",
+        "ar": "تجميع كيبل مستوي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep a small bend in the elbows and the shoulders stable. Bring the arms together in a wide arc, then open slowly only as far as comfortable.",
+        "ar": "اثن المرفقين قليلاً وثبّت الكتفين. قرّب الذراعين بقوس واسع ثم افتحهما ببطء ضمن مدى مريح."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "low-cable-fly",
+      "name": {
+        "en": "Low cable fly",
+        "ar": "تجميع كيبل سفلي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep a small bend in the elbows and the shoulders stable. Bring the arms together in a wide arc, then open slowly only as far as comfortable.",
+        "ar": "اثن المرفقين قليلاً وثبّت الكتفين. قرّب الذراعين بقوس واسع ثم افتحهما ببطء ضمن مدى مريح."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "dumbbell-pullover",
+      "name": {
+        "en": "Dumbbell pullover",
+        "ar": "اوفر دمبلز"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Lie supported on a bench and hold a dumbbell above the chest with both hands. With elbows slightly bent, lower behind the head only as far as comfortable, then return over the chest.",
+        "ar": "استلق على مقعد وأمسك دمبلاً فوق الصدر بكلتا اليدين. اثن المرفقين قليلاً واخفض خلف الرأس ضمن مدى مريح ثم عد فوق الصدر."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "one-arm-dumbbell-row",
+      "name": {
+        "en": "One-arm dumbbell row",
+        "ar": "منشار دمبلز"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Brace your trunk and keep the spine steady. Pull the handle or weight toward your ribs with elbows moving back, then extend the arms under control.",
+        "ar": "ثبّت الجذع وحافظ على استقامة الظهر. اسحب المقبض أو الوزن نحو الأضلاع بتحريك المرفقين للخلف ثم مد الذراعين بتحكم."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "reverse-barbell-row",
+      "name": {
+        "en": "Underhand barbell row",
+        "ar": "سحب بار عكسي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Brace your trunk and keep the spine steady. Pull the handle or weight toward your ribs with elbows moving back, then extend the arms under control.",
+        "ar": "ثبّت الجذع وحافظ على استقامة الظهر. اسحب المقبض أو الوزن نحو الأضلاع بتحريك المرفقين للخلف ثم مد الذراعين بتحكم."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "wide-lat-pulldown",
+      "name": {
+        "en": "Wide-grip lat pulldown",
+        "ar": "سحب امامي واسع"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Secure your legs under the pads and sit tall. Pull the handle toward the upper chest with elbows down, then let the arms extend slowly without swinging.",
+        "ar": "ثبّت الفخذين تحت الوسائد واجلس مستقيماً. اسحب المقبض نحو أعلى الصدر مع خفض المرفقين ثم مد الذراعين ببطء دون تأرجح."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "reverse-lat-pulldown",
+      "name": {
+        "en": "Underhand lat pulldown",
+        "ar": "سحب امامي عكسي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Secure your legs under the pads and sit tall. Pull the handle toward the upper chest with elbows down, then let the arms extend slowly without swinging.",
+        "ar": "ثبّت الفخذين تحت الوسائد واجلس مستقيماً. اسحب المقبض نحو أعلى الصدر مع خفض المرفقين ثم مد الذراعين ببطء دون تأرجح."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "close-lat-pulldown",
+      "name": {
+        "en": "Close-grip cable pulldown",
+        "ar": "سحب V كيبل امامي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Secure your legs under the pads and sit tall. Pull the handle toward the upper chest with elbows down, then let the arms extend slowly without swinging.",
+        "ar": "ثبّت الفخذين تحت الوسائد واجلس مستقيماً. اسحب المقبض نحو أعلى الصدر مع خفض المرفقين ثم مد الذراعين ببطء دون تأرجح."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "close-cable-row",
+      "name": {
+        "en": "Close-grip seated cable row",
+        "ar": "سحب V جالس"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Brace your trunk and keep the spine steady. Pull the handle or weight toward your ribs with elbows moving back, then extend the arms under control.",
+        "ar": "ثبّت الجذع وحافظ على استقامة الظهر. اسحب المقبض أو الوزن نحو الأضلاع بتحريك المرفقين للخلف ثم مد الذراعين بتحكم."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "reverse-cable-row",
+      "name": {
+        "en": "Underhand seated cable row",
+        "ar": "تجديف جالس عكسي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Brace your trunk and keep the spine steady. Pull the handle or weight toward your ribs with elbows moving back, then extend the arms under control.",
+        "ar": "ثبّت الجذع وحافظ على استقامة الظهر. اسحب المقبض أو الوزن نحو الأضلاع بتحريك المرفقين للخلف ثم مد الذراعين بتحكم."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "hammer-row",
+      "name": {
+        "en": "Hammer Strength row",
+        "ar": "همر منشار"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "hammerStrength",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Brace your trunk and keep the spine steady. Pull the handle or weight toward your ribs with elbows moving back, then extend the arms under control.",
+        "ar": "ثبّت الجذع وحافظ على استقامة الظهر. اسحب المقبض أو الوزن نحو الأضلاع بتحريك المرفقين للخلف ثم مد الذراعين بتحكم."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "back-extension",
+      "name": {
+        "en": "Back extension",
+        "ar": "أسفل الظهر"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Adjust the support below the hips. Hinge forward with a steady spine, then return until the trunk aligns with the legs; do not hyperextend.",
+        "ar": "اضبط الدعامة أسفل الوركين. انحن من الوركين مع ثبات الظهر ثم عد حتى يتوافق الجذع مع الساقين دون فرط التمديد."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "smith-shoulder-press",
+      "name": {
+        "en": "Smith shoulder press",
+        "ar": "سمث بار امامي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "smithMachine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Sit or stand with your trunk braced and the weights near shoulder height. Press overhead through a comfortable range, then lower slowly without arching your back.",
+        "ar": "اجلس أو قف مع تثبيت الجذع والأوزان قرب الكتفين. ادفع للأعلى ضمن مدى مريح ثم اخفض ببطء دون تقويس الظهر."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "dumbbell-front-raise",
+      "name": {
+        "en": "Dumbbell front raise",
+        "ar": "رفرفة امامي دمبلز"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep a soft bend in the elbows and the trunk steady. Raise the arms through a comfortable shoulder range, then lower slowly without momentum.",
+        "ar": "اثن المرفقين قليلاً وثبّت الجذع. ارفع الذراعين ضمن مدى مريح للكتف ثم اخفض ببطء دون اندفاع."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "plate-front-raise",
+      "name": {
+        "en": "Plate front raise",
+        "ar": "رفرفة امامي طارة"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep a soft bend in the elbows and the trunk steady. Raise the arms through a comfortable shoulder range, then lower slowly without momentum.",
+        "ar": "اثن المرفقين قليلاً وثبّت الجذع. ارفع الذراعين ضمن مدى مريح للكتف ثم اخفض ببطء دون اندفاع."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "cable-lateral-raise",
+      "name": {
+        "en": "Cable lateral raise",
+        "ar": "رفرفة جانبي كيبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep a soft bend in the elbows and the trunk steady. Raise the arms through a comfortable shoulder range, then lower slowly without momentum.",
+        "ar": "اثن المرفقين قليلاً وثبّت الجذع. ارفع الذراعين ضمن مدى مريح للكتف ثم اخفض ببطء دون اندفاع."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "seated-lateral-raise",
+      "name": {
+        "en": "Seated dumbbell lateral raise",
+        "ar": "رفرفة جانبي جالس"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep a soft bend in the elbows and the trunk steady. Raise the arms through a comfortable shoulder range, then lower slowly without momentum.",
+        "ar": "اثن المرفقين قليلاً وثبّت الجذع. ارفع الذراعين ضمن مدى مريح للكتف ثم اخفض ببطء دون اندفاع."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "machine-lateral-raise",
+      "name": {
+        "en": "Machine lateral raise",
+        "ar": "رفرفة همر جانبي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep a soft bend in the elbows and the trunk steady. Raise the arms through a comfortable shoulder range, then lower slowly without momentum.",
+        "ar": "اثن المرفقين قليلاً وثبّت الجذع. ارفع الذراعين ضمن مدى مريح للكتف ثم اخفض ببطء دون اندفاع."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "machine-rear-fly",
+      "name": {
+        "en": "Reverse pec deck",
+        "ar": "همر خلفي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the torso supported or hinged steadily and elbows slightly bent. Open the arms out to the sides, then return with control without arching the lower back.",
+        "ar": "اسند الجذع أو ثبّته مائلاً واثن المرفقين قليلاً. افتح الذراعين جانباً ثم عد بتحكم دون تقويس أسفل الظهر."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "alternating-standing-curl",
+      "name": {
+        "en": "Standing alternating dumbbell curl",
+        "ar": "تبادل دمبلز واقف"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms still beside your trunk or supported on the pad. Curl by bending the elbows, then lower slowly without swinging your shoulders.",
+        "ar": "ثبّت العضدين بجانب الجذع أو على الوسادة. ارفع بثني المرفقين ثم اخفض ببطء دون تأرجح الكتفين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "alternating-seated-curl",
+      "name": {
+        "en": "Seated alternating dumbbell curl",
+        "ar": "تبادل دمبلز جالس"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms still beside your trunk or supported on the pad. Curl by bending the elbows, then lower slowly without swinging your shoulders.",
+        "ar": "ثبّت العضدين بجانب الجذع أو على الوسادة. ارفع بثني المرفقين ثم اخفض ببطء دون تأرجح الكتفين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "ez-bar-curl",
+      "name": {
+        "en": "EZ-bar curl",
+        "ar": "بار متعرج وسط"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms still beside your trunk or supported on the pad. Curl by bending the elbows, then lower slowly without swinging your shoulders.",
+        "ar": "ثبّت العضدين بجانب الجذع أو على الوسادة. ارفع بثني المرفقين ثم اخفض ببطء دون تأرجح الكتفين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "wide-barbell-curl",
+      "name": {
+        "en": "Wide-grip barbell curl",
+        "ar": "بار مستقيم واسع"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms still beside your trunk or supported on the pad. Curl by bending the elbows, then lower slowly without swinging your shoulders.",
+        "ar": "ثبّت العضدين بجانب الجذع أو على الوسادة. ارفع بثني المرفقين ثم اخفض ببطء دون تأرجح الكتفين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "ez-preacher-curl",
+      "name": {
+        "en": "EZ-bar preacher curl",
+        "ar": "بار متعرج لاري سكوت"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms still beside your trunk or supported on the pad. Curl by bending the elbows, then lower slowly without swinging your shoulders.",
+        "ar": "ثبّت العضدين بجانب الجذع أو على الوسادة. ارفع بثني المرفقين ثم اخفض ببطء دون تأرجح الكتفين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "machine-preacher-curl",
+      "name": {
+        "en": "Machine preacher curl",
+        "ar": "تكوير همر"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms still beside your trunk or supported on the pad. Curl by bending the elbows, then lower slowly without swinging your shoulders.",
+        "ar": "ثبّت العضدين بجانب الجذع أو على الوسادة. ارفع بثني المرفقين ثم اخفض ببطء دون تأرجح الكتفين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "single-arm-cable-curl",
+      "name": {
+        "en": "Single-arm cable curl",
+        "ar": "كيبل منفرد"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms still beside your trunk or supported on the pad. Curl by bending the elbows, then lower slowly without swinging your shoulders.",
+        "ar": "ثبّت العضدين بجانب الجذع أو على الوسادة. ارفع بثني المرفقين ثم اخفض ببطء دون تأرجح الكتفين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "cable-curl",
+      "name": {
+        "en": "Cable curl",
+        "ar": "تكوير كيبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms still beside your trunk or supported on the pad. Curl by bending the elbows, then lower slowly without swinging your shoulders.",
+        "ar": "ثبّت العضدين بجانب الجذع أو على الوسادة. ارفع بثني المرفقين ثم اخفض ببطء دون تأرجح الكتفين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "rope-pressdown",
+      "name": {
+        "en": "Rope triceps pressdown",
+        "ar": "حبل كيبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand facing the cable with elbows close to the ribs. Extend the elbows to lower the handle, then return slowly while keeping the upper arms still.",
+        "ar": "قف مقابل الكابل والمرفقان قرب الأضلاع. مد المرفقين لخفض المقبض ثم عد ببطء مع ثبات العضدين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "v-bar-pressdown",
+      "name": {
+        "en": "V-bar triceps pressdown",
+        "ar": "V كيبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand facing the cable with elbows close to the ribs. Extend the elbows to lower the handle, then return slowly while keeping the upper arms still.",
+        "ar": "قف مقابل الكابل والمرفقان قرب الأضلاع. مد المرفقين لخفض المقبض ثم عد ببطء مع ثبات العضدين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "reverse-pressdown",
+      "name": {
+        "en": "Reverse-grip cable pressdown",
+        "ar": "عكسي كيبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand facing the cable with elbows close to the ribs. Extend the elbows to lower the handle, then return slowly while keeping the upper arms still.",
+        "ar": "قف مقابل الكابل والمرفقان قرب الأضلاع. مد المرفقين لخفض المقبض ثم عد ببطء مع ثبات العضدين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "ez-skullcrusher",
+      "name": {
+        "en": "Lying EZ-bar triceps extension",
+        "ar": "بار اعوج نائم"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms steady and wrists aligned. Bend the elbows to lower the weight behind or above the head, then extend with control without forceful lockout.",
+        "ar": "ثبّت العضدين والرسغين. اثن المرفقين لخفض الوزن خلف الرأس أو أعلاه ثم مدهما بتحكم دون قفل عنيف."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "dumbbell-overhead-extension",
+      "name": {
+        "en": "Dumbbell overhead triceps extension",
+        "ar": "دمبلز خلف الراس"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Keep the upper arms steady and wrists aligned. Bend the elbows to lower the weight behind or above the head, then extend with control without forceful lockout.",
+        "ar": "ثبّت العضدين والرسغين. اثن المرفقين لخفض الوزن خلف الرأس أو أعلاه ثم مدهما بتحكم دون قفل عنيف."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "dumbbell-kickback",
+      "name": {
+        "en": "Dumbbell triceps kickback",
+        "ar": "كيك باك دمبلز"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Hinge forward with a stable trunk and hold the upper arm beside the ribs. Extend the elbow backward, then bend it slowly without moving the shoulder.",
+        "ar": "مل للأمام مع تثبيت الجذع والعضد بجانب الأضلاع. مد المرفق للخلف ثم اثنه ببطء دون تحريك الكتف."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "barbell-back-squat",
+      "name": {
+        "en": "Barbell back squat",
+        "ar": "سكوات حر"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set your feet firmly and brace the trunk. Bend hips and knees together while tracking knees with toes, then press through the feet to stand without bouncing.",
+        "ar": "ثبّت القدمين والجذع. اثن الوركين والركبتين مع اتجاه الركبتين نحو أصابع القدم ثم ادفع بالقدمين للوقوف دون ارتداد."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "hack-squat",
+      "name": {
+        "en": "Hack squat",
+        "ar": "هاك سكوات"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Set your feet firmly and brace the trunk. Bend hips and knees together while tracking knees with toes, then press through the feet to stand without bouncing.",
+        "ar": "ثبّت القدمين والجذع. اثن الوركين والركبتين مع اتجاه الركبتين نحو أصابع القدم ثم ادفع بالقدمين للوقوف دون ارتداد."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "leg-extension",
+      "name": {
+        "en": "Leg extension",
+        "ar": "رفرفة امامي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Align the knee joint with the machine pivot and place the roller above the ankles. Extend the knees with control, then bend them slowly while keeping the hips seated.",
+        "ar": "حاذ الركبتين مع محور الجهاز وضع الوسادة فوق الكاحلين. مد الركبتين بتحكم ثم اثنهما ببطء مع بقاء الوركين على المقعد."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "seated-leg-curl",
+      "name": {
+        "en": "Seated leg curl",
+        "ar": "ثني الرجلين جلوساً"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Align the machine pivot with the knees and adjust the pads. Bend the knees against resistance, then straighten them slowly while keeping the hips supported.",
+        "ar": "حاذ محور الجهاز مع الركبتين واضبط الوسائد. اثن الركبتين ضد المقاومة ثم مدهما ببطء مع تثبيت الوركين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "lying-leg-curl",
+      "name": {
+        "en": "Lying leg curl",
+        "ar": "رفرفة خلفي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Align the machine pivot with the knees and adjust the pads. Bend the knees against resistance, then straighten them slowly while keeping the hips supported.",
+        "ar": "حاذ محور الجهاز مع الركبتين واضبط الوسائد. اثن الركبتين ضد المقاومة ثم مدهما ببطء مع تثبيت الوركين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "barbell-romanian-deadlift",
+      "name": {
+        "en": "Barbell Romanian deadlift",
+        "ar": "رفعة رومانية بالبار"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand close to the bar or weights and brace your trunk. Hinge at the hips with a steady spine, keep the load close, then stand by extending the hips. Lower with control.",
+        "ar": "قف قريباً من البار أو الأوزان وثبّت الجذع. اثن الوركين مع ثبات الظهر وأبق الحمل قريباً ثم قف بمد الوركين. اخفض بتحكم."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "hip-thrust",
+      "name": {
+        "en": "Barbell hip thrust",
+        "ar": "دفع الورك بالبار"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Support the upper back on a stable bench and place a padded bar across the hips. Drive through the feet to raise the hips, pause with the trunk aligned, then lower slowly.",
+        "ar": "اسند أعلى الظهر على مقعد ثابت وضع باراً مبطناً على الوركين. ادفع بالقدمين لرفع الوركين وتوقف مع استقامة الجذع ثم اخفض ببطء."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "hip-abduction",
+      "name": {
+        "en": "Hip abduction machine",
+        "ar": "همر خارجي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Adjust the machine to a comfortable starting width. Keep the pelvis still while opening the thighs against the pads, then return slowly.",
+        "ar": "اضبط الجهاز لعرض بداية مريح. ثبّت الحوض وافتح الفخذين ضد الوسائد ثم عد ببطء."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "hip-adduction",
+      "name": {
+        "en": "Hip adduction machine",
+        "ar": "همر داخلي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "adductors"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Adjust the seat and pads to a comfortable starting width. Bring the thighs together slowly, then reopen with control.",
+        "ar": "اضبط المقعد والوسائد لعرض مريح. قرّب الفخذين ببطء ثم افتحهما بتحكم."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "standing-calf-machine",
+      "name": {
+        "en": "Standing machine calf raise",
+        "ar": "همر بطات واقف"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Support the balls of your feet securely. Raise the heels, pause, and lower slowly through a comfortable range.",
+        "ar": "ثبّت مقدمة القدمين. ارفع الكعبين وتوقف قليلاً ثم اخفض ببطء ضمن مدى مريح."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "seated-calf-machine",
+      "name": {
+        "en": "Seated machine calf raise",
+        "ar": "همر بطات جالس"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "machine",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Support the balls of your feet securely. Raise the heels, pause, and lower slowly through a comfortable range.",
+        "ar": "ثبّت مقدمة القدمين. ارفع الكعبين وتوقف قليلاً ثم اخفض ببطء ضمن مدى مريح."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "standing-calf-bodyweight",
+      "name": {
+        "en": "Standing bodyweight calf raise",
+        "ar": "رفع السمانة واقفاً"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Support the balls of your feet securely. Raise the heels, pause, and lower slowly through a comfortable range.",
+        "ar": "ثبّت مقدمة القدمين. ارفع الكعبين وتوقف قليلاً ثم اخفض ببطء ضمن مدى مريح."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "crunch",
+      "name": {
+        "en": "Crunch",
+        "ar": "كرنش"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "abs"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Lie on your back with knees bent. Gently curl the upper trunk toward the pelvis, keeping the neck relaxed, then lower slowly.",
+        "ar": "استلق على الظهر مع ثني الركبتين. قرّب أعلى الجذع بلطف نحو الحوض مع إرخاء الرقبة ثم اخفض ببطء."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "cable-crunch",
+      "name": {
+        "en": "Kneeling cable crunch",
+        "ar": "كرنش بالكابل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "abs"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cable",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Kneel facing the high cable with a rope near the head. Curl the trunk by drawing the ribs toward the pelvis, then return without pulling with the arms.",
+        "ar": "اركع مقابل كابل مرتفع والحبل قرب الرأس. اثن الجذع بتقريب الأضلاع نحو الحوض ثم عد دون السحب بالذراعين."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "plank",
+      "name": {
+        "en": "Plank",
+        "ar": "بلانك"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "abs"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Support yourself on forearms and toes with elbows below shoulders. Brace the abdomen and hold a straight trunk while breathing steadily. End the hold before the hips sag.",
+        "ar": "استند على الساعدين وأصابع القدم والمرفقان تحت الكتفين. شد البطن وثبّت الجذع مستقيماً مع التنفس. أنه الثبات قبل هبوط الحوض."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "durationSeconds"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "dumbbell-shrug",
+      "name": {
+        "en": "Dumbbell shrug",
+        "ar": "هز ترابيس دمبلز"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "traps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand tall with arms extended and neck relaxed. Lift the shoulders upward, pause, then lower without rolling them.",
+        "ar": "قف مستقيماً والذراعان ممدودتان والرقبة مرتاحة. ارفع الكتفين وتوقف ثم اخفض دون تدويرهما."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "barbell-shrug",
+      "name": {
+        "en": "Barbell shrug",
+        "ar": "هز بار حر امامي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "traps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "barbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand tall with arms extended and neck relaxed. Lift the shoulders upward, pause, then lower without rolling them.",
+        "ar": "قف مستقيماً والذراعان ممدودتان والرقبة مرتاحة. ارفع الكتفين وتوقف ثم اخفض دون تدويرهما."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "hammer-shrug",
+      "name": {
+        "en": "Hammer Strength shrug",
+        "ar": "هز ترابيس همر"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "traps"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "hammerStrength",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Stand tall with arms extended and neck relaxed. Lift the shoulders upward, pause, then lower without rolling them.",
+        "ar": "قف مستقيماً والذراعان ممدودتان والرقبة مرتاحة. ارفع الكتفين وتوقف ثم اخفض دون تدويرهما."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "wrist-curl",
+      "name": {
+        "en": "Dumbbell wrist curl",
+        "ar": "ثني الرسغ بالدمبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Support the forearms and keep elbows still. Move only the wrists through a comfortable range, then return slowly.",
+        "ar": "اسند الساعدين وثبّت المرفقين. حرك الرسغين فقط ضمن مدى مريح ثم عد ببطء."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "reverse-wrist-curl",
+      "name": {
+        "en": "Reverse dumbbell wrist curl",
+        "ar": "مد الرسغ بالدمبل"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "dumbbell",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Support the forearms and keep elbows still. Move only the wrists through a comfortable range, then return slowly.",
+        "ar": "اسند الساعدين وثبّت المرفقين. حرك الرسغين فقط ضمن مدى مريح ثم عد ببطء."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps",
+        "weightKg"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "treadmill-walk",
+      "name": {
+        "en": "Treadmill walk",
+        "ar": "المشي على السير"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "cardio"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cardioEquipment",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Adjust the equipment to fit and start at an easy pace. Maintain a controlled rhythm and slow down before stopping.",
+        "ar": "اضبط الجهاز وابدأ بوتيرة سهلة. حافظ على إيقاع متحكم به وخفف السرعة قبل التوقف."
+      },
+      "difficulty": "beginner",
+      "category": "cardio",
+      "tracking": [
+        "durationSeconds",
+        "distanceMeters"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "stationary-bike",
+      "name": {
+        "en": "Stationary bicycle",
+        "ar": "الدراجة الثابتة"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "cardio"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cardioEquipment",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Adjust the equipment to fit and start at an easy pace. Maintain a controlled rhythm and slow down before stopping.",
+        "ar": "اضبط الجهاز وابدأ بوتيرة سهلة. حافظ على إيقاع متحكم به وخفف السرعة قبل التوقف."
+      },
+      "difficulty": "beginner",
+      "category": "cardio",
+      "tracking": [
+        "durationSeconds",
+        "distanceMeters"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "rowing-ergometer",
+      "name": {
+        "en": "Rowing ergometer",
+        "ar": "جهاز التجديف"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "cardio"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "cardioEquipment",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "Secure the feet and hold the handle with a steady spine. Drive with the legs, open the hips, then pull the handle to the lower ribs. Return arms first, then hips, then knees.",
+        "ar": "ثبّت القدمين وأمسك المقبض مع استقامة الظهر. ادفع بالساقين وافتح الوركين ثم اسحب نحو أسفل الأضلاع. عد بالذراعين ثم الوركين ثم الركبتين."
+      },
+      "difficulty": "beginner",
+      "category": "cardio",
+      "tracking": [
+        "durationSeconds",
+        "distanceMeters"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    },
+    {
+      "id": "burpee",
+      "name": {
+        "en": "Burpee",
+        "ar": "بيربي"
+      },
+      "aliases": [],
+      "primaryMuscles": [
+        "fullBody"
+      ],
+      "secondaryMuscles": [],
+      "equipmentType": "bodyweight",
+      "equipmentIds": [],
+      "instructions": {
+        "en": "From standing, squat down and place your hands on the floor. Step or jump back to a supported plank, return the feet underneath you, and stand with control.",
+        "ar": "من الوقوف انزل للقرفصاء وضع يديك على الأرض. ارجع بالقدمين إلى البلانك بخطوة أو قفزة ثم أعدهما تحت الجسم وقف بتحكم."
+      },
+      "difficulty": "beginner",
+      "category": "strength",
+      "tracking": [
+        "reps"
+      ],
+      "illustration": {
+        "asset": "builtin:equipment-icon",
+        "author": "Fitness Land / Material Icons",
+        "license": "Apache-2.0",
+        "fallback": true
+      },
+      "active": true,
+      "reviewFlags": [],
+      "legacy": false,
+      "revision": 1,
+      "contentNote": {
+        "en": "General movement cues; confirm machine setup with the trainer.",
+        "ar": "إرشادات عامة للحركة؛ راجع ضبط الجهاز مع المدرب."
+      }
+    }
+  ]
+}

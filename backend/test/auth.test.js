@@ -4,6 +4,7 @@ const crypto = require('node:crypto');
 const { activateMember, loginMember, resetMemberPassword } = require('../services/activation');
 const { getAccess } = require('../services/access');
 const { newCode } = require('../services/member-import-data');
+const { changePassword, profileUpdate } = require('../routes/member-account');
 function fixture(id = '7') {
   const records = new Map([['members/' + id, { fullName: 'Test Member', status: 'pending_activation', expiresAt: new Date(Date.now()+86400000) }]]);
   const users = new Map(); let queue = Promise.resolve(); let failFinalize = false;
@@ -29,6 +30,31 @@ function fixture(id = '7') {
     getUser: async uid => users.get(uid), createCustomToken: async (uid,claims) => JSON.stringify({uid,...claims}) };
   return {db,auth,records,users,id,fail:()=>{failFinalize=true;}, input:{membershipNumber:id,temporaryPassword:id,newPassword:'PersonalPass123!'}};
 }
+test('member password change requires the old password and invalidates other sessions and reset codes', async () => {
+  const f = fixture();
+  await activateMember(f);
+  const login = password => loginMember({ ...f, input: { membershipNumber: f.id, password } });
+  const token = JSON.parse((await login(f.input.newPassword)).customToken);
+  const owner = f.db.collection('users').doc(token.uid);
+  const resetPath = 'memberPasswordResets/' + f.id;
+  f.records.set(resetPath, { uid: token.uid });
+  const change = currentPassword => changePassword({ db: f.db, owner, token,
+    input: { currentPassword, newPassword: 'NewPersonalPass1!' } });
+  await assert.rejects(change('IncorrectPass1!'));
+  assert.ok(f.records.has(resetPath));
+  await change(f.input.newPassword);
+  assert.equal(f.records.has(resetPath), false);
+  assert.equal((await getAccess(f.db, token)).allowed, false);
+  await assert.rejects(login(f.input.newPassword));
+  assert.ok((await login('NewPersonalPass1!')).customToken);
+  assert.equal([...f.records.values()].filter(v => v.kind === 'password_changed').length, 1);
+});
+test('profile updates permit only preferred name, inbox preferences and greeting privacy', () => {
+  assert.deepEqual(profileUpdate({ preferredName: ' Sam ', reminders: false }), { preferredName: 'Sam', reminders: false });
+  for (const body of [{role:'admin'}, {isActive:true}, {security:false}, {renewals:'false'}, {}]) {
+    assert.throws(() => profileUpdate(body), /invalid_profile/);
+  }
+});
 test('initial password only opens setup and returns no authentication token', async()=>{
  const f=fixture();const result=await loginMember({...f,input:{membershipNumber:f.id,password:f.id}});
  assert.deepEqual(result,{setupRequired:true});assert.equal(f.users.size,0);

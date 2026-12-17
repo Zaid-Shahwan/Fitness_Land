@@ -34,7 +34,7 @@ function createAdminMiddleware({ auth, db }) {
       req.user = decodedToken;
       return next();
     } catch (error) {
-      console.error('Admin authorization failed:', error.message);
+      // Never log provider error messages, which can contain account data.
 
       return res.status(401).json({
         error: 'invalid_token',

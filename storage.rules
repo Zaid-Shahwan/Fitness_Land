@@ -15,8 +15,8 @@ service firebase.storage {
     }
     match /users/{uid}/profile/{fileName} {
       allow read, delete: if authorized(uid);
-      allow create, update: if authorized(uid) && request.resource.size < 5 * 1024 * 1024
-        && request.resource.contentType.matches('image/.*');
+      allow create, update: if fileName == 'avatar.png' && authorized(uid) && request.resource.size <= 1024 * 1024
+        && request.resource.contentType == 'image/png';
     }
     match /{allPaths=**} { allow read, write: if false; }
   }

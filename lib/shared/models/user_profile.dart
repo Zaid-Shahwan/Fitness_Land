@@ -5,6 +5,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 enum UserRole {
   member,
   staff,
+  trainer,
   admin;
 
   /// Unknown or missing values fall back to the least-privileged role.

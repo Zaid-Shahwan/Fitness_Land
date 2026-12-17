@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "english-gym-plan",
+      "file": "IMG-20261129-WA0023.jpg",
+      "language": "en",
+      "authority": "user-approved default",
+      "notes": "Eight-week duration and selectable alternatives confirmed by user approval.",
+      "sha256": "3c503b25422df60b4fabdb6e1449e851e6234eda59bb7f7708ad302841243d2e"
+    },
+    {
+      "id": "arabic-sheet-a",
+      "file": "IMG_20261129_144620_923.jpg",
+      "language": "ar",
+      "authority": "reference only",
+      "notes": "Red numbers identify gym equipment, never weights. Printed sequences are not execution prescriptions until reviewed.",
+      "sha256": "f50660b07db142205fefc0eca3407c7b79ac8d87dcfca685d07d42e73bb4f109"
+    },
+    {
+      "id": "arabic-month-2",
+      "file": "IMG_20261129_144625_342.jpg",
+      "language": "ar",
+      "authority": "reference only",
+      "notes": "Red numbers identify gym equipment, never weights. Printed sequences are not execution prescriptions until reviewed.",
+      "sha256": "3ab44b1ba34037a97f06ba8de0eff0c4dc6ecc4f58709d4d64f71018aa911661"
+    },
+    {
+      "id": "arabic-month-3",
+      "file": "IMG_20261129_144630_801.jpg",
+      "language": "ar",
+      "authority": "reference only",
+      "notes": "Red numbers identify gym equipment, never weights. Printed sequences are not execution prescriptions until reviewed.",
+      "sha256": "0b9bef50c41ae21241e8b9460f96c48d5cfafab8fbd5cba76edc84678b0d852c"
+    },
+    {
+      "id": "arabic-sheet-d",
+      "file": "IMG_20261129_144635_576.jpg",
+      "language": "ar",
+      "authority": "reference only",
+      "notes": "Red numbers identify gym equipment, never weights. Printed sequences are not execution prescriptions until reviewed.",
+      "sha256": "dd4c377b1c77c1efe92348f424285c519d41914795962c83aa7e6dc3b84e3f9e"
+    }
+  ]
+}
